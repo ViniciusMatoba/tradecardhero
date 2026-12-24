@@ -115,3 +115,7 @@ contexto seguro e as duas saídas de áudio.
 ### Publicação
 `python tools/publicar.py` envia o conteúdo de `web/` (sem testes e sem o servidor) do último commit
 para a branch `gh-pages`. O site pede para não ser indexado, mas qualquer pessoa com o endereço abre.
+
+Atualização: `publicar.py` grava a versão dentro de `sw.js`; o app procura versão nova ao abrir, ao voltar
+para a tela e a cada 5 minutos. Na tela inicial recarrega na hora; durante a partida, espera o jogador
+sair do app, salva tudo e retoma de onde parou.

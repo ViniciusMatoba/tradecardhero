@@ -3,6 +3,7 @@
 Vai só o que está em web/ no último commit, sem testes e sem o servidor de desenvolvimento.
 A ROM, o save e o texto japonês não entram; o script para se encontrar algum deles.
 """
+import json
 import os
 import re
 import subprocess
@@ -13,8 +14,8 @@ PROIBIDO = re.compile(r'\.(gbc|gb|cgb|sgb|sav|srm|ram|rtc|state|zip|npz|bin)$', 
 JAPONES = re.compile('[぀-ヿ一-鿿ｦ-ﾟ]')
 
 
-def git(*args, env=None, texto=True):
-    r = subprocess.run(['git', *args], check=True, capture_output=True, env=env)
+def git(*args, env=None, texto=True, entrada=None):
+    r = subprocess.run(['git', *args], check=True, capture_output=True, env=env, input=entrada)
     return r.stdout.decode('utf-8').strip() if texto else r.stdout
 
 
@@ -36,6 +37,18 @@ def main():
                 raise SystemExit(f'Arquivo proibido: {a}')
             if not a.endswith('.png') and JAPONES.search(git('show', f'HEAD:web/{a}')):
                 raise SystemExit(f'Texto japonês em: web/{a}')
+
+        # carimba a versão no service worker: é o que faz os aparelhos se atualizarem sozinhos
+        versao = git('rev-parse', '--short=10', 'HEAD:web')
+        lista = [f'./{a}' for a in git('ls-files', env=env).splitlines() if a != 'sw.js']
+        sw = git('show', 'HEAD:web/sw.js', texto=False).decode('utf-8')
+        for antes, depois in (("const VERSION = 'dev';", f"const VERSION = '{versao}';"),
+                              ('const ARQUIVOS = [];', f'const ARQUIVOS = {json.dumps(lista)};')):
+            if sw.count(antes) != 1:
+                raise SystemExit(f'sw.js sem a linha: {antes}')
+            sw = sw.replace(antes, depois)
+        carimbado = git('hash-object', '-w', '--stdin', entrada=sw.encode('utf-8'))
+        git('update-index', '--cacheinfo', f'100644,{carimbado},sw.js', env=env)
 
         vazio = git('hash-object', '-w', '-t', 'blob', os.devnull)
         git('update-index', '--add', '--cacheinfo', f'100644,{vazio},.nojekyll', env=env)
