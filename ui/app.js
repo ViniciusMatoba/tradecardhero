@@ -240,9 +240,11 @@ class App {
     const pad = (n) => String(n).padStart(2, '0');
     const name = `cardhero-${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}.sav`;
     const file = new File([data], name, { type: 'application/octet-stream' });
-    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
+    // o Android só compartilha alguns tipos de arquivo: vai como .sav.txt (o conteúdo é o mesmo)
+    const shared = new File([data], `${name}.txt`, { type: 'text/plain' });
+    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [shared] })) {
       try {
-        await navigator.share({ files: [file], title: name });
+        await navigator.share({ files: [shared], title: name });
         return;
       } catch (err) {
         if (err.name === 'AbortError') return;
