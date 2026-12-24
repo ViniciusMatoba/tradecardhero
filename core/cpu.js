@@ -59,7 +59,8 @@ export class CPU {
       const r = this.hookRegs;
       r.a = this.a; r.f = this.f; r.b = this.b; r.c = this.c; r.d = this.d; r.e = this.e;
       r.h = this.h; r.l = this.l; r.sp = this.sp; r.pc = this.pc;
-      h.fn(r);
+      // 'ret': pula a rotina, como se ela retornasse na hora
+      if (h.fn(r) === 'ret') { this.pc = this.pop16(); return; }
     }
   }
 

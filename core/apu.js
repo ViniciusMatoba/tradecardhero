@@ -36,6 +36,9 @@ export class APU {
   constructor(sampleRate = 48000) {
     this.sampleRate = sampleRate;
     this.step = CLOCK / sampleRate;
+    // jogo acelerado: cada amostra cobre `pace` vezes mais tempo emulado, mas os osciladores e
+    // envelopes andam no ritmo normal (o tom nao sobe e nao ha amostras descartadas)
+    this.pace = 1;
     this.regs = new Uint8Array(0x30); // $FF10-$FF3F (inclui wave RAM em 0x20)
     this.buf = new Float32Array(BUF_FRAMES * 2);
     // passa-altas (capacitor do hardware)
@@ -53,7 +56,7 @@ export class APU {
     this.regs[0x14] = 0x77; this.regs[0x15] = 0xF3;
     this.sweepShadow = 0; this.sweepTimer = 0; this.sweepOn = false; this.sweepNeg = false;
     this.fsStep = 0; this.fsAcc = 0;
-    this.time = 0; this.frac = 0;
+    this.time = 0; this.frac = 0; this.oscFrac = 0;
     this.pos = 0;
     this.capL = 0; this.capR = 0;
   }
@@ -61,13 +64,21 @@ export class APU {
   /** gera amostras ate o instante `now` (dots) */
   run(now) {
     const step = this.step;
+    const pace = this.pace;
     for (;;) {
-      const f = this.frac + step;
+      const f = this.frac + step * pace;
       const n = f | 0;
       if (this.time + n > now) break;
       this.time += n;
       this.frac = f - n;
-      this.sample(n);
+      if (pace === 1) {
+        this.sample(n);
+      } else {
+        const g = this.oscFrac + step;
+        const m = g | 0;
+        this.oscFrac = g - m;
+        this.sample(m);
+      }
     }
   }
 
