@@ -86,6 +86,9 @@ kbd {
 .btn.primary:hover { background: linear-gradient(180deg, #fff06e, #ffc23c); }
 .btn.primary:active { box-shadow: 0 1px 0 #12092e; transform: translateY(3px); }
 .btn.big.primary::before { content: "\25B6\FE0E"; font-size: .7em; }   /* o cursor dos menus do jogo */
+.btn.google { background: #fff; gap: 12px; }
+.btn.google .g { width: 22px; height: 22px; flex: none; }
+.btn.google.big { font-size: 1rem; gap: 10px; padding-inline: 8px; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
 /* superfícies claras: trocam as cores usadas pelos controles de dentro */

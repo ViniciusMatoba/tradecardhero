@@ -79,7 +79,8 @@ export class CloudSave {
   signOut() { return this.backend.signOut(); }
 
   /**
-   * @param {'auto'|'push'|'pull'} mode `push` e `pull` são a escolha explícita da pessoa
+   * @param {'auto'|'save'|'push'|'pull'} mode `save` é o botão de salvar: envia o save do aparelho,
+   *   mas devolve 'conflict' se isso apagaria um save mais novo. `push` e `pull` forçam um lado.
    * @param {{playing?:boolean}} [opts] jogando, a sincronização automática não troca o save
    * @returns {Promise<'off'|'none'|'same'|'uploaded'|'downloaded'|'conflict'|'waiting'>}
    */
@@ -103,6 +104,10 @@ export class CloudSave {
     const localHash = local ? saveHash(local.data) : null;
     const last = meta?.uid === user.uid ? meta.hash : undefined;
     let action = decide(localHash, cloud?.hash, last);
+    if (mode === 'save') {
+      if (!local) return 'none';
+      if (action === 'download') action = 'conflict';
+    }
     if (mode === 'push') action = local ? 'upload' : 'none';
     if (mode === 'pull') action = cloud ? 'download' : 'none';
 

@@ -98,7 +98,15 @@ class App {
         get: () => this.store.get(`${this.prefix}cloud`),
         set: (value) => this.store.set(`${this.prefix}cloud`, value),
       },
-      onUser: () => { this.refreshCloud(); this.syncCloud(); },
+      onUser: (user) => {
+        this.refreshCloud();
+        if (user && this.saveAfterLogin) {
+          this.saveAfterLogin = false;
+          this.saveToCloud();
+        } else {
+          this.syncCloud();
+        }
+      },
     });
     this.cloud.start();
     $('cloud-home').hidden = false;
@@ -112,12 +120,47 @@ class App {
     const { user, syncedAt } = this.cloud;
     for (const el of document.querySelectorAll('[data-cloud="in"]')) el.hidden = !user;
     for (const el of document.querySelectorAll('[data-cloud="out"]')) el.hidden = !!user;
-    let text = 'Entre com sua conta Google para guardar o save na nuvem.';
+    let text = 'Salve dentro do jogo e depois guarde na sua conta Google.';
     if (user) {
       const when = syncedAt ? ` · sincronizado às ${new Date(syncedAt).toLocaleTimeString('pt-BR', { timeStyle: 'short' })}` : '';
       text = problem || `Nuvem: ${user.email}${when}`;
     }
     for (const el of document.querySelectorAll('[data-cloud="status"]')) el.textContent = text;
+  }
+
+  /** O botão “Salvar no meu login Google”: entra na conta, se preciso, e envia o save. */
+  async saveToCloud() {
+    if (!this.cloud.user) {
+      this.saveAfterLogin = true; // o fim do login chega por onUser, que então salva
+      if (!(await this.cloudLogin())) this.saveAfterLogin = false;
+      return;
+    }
+    const button = document.querySelector('[data-act="cloud-save"]');
+    const label = button.querySelector('span');
+    const text = label.textContent;
+    button.disabled = true;
+    label.textContent = 'Salvando…';
+    try {
+      let result = await this.cloud.sync('save');
+      if (result === 'conflict') {
+        const question = 'A sua conta Google já tem um save diferente. Substituir pelo save deste aparelho?';
+        if (!(await confirmBox(question, 'Substituir'))) return;
+        result = await this.cloud.sync('push');
+      }
+      if (result === 'none') { // aparelho sem save: se a conta tiver um, ele vem para cá
+        await this.syncCloud();
+        if (!(await this.store.get(`${this.prefix}sram`))) toast('Ainda não há save. Salve primeiro dentro do jogo.', true);
+      } else {
+        toast('Salvo na sua conta Google!', false, 'Nuvem');
+        this.refreshCloud();
+      }
+    } catch (err) {
+      console.warn('salvar na nuvem:', err);
+      toast('Não deu para salvar na nuvem agora. O save continua neste aparelho.', true);
+    } finally {
+      button.disabled = false;
+      label.textContent = text;
+    }
   }
 
   /** @param {'auto'|'push'|'pull'} [mode] */
@@ -131,7 +174,7 @@ class App {
       else if (result === 'uploaded' && mode === 'push') toast('Save enviado para a nuvem.', false, 'Nuvem');
       else if (result === 'none' && mode !== 'auto') toast(mode === 'push' ? 'Ainda não há save neste aparelho.' : 'Ainda não há save na nuvem.', true);
       else if (result === 'conflict') {
-        problem = 'O save deste aparelho e o da nuvem estão diferentes. No menu, escolha “Enviar para a nuvem” ou “Baixar da nuvem”.';
+        problem = 'O save deste aparelho e o da nuvem estão diferentes. No menu, escolha “Salvar no meu login Google” ou “Baixar da nuvem”.';
         if (!this.conflictWarned) toast(problem, false, 'Nuvem');
         this.conflictWarned = true;
       }
@@ -145,13 +188,15 @@ class App {
     this.refreshCloud(problem);
   }
 
+  /** @returns {Promise<boolean>} se o login deu certo */
   async cloudLogin() {
     try {
       await this.cloud.signIn(); // precisa sair direto do toque, senão o navegador bloqueia a janela
+      return true;
     } catch (err) {
       console.warn(err);
       const code = err.code ?? '';
-      if (/popup-closed|cancelled-popup/.test(code)) return;
+      if (/popup-closed|cancelled-popup/.test(code)) return false;
       const why = {
         'auth/configuration-not-found': 'o login ainda não foi ativado no Firebase (Authentication → Começar)',
         'auth/operation-not-allowed': 'ative o provedor Google no Firebase',
@@ -159,14 +204,13 @@ class App {
         'auth/popup-blocked': 'o navegador bloqueou a janela do Google; permita pop-ups e tente de novo',
       }[code];
       toast(`Não foi possível entrar: ${why ?? (code || err.message)}`, true);
+      return false;
     }
   }
 
-  async cloudChoose(mode) {
-    const question = mode === 'push'
-      ? 'Substituir o save da nuvem pelo deste aparelho?'
-      : 'Trocar o save deste aparelho pelo da nuvem? O atual fica guardado como “anterior”.';
-    if (await confirmBox(question, mode === 'push' ? 'Enviar' : 'Baixar')) await this.syncCloud(mode);
+  async cloudPull() {
+    const question = 'Trocar o save deste aparelho pelo da nuvem? O atual fica guardado como “anterior”.';
+    if (await confirmBox(question, 'Baixar')) await this.syncCloud('pull');
   }
 
   // ---------- atualização ----------
@@ -624,8 +668,8 @@ class App {
       install: () => this.installApp(),
       'cloud-login': () => this.cloudLogin(),
       'cloud-logout': () => this.cloud.signOut(),
-      'cloud-push': () => this.cloudChoose('push'),
-      'cloud-pull': () => this.cloudChoose('pull'),
+      'cloud-save': () => this.saveToCloud(),
+      'cloud-pull': () => this.cloudPull(),
       'export-save': () => this.exportSave(),
       'import-save': () => saveInput.click(),
       'restore-backup': () => this.restoreBackup(),

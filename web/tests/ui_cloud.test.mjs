@@ -109,3 +109,19 @@ test('aparelho com progresso próprio não é sobrescrito no primeiro login; con
   s.docs.set('eu', { sram: toBase64(new Uint8Array(10)) });
   await assert.rejects(pc.cloud.sync(), /danificado/);
 });
+
+test('botão de salvar: envia o save, mas não apaga um mais novo sem perguntar', async () => {
+  const s = server();
+  const pc = await device(s);
+  const phone = await device(s);
+  assert.equal(await pc.cloud.sync('save'), 'none');
+  pc.state.local = save(1);
+  assert.equal(await pc.cloud.sync('save'), 'uploaded');
+  assert.equal(await pc.cloud.sync('save'), 'same');
+  await phone.cloud.sync();
+  phone.state.local = save(2);
+  assert.equal(await phone.cloud.sync('save'), 'uploaded');
+  assert.equal(await pc.cloud.sync('save'), 'conflict', 'a nuvem é mais nova que o PC');
+  assert.equal(fromBase64(s.docs.get('eu').sram)[0], 2);
+  assert.equal(pc.first(), 1);
+});
