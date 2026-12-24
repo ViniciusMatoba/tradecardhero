@@ -42,8 +42,12 @@ class App {
   async init() {
     this.bind();
     this.applyAudioSettings();
-    const pwa = initPWA({ onInstallable: (yes) => { $('btn-install').hidden = !yes; } });
+    const showInstall = (yes) => { $('btn-install').hidden = !yes; $('install-field').hidden = !yes; };
+    const pwa = initPWA({
+      onInstalled: () => { showInstall(false); toast('App instalado. Procure o ícone Card Hero no celular.'); },
+    });
     this.pwa = pwa;
+    showInstall(!isStandalone());
     $('ios-hint').hidden = !(isIOS() && !isStandalone());
 
     this.modulesReady = loadModules(this.params).then((m) => { this.modules = m; return m; });
@@ -230,6 +234,16 @@ class App {
       await this.refreshBackup();
     }
     return ok;
+  }
+
+  /** Instala pelo pedido do navegador ou, se ele não houver, explica o caminho manual. */
+  async installApp() {
+    if (await this.pwa.install()) return;
+    const steps = isIOS()
+      ? 'No iPhone ou iPad, abra no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.'
+      : 'No menu do navegador (⋮), toque em “Instalar app” ou “Adicionar à tela inicial”.\n\n'
+        + 'Se a opção não aparecer, o app já pode estar instalado: procure o ícone Card Hero.';
+    await confirmBox(steps, 'Entendi');
   }
 
   async exportSave() {
@@ -444,7 +458,7 @@ class App {
     $('btn-home-import').onclick = () => saveInput.click();
     $('btn-home-settings').onclick = () => this.menu.open('video');
     $('btn-dev-rom').onclick = () => this.loadDevRom();
-    $('btn-install').onclick = () => this.pwa.install();
+    $('btn-install').onclick = () => this.installApp();
 
     $('btn-menu').onclick = () => this.menu.open();
     $('btn-pause').onclick = () => this.togglePause();
@@ -465,6 +479,7 @@ class App {
       },
       mute: () => this.settings.set('sound', !this.settings.get('sound')),
       fullscreen: () => this.toggleFullscreen(),
+      install: () => this.installApp(),
       'export-save': () => this.exportSave(),
       'import-save': () => saveInput.click(),
       'restore-backup': () => this.restoreBackup(),

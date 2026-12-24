@@ -359,7 +359,7 @@ small { display: block; color: var(--muted); font-size: .76rem; font-weight: 400
 
 #confirm { width: min(360px, calc(100vw - 32px)); }
 #confirm[open] { display: flex; flex-direction: column; gap: 18px; padding: 20px; }
-#confirm p { line-height: 1.5; }
+#confirm p { line-height: 1.5; white-space: pre-line; }
 
 #toasts {
   position: fixed; left: 0; right: 0; top: calc(56px + var(--sat)); z-index: 50;

@@ -1,23 +1,24 @@
 /** Service worker (uso offline) e instalação como aplicativo. */
 
-export function initPWA({ onInstallable }) {
+export function initPWA({ onInstalled }) {
   let prompt = null;
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     prompt = e;
-    onInstallable(true);
   });
-  window.addEventListener('appinstalled', () => { prompt = null; onInstallable(false); });
+  window.addEventListener('appinstalled', () => { prompt = null; onInstalled(); });
 
   register();
 
   return {
+    /** Abre o pedido de instalação do navegador; false se ele não ofereceu um. */
     async install() {
-      if (!prompt) return;
-      prompt.prompt();
-      await prompt.userChoice.catch(() => {});
-      prompt = null;
-      onInstallable(false);
+      if (!prompt) return false;
+      const event = prompt;
+      prompt = null; // cada evento só vale uma vez
+      event.prompt();
+      await event.userChoice.catch(() => {});
+      return true;
     },
     /** Guarda no cache tudo que a página já carregou (inclui dependências dos módulos). */
     async cacheLoaded() {
