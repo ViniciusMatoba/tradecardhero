@@ -3,7 +3,11 @@
  * A ROM NUNCA entra aqui: ela fica só no IndexedDB. Arquivos de ROM/save e rotas de desenvolvimento
  * são ignorados.
  */
-const CACHE = 'cardhero-v1';
+// tools/publicar.py troca estas duas linhas; como o arquivo muda a cada publicação, o navegador
+// instala o worker novo e a página se atualiza sozinha
+const VERSION = 'c5232a1f4f';
+const ARQUIVOS = ["./core/apu.js", "./core/bus.js", "./core/cart.js", "./core/cpu.js", "./core/gbc.js", "./core/ppu.js", "./index.html", "./manifest.webmanifest", "./pack/icones.json", "./pack/icones.png", "./package.json", "./render/canvas2d.js", "./render/compose.js", "./render/dialog.js", "./render/gl.js", "./render/pack.js", "./render/renderer.js", "./text/pt.json", "./text/translator.js", "./ui/app.js", "./ui/audio-worklet.js", "./ui/audio.js", "./ui/emulator.js", "./ui/icons/apple-touch-icon.png", "./ui/icons/icon-192.png", "./ui/icons/icon-512.png", "./ui/icons/icon.svg", "./ui/icons/maskable-512.png", "./ui/input.js", "./ui/layout.js", "./ui/make-icons.mjs", "./ui/menu.js", "./ui/mockcore.js", "./ui/modules.js", "./ui/pwa.js", "./ui/render-classic.js", "./ui/rom.js", "./ui/settings.js", "./ui/sidebar.js", "./ui/storage.js", "./ui/style.css", "./ui/touch-math.js", "./ui/touch.js"];
+const CACHE = `cardhero-${VERSION}`;
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
   './ui/style.css', './ui/app.js', './ui/audio.js', './ui/audio-worklet.js', './ui/emulator.js',
@@ -34,7 +38,7 @@ async function store(cache, url) {
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await Promise.all([...SHELL, ...OPTIONAL].map((path) => store(cache, new URL(path, self.location).href)));
+    await Promise.all([...new Set([...SHELL, ...OPTIONAL, ...ARQUIVOS])].map((path) => store(cache, new URL(path, self.location).href)));
     await self.skipWaiting();
   })());
 });
@@ -69,7 +73,8 @@ self.addEventListener('fetch', (event) => {
       (await cache.match(request, { ignoreSearch: navigation }))
       ?? (navigation ? await cache.match(new URL('./index.html', self.location).href) : undefined);
 
-    const network = fetch(request).then(async (res) => {
+    // sempre confere com o servidor: o cache HTTP do GitHub Pages seguraria a versão velha por 10 min
+    const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then(async (res) => {
       if (res.ok && res.type === 'basic') {
         const key = navigation ? url.origin + url.pathname : request;
         await cache.put(key, res.clone());

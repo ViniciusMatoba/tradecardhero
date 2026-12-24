@@ -35,6 +35,38 @@ export function initPWA({ onInstalled }) {
   };
 }
 
+const CHECK_MS = 5 * 60 * 1000;
+
+/**
+ * Procura versão nova ao voltar para o jogo e de tempos em tempos. `apply` recarrega a página;
+ * se devolver false (hora ruim), é chamado de novo na próxima oportunidade.
+ */
+export function watchUpdates(apply) {
+  const sw = navigator.serviceWorker;
+  if (!sw || !window.isSecureContext) return;
+  let controlled = !!sw.controller;
+  let pending = false;
+  let applying = false;
+  const tryApply = async () => {
+    if (!pending || applying) return;
+    applying = true;
+    if (await apply()) pending = false;
+    applying = false;
+  };
+  const check = () => sw.getRegistration().then((r) => r?.update()).catch(() => {});
+  sw.addEventListener('controllerchange', () => {
+    if (controlled) pending = true; // na primeira visita não há o que atualizar
+    controlled = true;
+    tryApply();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) check();
+    tryApply();
+  });
+  setInterval(() => { check(); tryApply(); }, CHECK_MS);
+  sw.ready.then(check).catch(() => {});
+}
+
 function register() {
   if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
   navigator.serviceWorker.register('sw.js').catch((err) => console.warn('Service worker não registrado:', err));

@@ -10,7 +10,7 @@ import { TouchPad } from './touch.js';
 import { Layout } from './layout.js';
 import { Sidebar } from './sidebar.js';
 import { Menu, toast, confirmBox, keyLabel, BUTTON_LABELS } from './menu.js';
-import { initPWA, isIOS, isStandalone } from './pwa.js';
+import { initPWA, isIOS, isStandalone, watchUpdates } from './pwa.js';
 
 const $ = (id) => document.getElementById(id);
 const SPEEDS = [1, 1.5, 2, 3, 4];
@@ -47,6 +47,7 @@ class App {
       onInstalled: () => { showInstall(false); toast('App instalado. Procure o ícone Card Hero no celular.'); },
     });
     this.pwa = pwa;
+    watchUpdates(() => this.applyUpdate());
     showInstall(!isStandalone());
     $('ios-hint').hidden = !(isIOS() && !isStandalone());
 
@@ -63,6 +64,36 @@ class App {
     }
     if (LOCAL) this.probeDevRom();
     await this.showHome();
+    await this.afterUpdate();
+  }
+
+  // ---------- atualização ----------
+  /** Recarrega com a versão nova sem perder a partida; false = agora não dá. */
+  async applyUpdate() {
+    // recarregar agora perderia o arquivo que está sendo escolhido ou uma pergunta aberta
+    if (this.starting || this.picking || document.querySelector('dialog[open]')) return false;
+    let resume = false;
+    if (this.emu) {
+      if (!document.hidden) {
+        if (!this.updateNotice) toast('Atualização baixada: entra quando você sair do jogo por um instante.');
+        this.updateNotice = true;
+        return false;
+      }
+      await this.emu.saveAll();
+      resume = true;
+    }
+    sessionStorage.setItem('cardhero.updated', resume ? 'resume' : 'home');
+    location.reload();
+    return true;
+  }
+
+  /** Depois de recarregar por uma atualização: avisa e volta para a partida. */
+  async afterUpdate() {
+    const updated = sessionStorage.getItem('cardhero.updated');
+    if (!updated) return;
+    sessionStorage.removeItem('cardhero.updated');
+    toast('Jogo atualizado.');
+    if (updated === 'resume') await this.play(true);
   }
 
   async probeDevRom() {
@@ -442,8 +473,16 @@ class App {
     drop.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); romInput.click(); }
     });
-    romInput.addEventListener('change', () => { this.pickRom(romInput.files[0]); romInput.value = ''; });
-    saveInput.addEventListener('change', () => { this.importSave(saveInput.files[0]); saveInput.value = ''; });
+    // enquanto um arquivo está sendo escolhido ou lido, a atualização espera
+    for (const [input, use] of [[romInput, (f) => this.pickRom(f)], [saveInput, (f) => this.importSave(f)]]) {
+      input.addEventListener('click', () => { this.picking = true; });
+      input.addEventListener('cancel', () => { this.picking = false; });
+      input.addEventListener('change', async () => {
+        const file = input.files[0];
+        input.value = '';
+        try { await use(file); } finally { this.picking = false; }
+      });
+    }
     window.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
     window.addEventListener('dragleave', () => drop.classList.remove('over'));
     window.addEventListener('drop', (e) => {
