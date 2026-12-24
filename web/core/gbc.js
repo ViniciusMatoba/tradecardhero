@@ -118,6 +118,14 @@ export class GameBoy {
     return this.apu.take();
   }
 
+  /** Quantas vezes mais rapido que o normal o jogo esta rodando (so afeta o audio). */
+  setAudioPace(pace) {
+    pace = pace > 0 ? pace : 1;
+    if (pace === this.apu.pace) return;
+    this.apu.run(this.bus.cycles);
+    this.apu.pace = pace;
+  }
+
   /**
    * Estado de video do ultimo quadro. Os arrays sao referencias vivas (sem copia): use antes do proximo runFrame().
    * lcdc/scx/scy/wx/wy sao os valores da linha 0; `lineRegs` traz os cinco por linha.
@@ -167,6 +175,7 @@ export class GameBoy {
   /**
    * Chama fn(regs) antes de executar a instrucao em banco:endereco. Nao altera a ROM.
    * `regs` e um objeto reutilizado (somente leitura). Retorna uma funcao que remove o hook.
+   * Se o hook estiver na entrada de uma rotina e fn devolver 'ret', a rotina e pulada.
    */
   addExecHook(bank, addr, fn) {
     addr &= 0xFFFF;

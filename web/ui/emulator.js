@@ -27,6 +27,29 @@ export function stepsFor(acc, max) {
   return { frames, acc };
 }
 
+// Rotina de música do Card Hero (chamada pela interrupção do timer): 70:4003, um `jp $422F`
+const MUSIC_BANK = 0x70;
+const MUSIC_TICK = 0x4003;
+
+/**
+ * Com o jogo acelerado, deixa a música andar no ritmo normal: a rotina dela só roda em 1 de cada
+ * `speed()` chamadas. Junto com `setAudioPace`, o tom e o andamento não mudam.
+ */
+export function steadyMusic(gb, rom, speed) {
+  const at = MUSIC_BANK * 0x4000 + (MUSIC_TICK - 0x4000);
+  if (!gb.addExecHook || rom[at] !== 0xc3 || rom[at + 1] !== 0x2f || rom[at + 2] !== 0x42) return false;
+  let due = 0;
+  gb.addExecHook(MUSIC_BANK, MUSIC_TICK, () => {
+    const now = speed();
+    if (now <= 1) { due = 0; return undefined; }
+    due += 1 / now;
+    if (due < 1 - 1e-9) return 'ret';
+    due -= 1;
+    return undefined;
+  });
+  return true;
+}
+
 /** Junta os pedaços de áudio e, em velocidade > 1, decima para caber no tempo real. */
 export function mixDown(chunks, speed) {
   const frames = chunks.reduce((s, c) => s + (c.length >> 1), 0);
@@ -114,6 +137,8 @@ export class Emulator {
     this.sramHash = this.hashRam(this.gb.saveRam());
     this.ramVersion = this.gb.ramVersion;
     this.createTranslator();
+    this.pace = 1;
+    steadyMusic(this.gb, rom, () => this.pace);
   }
 
   createTranslator() {
@@ -253,6 +278,9 @@ export class Emulator {
     if (this.paused) { this.acc = 0; return; }
     if (elapsed > 250 || elapsed < 0) elapsed = FRAME_MS; // voltou de uma pausa longa
     const speed = this.input.turbo ? Math.max(4, this.settings.get('speed')) : this.settings.get('speed');
+    this.pace = speed;
+    // com o núcleo cuidando do ritmo, o áudio já sai na duração real e não precisa ser decimado
+    this.gb.setAudioPace?.(speed);
     this.acc += elapsed * speed;
     const { frames, acc } = stepsFor(this.acc, Math.ceil(speed * 4));
     this.acc = acc;
@@ -265,7 +293,7 @@ export class Emulator {
         // aparelho lento em velocidade alta: não trava a interface
         if (performance.now() - started > 60) { this.acc = 0; break; }
       }
-      if (chunks.length) this.audio.push(mixDown(chunks, speed));
+      if (chunks.length) this.audio.push(mixDown(chunks, this.gb.setAudioPace ? 1 : speed));
       this.render();
     }
 

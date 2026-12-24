@@ -130,3 +130,8 @@ em navegador**; a folga indica que deve rodar a 60 fps, mas isso precisa ser con
 
 ## Para o agente do link (futuro)
 `Bus.writeSc/serialDone` é o ponto de extensão: hoje o clock interno completa com `$FF` e o externo nunca completa.
+
+## Som com o jogo acelerado
+`setAudioPace(n)` faz cada amostra cobrir n vezes mais tempo emulado, com osciladores e envelopes no
+ritmo normal. `ui/emulator.js` (`steadyMusic`) pula a rotina de música do jogo (70:4003) para ela rodar
+só 1 vez a cada n chamadas. Tom e andamento ficam como em 1×.
