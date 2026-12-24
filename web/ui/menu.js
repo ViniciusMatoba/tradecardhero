@@ -15,18 +15,19 @@ export function keyLabel(code) {
   return named[code] ?? code.replace(/^(Key|Digit)/, '').replace(/^Numpad/, 'Num ');
 }
 
-export function toast(message, bad = false) {
+export function toast(message, bad = false, tag = bad ? 'Ops' : 'Aviso') {
   const box = document.getElementById('toasts');
   const el = document.createElement('div');
   el.className = bad ? 'toast bad' : 'toast';
   el.textContent = message;
+  el.dataset.tag = tag; // vira a etiqueta da caixa, como o nome de quem fala no jogo
   // um diálogo modal fica na camada de cima: os avisos vão para dentro dele
   const dialogs = document.querySelectorAll('dialog[open]');
   const host = dialogs.length ? dialogs[dialogs.length - 1] : document.body;
   if (box.parentElement !== host) host.append(box);
   box.append(el);
   while (box.children.length > 3) box.firstChild.remove();
-  setTimeout(() => el.remove(), bad ? 6000 : 2600);
+  setTimeout(() => el.remove(), bad || message.length > 40 ? 6000 : 2600);
 }
 
 /** @returns {Promise<boolean>} */
