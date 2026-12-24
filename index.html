@@ -53,7 +53,7 @@
 
       <div id="home-extra">
         <button type="button" class="btn ghost" id="btn-dev-rom" hidden>Usar ROM de desenvolvimento</button>
-        <button type="button" class="btn ghost" id="btn-install" hidden>Instalar como aplicativo</button>
+        <button type="button" class="btn" id="btn-install" hidden>Baixar o app no celular</button>
         <p class="hint" id="ios-hint" hidden>No iPhone/iPad: toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>. O app instalado tem armazenamento próprio: escolha a ROM nele (e importe o save, se quiser).</p>
       </div>
     </div>
@@ -146,6 +146,11 @@
     <div class="menu-body">
       <section data-panel="game">
         <button type="button" class="btn primary big in-game" data-close>Voltar ao jogo</button>
+
+        <div class="field" id="install-field" hidden>
+          <button type="button" class="btn" data-act="install">Baixar o app no celular</button>
+          <small>ícone na tela inicial, tela cheia e jogo sem internet</small>
+        </div>
 
         <div class="field in-game">
           <span class="label">Velocidade</span>
