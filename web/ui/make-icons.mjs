@@ -18,14 +18,17 @@ const C = {
   yellow: '#ffe23a', orange: '#ff9a12',
 };
 
-const grid = Array.from({ length: SIZE }, () => Array(SIZE).fill(C.bg));
-const dot = (x, y, c) => { if (x >= 0 && y >= 0 && x < SIZE && y < SIZE) grid[y][x] = c; };
+let W = SIZE;
+let H = SIZE;
+let ox = 0;        // deslocamento do desenho dentro da tela
+let grid = Array.from({ length: H }, () => Array(W).fill(C.bg));
+const dot = (x, y, c) => { if (x + ox >= 0 && y >= 0 && x + ox < W && y < H) grid[y][x + ox] = c; };
 const rect = (x, y, w, h, c) => { for (let j = y; j < y + h; j++) for (let i = x; i < x + w; i++) dot(i, j, c); };
 
 /** polígono preenchido (vértices em coordenadas da grade) */
 function poly(points, c) {
-  for (let y = 0; y < SIZE; y++) {
-    for (let x = 0; x < SIZE; x++) {
+  for (let y = 0; y < H; y++) {
+    for (let x = -ox; x < W - ox; x++) {
       let inside = false;
       for (let i = 0, j = points.length - 1; i < points.length; j = i++) {
         const [xi, yi] = points[i];
@@ -44,11 +47,11 @@ function outlined(draw, c = C.ink) {
   const before = grid.map((row) => row.slice());
   draw();
   const painted = grid.map((row, y) => row.map((v, x) => v !== before[y][x]));
-  for (let y = 0; y < SIZE; y++) {
-    for (let x = 0; x < SIZE; x++) {
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
       if (painted[y][x]) continue;
       if ([[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]]
-        .some(([dx, dy]) => painted[y + dy]?.[x + dx])) dot(x, y, c);
+        .some(([dx, dy]) => painted[y + dy]?.[x + dx])) dot(x - ox, y, c);
     }
   }
 }
@@ -58,6 +61,7 @@ rect(10, 0, 44, SIZE, C.ray1);
 rect(18, 0, 28, SIZE, C.ray2);
 rect(26, 0, 12, SIZE, C.ray3);
 
+function cards() {
 // ---------- carta de trás ----------
 outlined(() => poly([[9, 9], [28, 4], [35, 32], [16, 37]], C.white));
 poly([[11.5, 11], [26.5, 7], [32.5, 30], [17.5, 34]], C.red);
@@ -84,6 +88,9 @@ for (const [x, y] of [[29, 28], [34, 29], [39, 30]]) {       // pedras de energi
   rect(x, y, 2, 2, C.gem);
 }
 
+}
+cards();
+
 // ---------- letreiro ----------
 const FONT = {
   C: ['.###', '#...', '#...', '#...', '.###'],
@@ -94,9 +101,7 @@ const FONT = {
   E: ['####', '#...', '###.', '#...', '####'],
   O: ['.##.', '#..#', '#..#', '#..#', '.##.'],
 };
-function word(text, y) {
-  const width = text.length * 10 - 2;                        // letras de 8 pontos e 2 de espaço
-  const left = Math.round((SIZE - width) / 2);
+function word(text, y, left = Math.round((SIZE - (text.length * 10 - 2)) / 2)) {   // letras de 8 pontos e 2 de espaço
   outlined(() => {
     [...text].forEach((ch, n) => {
       FONT[ch].forEach((row, j) => {
@@ -163,19 +168,24 @@ function png(side, { art = 1, radius = 0 } = {}) {
     chunk('IHDR', head), chunk('IDAT', deflateSync(raw, { level: 9 })), chunk('IEND', Buffer.alloc(0))]);
 }
 
-function svg() {
+/** um retângulo por sequência de pontos da mesma cor; pontos vazios ficam transparentes */
+function paths() {
   const parts = [];
-  for (let y = 0; y < SIZE; y++) {
-    for (let x = 0; x < SIZE;) {
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W;) {
       let w = 1;
-      while (x + w < SIZE && grid[y][x + w] === grid[y][x]) w++;
-      parts.push(`<path fill="${grid[y][x]}" d="M${x} ${y}h${w}v1h-${w}z"/>`);
+      while (x + w < W && grid[y][x + w] === grid[y][x]) w++;
+      if (grid[y][x]) parts.push(`<path fill="${grid[y][x]}" d="M${x} ${y}h${w}v1h-${w}z"/>`);
       x += w;
     }
   }
+  return parts.join('');
+}
+
+function svg() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${SIZE} ${SIZE}" shape-rendering="crispEdges">`
     + `<clipPath id="r"><rect width="${SIZE}" height="${SIZE}" rx="11"/></clipPath>`
-    + `<g clip-path="url(#r)">${parts.join('')}</g></svg>\n`;
+    + `<g clip-path="url(#r)">${paths()}</g></svg>\n`;
 }
 
 mkdirSync(OUT, { recursive: true });
@@ -184,4 +194,15 @@ writeFileSync(path.join(OUT, 'icon-512.png'), png(512, { radius: 0.17 }));
 writeFileSync(path.join(OUT, 'maskable-512.png'), png(512, { art: 0.74 }));
 writeFileSync(path.join(OUT, 'apple-touch-icon.png'), png(180));
 writeFileSync(path.join(OUT, 'icon.svg'), svg());
+
+// letreiro da tela inicial: as cartas e “CARD HERO” numa linha, sem fundo
+[W, H] = [86, 52];
+grid = Array.from({ length: H }, () => Array(W).fill(null));
+ox = 12;
+cards();
+ox = 0;
+word('CARD', 40, 2);
+word('HERO', 40, 46);
+writeFileSync(path.join(OUT, 'logo.svg'),
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W * 4}" height="${H * 4}" shape-rendering="crispEdges">${paths()}</svg>\n`);
 console.log('ícones gerados em', OUT);
