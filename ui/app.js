@@ -75,7 +75,7 @@ class App {
     let resume = false;
     if (this.emu) {
       if (!document.hidden) {
-        if (!this.updateNotice) toast('Atualização baixada: entra quando você sair do jogo por um instante.');
+        if (!this.updateNotice) toast('Baixada! Ela entra quando você sair do jogo por um instante.', false, 'Atualização');
         this.updateNotice = true;
         return false;
       }
@@ -92,7 +92,7 @@ class App {
     const updated = sessionStorage.getItem('cardhero.updated');
     if (!updated) return;
     sessionStorage.removeItem('cardhero.updated');
-    toast('Jogo atualizado.');
+    toast('Jogo atualizado.', false, 'Atualização');
     if (updated === 'resume') await this.play(true);
   }
 
