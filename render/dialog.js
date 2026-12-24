@@ -63,12 +63,18 @@ export function boxColors(pixels, rect) {
     }
   }
   let best = 0xffffffff, n = 0;
-  for (const [c, k] of count) if (k > n) { best = c; n = k; }
+  // `paper`: o fundo é a cor clara mais frequente, mesmo que as letras ocupem mais área
+  const luma = (c) => 0.299 * (c & 255) + 0.587 * ((c >> 8) & 255) + 0.114 * ((c >> 16) & 255);
+  for (const [c, k] of count) if (k > n && (!rect.paper || luma(c) > 128)) { best = c; n = k; }
   const r = best & 255, g = (best >> 8) & 255, b = (best >> 16) & 255;
   const light = 0.299 * r + 0.587 * g + 0.114 * b > 128;
   const css = (a) => `rgb(${a[0]},${a[1]},${a[2]})`;
   const mix = (t, to) => css([r, g, b].map((v, i) => Math.round(v + (to[i] - v) * t)));
+  // cor das letras: a segunda mais frequente que contraste com o fundo
+  let ink = null, m = 0;
+  for (const [c, k] of count) if (k > m && Math.abs(luma(c) - luma(best)) > 50) { ink = c; m = k; }
   return {
+    ink: ink === null ? (light ? '#171a2b' : '#f6f6f0') : css([ink & 255, (ink >> 8) & 255, (ink >> 16) & 255]),
     key: best >>> 0,
     flat: count.size < 2, // tela apagada ou em transicao: nao ha texto para cobrir
     fill: css([r, g, b]),
@@ -193,7 +199,9 @@ function drawLabel(ctx, label, colors, s, ox, oy) {
   const font = (size) => `600 ${size * s}px ${FONT_STACK}`;
   const measure = (t, size) => { ctx.font = font(size); return ctx.measureText(t).width / s; };
   const { size, lines } = layoutText(label.text, label.w - 1, label.h - 0.4, measure, { max: 7.4, min: 4 });
-  ctx.fillStyle = label.ink && colors.text === '#171a2b' ? label.ink : colors.text; // cor própria só em fundo claro
+  // 'auto' repete a cor das letras originais; cor fixa só vale em fundo claro
+  ctx.fillStyle = label.ink === 'auto' ? colors.ink
+    : label.ink && colors.text === '#171a2b' ? label.ink : colors.text;
   ctx.font = font(size);
   ctx.textBaseline = 'middle';
   // uma linha só fica centrada na altura; blocos começam no topo

@@ -107,7 +107,7 @@ export class Renderer {
     const n = d.speakerRect;
     const key = `${s}|${colors.key}|${d.x},${d.y},${d.w},${d.h}|${n ? `${n.x},${n.y},${n.w},${n.h}` : ''}|`
       + `${d.speaker}|${d.text}`
-      + labels.map((l) => `|${l.colors.key},${l.x},${l.y},${l.w},${l.h},${l.text},${l.ink ?? ''}`).join('');
+      + labels.map((l) => `|${l.colors.key},${l.colors.ink},${l.x},${l.y},${l.w},${l.h},${l.text},${l.ink ?? ''}`).join('');
     if (this._ui?.key === key) return this._ui;
     if (d.labels) d = { ...d, labels };
     if (!(d.w > 0) && !labels.length) return null;
