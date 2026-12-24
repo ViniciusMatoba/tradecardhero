@@ -116,7 +116,7 @@ h1 {
 }
 body[data-layout="portrait"] #play {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-rows: 48px auto minmax(0, 1fr) auto;
+  grid-template-rows: 48px minmax(0, 1fr) calc(var(--pad-h, 300px) - 60px) 60px;
   grid-template-areas: "bar bar" "stage stage" "left right" "select start";
 }
 body[data-layout="landscape"] #play {

@@ -82,6 +82,15 @@ test('layout cabe em celulares, tablets e computador mantendo 10:9', () => {
       }
     }
   }
+  // em retrato: controles com 40% da altura; com `fill` a imagem cresce até ocupar o resto
+  const normal = computeLayout({ width: 375, height: 812, touch: true });
+  const cheio = computeLayout({ width: 375, height: 812, touch: true, fill: true });
+  assert.equal(cheio.padH, Math.round(812 * 0.4));
+  assert.equal(cheio.screenW, normal.screenW);
+  assert.ok(cheio.screenH > normal.screenH * 1.25 && cheio.screenH <= normal.screenH * 1.35);
+  assert.ok(48 + cheio.screenH + 8 + cheio.padH <= 812 + 1);
+  assert.equal(computeLayout({ width: 812, height: 375, touch: true, fill: true }).screenH,
+    computeLayout({ width: 812, height: 375, touch: true }).screenH, 'deitado não estica');
   assert.equal(computeLayout({ width: 1280, height: 800, touch: false }).panels, true);
   assert.equal(computeLayout({ width: 900, height: 800, touch: false }).panels, false);
 });

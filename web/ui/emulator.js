@@ -204,9 +204,12 @@ export class Emulator {
     this.size = { w, h };
     if (!this.renderer) return;
     try {
-      this.renderer.resize(w, h);
+      // imagem esticada na altura: desenha em 10:9 na resolução da altura e estreita pelo CSS
+      const stretch = Math.max(1, h / w / 0.9);
+      this.renderer.resize(w * stretch, h);
       // o renderizador pode ajustar o canvas (pixels inteiros): a moldura acompanha
       const canvas = this.screen.querySelector('canvas');
+      if (canvas && stretch > 1.001) canvas.style.width = `${parseFloat(canvas.style.width) / stretch}px`;
       this.screen.style.width = canvas?.style.width || `${w}px`;
       this.screen.style.height = canvas?.style.height || `${h}px`;
     } catch (err) {

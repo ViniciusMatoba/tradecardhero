@@ -17,6 +17,7 @@ export const DEFAULTS = Object.freeze({
   colorCorrection: false,
   integerScale: false,
   ambient: true,
+  fill: true,              // em retrato, estica a imagem para o jogo ficar maior
   icons: true,             // ícones da interface redesenhados (web/pack)
   translation: true,
   sound: true,
