@@ -89,6 +89,14 @@ const isGlyph = (c) => c >= 0 && c !== SPACE;
 const isKana = (c) => (c >= 0x3e && c <= 0x8a) || c === 0x8c || (c >= 0x8e && c <= 0xcf) ||
   (c >= 0xd1 && c <= 0xde) || c === 0xe0 || (c >= 0xe3 && c <= 0xe6);
 
+// Avisos de comando da batalha ("qual?", "mover?"): o jogo os desenha com sprites de letras azuis.
+// Chave: FNV-1a dos bytes dos tiles da fileira; o desenho em si nao fica aqui.
+const PROMPTS = {
+  '64a56ffd': 'Mover?', '892af681': 'Usar?', '0d27c3a5': 'Alvo?', '8ae8e419': 'Qual?',
+  ad9a240f: 'Onde?', '06154b97': 'Para onde?', be4d9c25: 'Chamar?',
+};
+const PROMPT_INK = '#2748b0';
+
 /**
  * Desenho de um tile: 8 bytes com os pixels de tinta de cada linha, segundo o criterio `ink` (recebe os
  * dois planos da linha). null se nao ha tinta.
@@ -171,7 +179,7 @@ export class Translator {
     if (!this.active) return null;
     const video = this.gb.getVideoState();
     const box = this.#updateBattle(video) ?? this.#updateDialog(video);
-    const labels = this.#scanScreen(video, box);
+    const labels = [...this.#scanScreen(video, box), ...this.#prompts(video)];
     if (!labels.length) return box;
     if (box) return { ...box, labels };
     return { x: -16, y: -16, w: 0, h: 0, speaker: null, text: '', labels };
@@ -474,6 +482,40 @@ export class Translator {
       }
     }
     return null;
+  }
+
+  // ---------- avisos de comando (sprites) ----------
+  /** @returns {Label[]} */
+  #prompts(video) {
+    const state = this.#read(0xc0b1);
+    const { oam, lcdc, vram0, vram1 } = video;
+    if ((state !== 0x0a && state !== 0x0b) || !oam || !(lcdc & 0x02) || lcdc & 0x04) return [];
+    const rows = new Map();
+    for (let i = 0; i < 160; i += 4) {
+      const y = oam[i] - 16;
+      const x = oam[i + 1] - 8;
+      if (y < 0 || y >= 144 || x < 0 || x >= 160) continue;
+      if (!rows.has(y)) rows.set(y, []);
+      rows.get(y).push({ x, tile: oam[i + 2], attr: oam[i + 3] });
+    }
+    const labels = [];
+    for (const [y, sprites] of rows) {
+      sprites.sort((a, b) => a.x - b.x);
+      for (let start = 0, end = 1; end <= sprites.length; end++) {
+        if (end < sprites.length && sprites[end].x - sprites[end - 1].x === 8) continue;
+        const run = sprites.slice(start, end);
+        start = end;
+        if (run.length < 3 || run.length > 6) continue;
+        const bytes = run.flatMap((s) => Array.from(
+          (s.attr & 8 && vram1 ? vram1 : vram0).subarray(s.tile * 16, s.tile * 16 + 16)));
+        const text = PROMPTS[fnv1a(bytes)];
+        if (!text) continue;
+        const x = run[0].x;
+        // o portugues pode ser um pouco mais largo que o japones
+        labels.push({ x, y, w: Math.min(160 - x, Math.max(run.length * 8, 44)), h: 8, text, ink: PROMPT_INK });
+      }
+    }
+    return labels;
   }
 
   // ---------- textos fixos: leitura dos tiles visiveis ----------

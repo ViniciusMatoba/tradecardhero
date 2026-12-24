@@ -257,6 +257,7 @@
 61:62F0 No que você tá pensando? Que cara esquisito, {P}...
 61:6310 Não dá pra mover e subir de nível ao mesmo tempo!
 61:6330 Concentrar agora não adianta!
+61:6346 A Super Carta não pode ser chamada direto.
 61:63EF O número de Pedras e outras coisas complicadas...
 61:640D ...deixem tudo comigo, e se concentrem na batalha.
 61:6434 Então, como a Kumi quer, você começa, {P}.

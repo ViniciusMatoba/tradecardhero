@@ -144,3 +144,7 @@ Onde faltam: 78 (dicas de cartas), 30 (perfis), 4F (regras), 11, 02, 13 (menus/p
 - Durante a rolagem de uma caixa de diálogo, um nome ou contagem dela pode receber um label por alguns
   quadros.
 - Motor `6B:48E7`: conferido só com o computador de treino, não com os oponentes da história.
+
+## Avisos de comando da batalha
+"Qual?", "Mover?" e afins são desenhados com **sprites** (OAM), não como texto. O tradutor reconhece a
+fileira pelo hash FNV-1a dos tiles (`PROMPTS` em `translator.js`) e devolve um label no lugar.

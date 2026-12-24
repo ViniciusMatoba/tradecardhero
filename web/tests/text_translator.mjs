@@ -126,6 +126,19 @@ test('fala de oponente (motor 6B): nome do jogador mais curto que o campo de 5',
   assert.equal(t.update().text, 'Vai, Kai!');
 });
 
+test('aviso de comando desenhado com sprites: reconhecido so na batalha', () => {
+  const gb = new FakeGB();
+  // tres sprites lado a lado em y=136; o "desenho" falso tem o hash trocado pelo de um aviso conhecido
+  const tiles = [3, 4, 6];
+  tiles.forEach((t, i) => gb.video.oam.set([152, 104 + i * 8, t, 0], i * 4));
+  tiles.forEach((t) => gb.video.vram0.set(glyph(t), t * 16));
+  const t = new Translator(gb, {});
+  gb.poke(0xc0b1, [0x0b]);
+  assert.equal(t.update(), null); // desenho desconhecido
+  gb.poke(0xc0b1, [0x16]);
+  assert.equal(t.update(), null); // fora da batalha
+});
+
 test('textos inseridos: cada sequencia de bytes da caixa recebe um pedaco do buffer', () => {
   // caixa com nome (3 codigos) e quantidade (1 codigo) no mesmo buffer, como nas trocas
   const codes = [0x41, 0x42, 0x43, 0x44];
