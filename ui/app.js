@@ -2,6 +2,7 @@
 import { Store, requestPersistence } from './storage.js';
 import { Settings, DEFAULT_KEYS } from './settings.js';
 import { validateRom, fnv1a } from './rom.js';
+import { CloudSave, firebaseBackend } from './cloud.js';
 import { loadModules } from './modules.js';
 import { Emulator } from './emulator.js';
 import { AudioOutput } from './audio.js';
@@ -34,6 +35,8 @@ class App {
     this.hasBackup = false;
     this.starting = false;
     this.releaseLock = null;
+    /** @type {CloudSave|null} */
+    this.cloud = null;
     this.menu = new Menu(this);
   }
 
@@ -65,6 +68,97 @@ class App {
     if (LOCAL) this.probeDevRom();
     await this.showHome();
     await this.afterUpdate();
+    this.initCloud();
+  }
+
+  // ---------- save na nuvem ----------
+  async initCloud() {
+    if (this.cloud) return;
+    try {
+      const config = (await import('../cloud-config.js')).default;
+      if (config) this.useCloud(await firebaseBackend(config));
+    } catch (err) {
+      // sem internet: tenta de novo quando a conexão voltar
+      console.warn('save na nuvem indisponível:', err);
+      window.addEventListener('online', () => this.initCloud(), { once: true });
+    }
+  }
+
+  useCloud(backend) {
+    this.cloud = new CloudSave({
+      backend,
+      readLocal: async () => {
+        await this.emu?.saveSram(true);
+        return this.store.get(`${this.prefix}sram`);
+      },
+      writeLocal: async (record) => {
+        await this.replaceSave(record, await this.store.get(`${this.prefix}sram`));
+      },
+      meta: {
+        get: () => this.store.get(`${this.prefix}cloud`),
+        set: (value) => this.store.set(`${this.prefix}cloud`, value),
+      },
+      onUser: () => { this.refreshCloud(); this.syncCloud(); },
+    });
+    this.cloud.start();
+    $('cloud-home').hidden = false;
+    $('cloud-menu').hidden = false;
+    this.refreshCloud();
+    setInterval(() => { if (this.emu && !document.hidden) this.syncCloud(); }, 60000);
+    window.addEventListener('online', () => this.syncCloud());
+  }
+
+  refreshCloud(problem = '') {
+    const { user, syncedAt } = this.cloud;
+    for (const el of document.querySelectorAll('[data-cloud="in"]')) el.hidden = !user;
+    for (const el of document.querySelectorAll('[data-cloud="out"]')) el.hidden = !!user;
+    let text = 'Entre com sua conta Google para guardar o save na nuvem.';
+    if (user) {
+      const when = syncedAt ? ` · sincronizado às ${new Date(syncedAt).toLocaleTimeString('pt-BR', { timeStyle: 'short' })}` : '';
+      text = problem || `Nuvem: ${user.email}${when}`;
+    }
+    for (const el of document.querySelectorAll('[data-cloud="status"]')) el.textContent = text;
+  }
+
+  /** @param {'auto'|'push'|'pull'} [mode] */
+  async syncCloud(mode = 'auto') {
+    if (!this.cloud?.user || this.syncing) return;
+    this.syncing = true; // trocar o save recarrega a tela inicial, que pediria outra sincronização
+    let problem = '';
+    try {
+      const result = await this.cloud.sync(mode, { playing: !!this.emu });
+      if (result === 'downloaded') toast('Save recebido da nuvem.', false, 'Nuvem');
+      else if (result === 'uploaded' && mode === 'push') toast('Save enviado para a nuvem.', false, 'Nuvem');
+      else if (result === 'none' && mode !== 'auto') toast(mode === 'push' ? 'Ainda não há save neste aparelho.' : 'Ainda não há save na nuvem.', true);
+      else if (result === 'conflict') {
+        problem = 'O save deste aparelho e o da nuvem estão diferentes. No menu, escolha “Enviar para a nuvem” ou “Baixar da nuvem”.';
+        if (!this.conflictWarned) toast(problem, false, 'Nuvem');
+        this.conflictWarned = true;
+      }
+    } catch (err) {
+      console.warn('sincronização:', err);
+      problem = 'Sem acesso à nuvem agora; o save continua guardado neste aparelho.';
+      if (mode !== 'auto') toast(problem, true);
+    } finally {
+      this.syncing = false;
+    }
+    this.refreshCloud(problem);
+  }
+
+  async cloudLogin() {
+    try {
+      await this.cloud.signIn(); // precisa sair direto do toque, senão o navegador bloqueia a janela
+    } catch (err) {
+      console.warn(err);
+      if (!/popup-closed|cancelled-popup/.test(err.code ?? '')) toast(`Não foi possível entrar: ${err.code ?? err.message}`, true);
+    }
+  }
+
+  async cloudChoose(mode) {
+    const question = mode === 'push'
+      ? 'Substituir o save da nuvem pelo deste aparelho?'
+      : 'Trocar o save deste aparelho pelo da nuvem? O atual fica guardado como “anterior”.';
+    if (await confirmBox(question, mode === 'push' ? 'Enviar' : 'Baixar')) await this.syncCloud(mode);
   }
 
   // ---------- atualização ----------
@@ -125,6 +219,7 @@ class App {
     $('home').hidden = false;
     $('home-norom').hidden = !!this.rom;
     $('home-rom').hidden = !this.rom;
+    this.syncCloud();
     if (!this.rom) return;
     const [sram, auto] = await Promise.all([
       this.store.get(`${this.prefix}sram`),
@@ -519,6 +614,10 @@ class App {
       mute: () => this.settings.set('sound', !this.settings.get('sound')),
       fullscreen: () => this.toggleFullscreen(),
       install: () => this.installApp(),
+      'cloud-login': () => this.cloudLogin(),
+      'cloud-logout': () => this.cloud.signOut(),
+      'cloud-push': () => this.cloudChoose('push'),
+      'cloud-pull': () => this.cloudChoose('pull'),
       'export-save': () => this.exportSave(),
       'import-save': () => saveInput.click(),
       'restore-backup': () => this.restoreBackup(),
@@ -548,7 +647,7 @@ class App {
       if (document.hidden) {
         this.input.releaseAll();
         emu.pause('hidden');
-        emu.saveAll();
+        emu.saveAll().then(() => this.syncCloud());
       } else {
         this.keepAwake();
         // no celular, espera um toque (o som precisa dele); no computador, segue sozinho

@@ -52,6 +52,10 @@
       <p class="error" id="home-error" role="alert" hidden></p>
 
       <div id="home-extra">
+        <div id="cloud-home" class="cloud" hidden>
+          <button type="button" class="btn" data-act="cloud-login" data-cloud="out">Entrar com Google</button>
+          <p class="hint" data-cloud="status"></p>
+        </div>
         <button type="button" class="btn ghost" id="btn-dev-rom" hidden>Usar ROM de desenvolvimento</button>
         <button type="button" class="btn" id="btn-install" hidden>Baixar o app no celular</button>
         <p class="hint" id="ios-hint" hidden>No iPhone/iPad: toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>. O app instalado tem armazenamento próprio: escolha a ROM nele (e importe o save, se quiser).</p>
@@ -170,6 +174,17 @@
           <button type="button" class="btn" data-act="export-save">Exportar save</button>
           <button type="button" class="btn" data-act="import-save">Importar save</button>
           <button type="button" class="btn" data-act="restore-backup" id="btn-restore">Restaurar anterior</button>
+        </div>
+
+        <div id="cloud-menu" class="field" hidden>
+          <h3>Save na nuvem</h3>
+          <p class="hint" data-cloud="status"></p>
+          <div class="buttons-row">
+            <button type="button" class="btn" data-act="cloud-login" data-cloud="out">Entrar com Google</button>
+            <button type="button" class="btn" data-act="cloud-push" data-cloud="in">Enviar para a nuvem</button>
+            <button type="button" class="btn" data-act="cloud-pull" data-cloud="in">Baixar da nuvem</button>
+            <button type="button" class="btn" data-act="cloud-logout" data-cloud="in">Sair da conta</button>
+          </div>
         </div>
 
         <div class="in-game">

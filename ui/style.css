@@ -70,6 +70,7 @@ kbd {
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .buttons-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .buttons-row.end { justify-content: flex-end; }
+.cloud { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
 .buttons-col { display: flex; flex-direction: column; gap: 8px; }
 
 /* ---------- Início ---------- */
