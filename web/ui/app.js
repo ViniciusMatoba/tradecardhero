@@ -150,7 +150,15 @@ class App {
       await this.cloud.signIn(); // precisa sair direto do toque, senão o navegador bloqueia a janela
     } catch (err) {
       console.warn(err);
-      if (!/popup-closed|cancelled-popup/.test(err.code ?? '')) toast(`Não foi possível entrar: ${err.code ?? err.message}`, true);
+      const code = err.code ?? '';
+      if (/popup-closed|cancelled-popup/.test(code)) return;
+      const why = {
+        'auth/configuration-not-found': 'o login ainda não foi ativado no Firebase (Authentication → Começar)',
+        'auth/operation-not-allowed': 'ative o provedor Google no Firebase',
+        'auth/unauthorized-domain': 'este site ainda não está nos domínios autorizados do Firebase',
+        'auth/popup-blocked': 'o navegador bloqueou a janela do Google; permita pop-ups e tente de novo',
+      }[code];
+      toast(`Não foi possível entrar: ${why ?? (code || err.message)}`, true);
     }
   }
 
