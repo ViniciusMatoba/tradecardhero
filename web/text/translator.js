@@ -3,11 +3,12 @@
  * So usa gb.read(), gb.addExecHook() e gb.getVideoState(); nao altera o jogo. Detalhes e enderecos
  * em docs/TEXTOS.md. O texto japones nunca fica aqui: e lido da ROM do proprio usuario.
  *
- * Tres fontes:
+ * Quatro fontes:
  *  - dialogo de mundo (motor 12:762B): estado em $C400-$C409, sem hooks;
  *  - fala de batalha (impressoras 00:12AB/1216/12B7 e 6B:48E7): hooks de execucao + mapa de tiles;
  *  - o resto (menus, confirmacoes, nomes de cartas, perfis, regras): le os tiles visiveis como texto
- *    (comparando com a fonte da ROM) e procura os trechos de pt.json "_telas".
+ *    (comparando com a fonte da ROM) e procura os trechos de pt.json "_telas";
+ *  - textos desenhados como figura: reconhecidos pelo hash dos tiles (figuras.js).
  */
 
 /**
@@ -18,6 +19,8 @@
  * `labels` e extensao opcional: textos fixos da tela, cada um no lugar do japones. Quando so ha labels,
  * a caixa principal vem vazia e fora da tela (w = h = 0, text = '').
  */
+
+import FIGURES from './figuras.js';
 
 const BATTLE_BANKS = new Set([0x61, 0x6b, 0x6c, 0x6d, 0x6e, 0x6f]);
 const DIALOG_BANKS = new Set([0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x2d, 0x54, 0x55, 0x56, 0x57,
@@ -156,6 +159,13 @@ export class Translator {
     this.#readFont();
     this.#readScreens(translations?._telas ?? []);
     this.tileCache = new Map();
+    /** figuras indexadas pelo tile-ancora */
+    this.figures = new Map();
+    for (const f of FIGURES) {
+      if (!this.figures.has(f[0])) this.figures.set(f[0], []);
+      this.figures.get(f[0]).push(f);
+    }
+    this.hashCache = new Map();
     this.scan = { key: null, labels: [] };
     this.runs = new Map();
 
@@ -179,7 +189,9 @@ export class Translator {
     if (!this.active) return null;
     const video = this.gb.getVideoState();
     const box = this.#updateBattle(video) ?? this.#updateDialog(video);
-    const labels = [...this.#scanScreen(video, box), ...this.#prompts(video)];
+    const grids = this.#grids(video);
+    const labels = [...this.#scanScreen(video, box, grids), ...this.#figureLabels(video, grids, box),
+      ...this.#prompts(video)];
     if (!labels.length) return box;
     if (box) return { ...box, labels };
     return { x: -16, y: -16, w: 0, h: 0, speaker: null, text: '', labels };
@@ -518,6 +530,70 @@ export class Translator {
     return labels;
   }
 
+  // ---------- textos desenhados como figura ----------
+  #tileHash(data, at) {
+    const key = String.fromCharCode.apply(null, data.subarray(at, at + 16));
+    let hash = this.hashCache.get(key);
+    if (hash === undefined) {
+      if (this.hashCache.size > 4000) this.hashCache.clear();
+      this.hashCache.set(key, hash = fnv1a(data.subarray(at, at + 16)));
+    }
+    return hash;
+  }
+
+  /** @returns {Label[]} */
+  #figureLabels(video, grids, box) {
+    const { oam, lcdc, vram0, vram1 } = video;
+    // um sprite 8x8 encaixado numa celula (ex.: o kanji do dia da semana) vale no lugar do fundo
+    const sprites = new Map();
+    if (oam && lcdc & 0x02 && !(lcdc & 0x04)) {
+      for (let i = 0; i < 160; i += 4) {
+        const data = oam[i + 3] & 8 && vram1 ? vram1 : vram0;
+        sprites.set((oam[i] - 16) * 256 + oam[i + 1] - 8, [data, oam[i + 2] * 16]);
+      }
+    }
+    const found = [];
+    for (const g of grids) {
+      const hashes = [];
+      const hashAt = (i) => {
+        if (hashes[i] === undefined) {
+          const x = g.x0 + (i % g.cols) * 8;
+          const y = g.y0 + ((i / g.cols) | 0) * 8;
+          const [data, at] = sprites.get(y * 256 + x) ??
+            (g.src[i] >= 0x2000 ? [vram1, g.src[i] - 0x2000] : [vram0, g.src[i]]);
+          hashes[i] = g.src[i] < 0 ? '' : this.#tileHash(data, at);
+        }
+        return hashes[i];
+      };
+      for (let i = 0; i < g.src.length; i++) {
+        for (const [, ac, ar, cols, rows, region, text, width, paper] of this.figures.get(hashAt(i)) ?? []) {
+          const c0 = (i % g.cols) - ac;
+          const r0 = ((i / g.cols) | 0) - ar;
+          if (c0 < 0 || r0 < 0 || c0 + cols > g.cols || r0 + rows > g.rows) continue;
+          const cells = [];
+          for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) cells.push((r0 + r) * g.cols + c0 + c);
+          const joined = cells.map(hashAt).join('');
+          if (fnv1a(Array.from(joined, (ch) => ch.charCodeAt(0))) !== region) continue;
+          const x = Math.max(0, g.x0 + c0 * 8);
+          const y = Math.max(0, g.y0 + r0 * 8);
+          const w = Math.min(160 - x, width || cols * 8);
+          const h = Math.min(144 - y, rows * 8);
+          found.push({ g, cells, label: { x, y, w, h, text, ink: 'auto', ...(paper && { paper: true }) } });
+        }
+      }
+    }
+    // figuras maiores primeiro; nenhum tile entra em duas, nem sob a caixa de fala
+    found.sort((a, b) => b.cells.length - a.cells.length);
+    const used = new Map(grids.map((g) => [g, new Set()]));
+    return found.filter(({ g, cells, label }) => {
+      if (box && label.x < box.x + box.w && label.x + label.w > box.x &&
+        label.y < box.y + box.h && label.y + label.h > box.y) return false;
+      if (cells.some((i) => used.get(g).has(i))) return false;
+      for (const i of cells) used.get(g).add(i);
+      return true;
+    }).map((f) => f.label);
+  }
+
   // ---------- textos fixos: leitura dos tiles visiveis ----------
 
   /** desenho de cada glifo da fonte; codigos com o mesmo desenho viram um so (`canon`) */
@@ -640,7 +716,7 @@ export class Translator {
     const grid = (map, r0, c0, rows, cols, x0, y0, hidden) => {
       const n = rows * cols;
       const g = { rows, cols, x0, y0, code: new Int16Array(n), paint: new Uint8Array(n),
-        busy: new Uint8Array(n), used: new Uint8Array(n) };
+        busy: new Uint8Array(n), used: new Uint8Array(n), src: new Int32Array(n).fill(-1) };
       for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
           const i = r * cols + c;
@@ -649,7 +725,9 @@ export class Translator {
           const tile = vram0[at];
           const attr = vram1?.[at] ?? 0;
           const data = attr & 8 ? vram1 : vram0;
-          const code = this.#decodeTile(data, (lcdc & 0x10) || tile >= 128 ? tile * 16 : 0x1000 + tile * 16);
+          const offset = (lcdc & 0x10) || tile >= 128 ? tile * 16 : 0x1000 + tile * 16;
+          g.src[i] = offset + (attr & 8 ? 0x2000 : 0);
+          const code = this.#decodeTile(data, offset);
           g.code[i] = code !== SPACE && attr & 0x60 ? -1 : code;
           g.paint[i] = attr & 7;
         }
@@ -819,9 +897,8 @@ export class Translator {
   }
 
   /** @returns {Label[]} textos fixos visiveis, fora da area da caixa `box` */
-  #scanScreen(video, box) {
+  #scanScreen(video, box, grids) {
     if (!this.screens.size) return [];
-    const grids = this.#grids(video);
     const name = this.#stored(0xc497, 5);
     const rects = box ? [box, box.speakerRect].filter(Boolean) : [];
     // a tela so e reexaminada quando algo nela muda

@@ -148,3 +148,10 @@ Onde faltam: 78 (dicas de cartas), 30 (perfis), 4F (regras), 11, 02, 13 (menus/p
 ## Avisos de comando da batalha
 "Qual?", "Mover?" e afins são desenhados com **sprites** (OAM), não como texto. O tradutor reconhece a
 fileira pelo hash FNV-1a dos tiles (`PROMPTS` em `translator.js`) e devolve um label no lugar.
+
+## Textos desenhados como figura
+Faixas de turno, janela de dinheiro, tipo das cartas, tela de data e afins não usam a fonte. Ficam em
+`web/text/figuras.js`: hash do tile-âncora + hash da região + tradução (nenhum desenho no repositório).
+O tradutor procura as âncoras nos tiles visíveis; um sprite 8x8 encaixado na célula vale no lugar do fundo
+(é assim que o jogo desenha o primeiro kanji do dia da semana). Para incluir uma figura nova, carregue a
+tela no emulador, leia os tiles do retângulo (mapa de fundo ou janela) e calcule os mesmos hashes.

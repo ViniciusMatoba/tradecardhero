@@ -139,6 +139,25 @@ test('aviso de comando desenhado com sprites: reconhecido so na batalha', () => 
   assert.equal(t.update(), null); // fora da batalha
 });
 
+test('texto desenhado como figura: reconhecido pelo hash, com o sprite encaixado valendo no lugar do fundo', () => {
+  const gb = new FakeGB();
+  const tile = (n) => Array.from({ length: 16 }, (_, i) => (n * 7 + i * 13) & 0xff);
+  const hash = (...n) => fnv1a(Array.from(n.map((i) => fnv1a(tile(i))).join(''), (c) => c.charCodeAt(0)));
+  gb.video.vram0.set(tile(1), 0x900);
+  gb.video.vram0.set(tile(2), 0x910);
+  gb.video.vram0.set([0x90, 0x91], 0x1800 + 2 * 32 + 3);
+  const t = new Translator(gb, {});
+  t.figures = new Map([[fnv1a(tile(1)), [[fnv1a(tile(1)), 0, 0, 2, 1, hash(1, 2), 'Teste', 30]]]]);
+  const [label] = t.update().labels;
+  assert.deepEqual([label.x, label.y, label.w, label.h, label.text], [24, 16, 30, 8, 'Teste']);
+  // um sprite sobre a segunda celula muda o desenho; com o desenho certo no sprite, volta a valer
+  gb.video.vram0.set(tile(3), 0x50 * 16);
+  gb.video.oam.set([16 + 16, 8 + 32, 0x50, 0], 0);
+  assert.equal(t.update(), null);
+  gb.video.vram0.set(tile(2), 0x50 * 16);
+  assert.equal(t.update().labels.length, 1);
+});
+
 test('textos inseridos: cada sequencia de bytes da caixa recebe um pedaco do buffer', () => {
   // caixa com nome (3 codigos) e quantidade (1 codigo) no mesmo buffer, como nas trocas
   const codes = [0x41, 0x42, 0x43, 0x44];

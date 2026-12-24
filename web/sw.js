@@ -18,7 +18,7 @@ const SHELL = [
   './ui/icons/maskable-512.png', './ui/icons/apple-touch-icon.png',
 ];
 // podem não existir ainda
-const OPTIONAL = ['./core/gbc.js', './render/renderer.js', './text/translator.js', './text/pt.json',
+const OPTIONAL = ['./core/gbc.js', './render/renderer.js', './text/translator.js', './text/figuras.js', './text/pt.json',
   './pack/icones.json', './pack/icones.png', './cloud-config.js'];
 const TIMEOUT_MS = 4000;
 
