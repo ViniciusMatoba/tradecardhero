@@ -193,7 +193,7 @@ function drawLabel(ctx, label, colors, s, ox, oy) {
   const font = (size) => `600 ${size * s}px ${FONT_STACK}`;
   const measure = (t, size) => { ctx.font = font(size); return ctx.measureText(t).width / s; };
   const { size, lines } = layoutText(label.text, label.w - 1, label.h - 0.4, measure, { max: 7.4, min: 4 });
-  ctx.fillStyle = colors.text;
+  ctx.fillStyle = label.ink && colors.text === '#171a2b' ? label.ink : colors.text; // cor própria só em fundo claro
   ctx.font = font(size);
   ctx.textBaseline = 'middle';
   // uma linha só fica centrada na altura; blocos começam no topo
