@@ -1,0 +1,76 @@
+# Fichas e dicas das cartas (banco 78)
+78:44A8 sobe de nível
+78:4536 atacando com
+78:4612 ataca com o poder
+78:4743 Também troca 2 de lugar
+78:4869 Pode usar qualquer uma
+78:49F0 Ataca o Mestre
+78:4A61 Faz entrar em campo 1/monstro que está/se preparando
+78:4B41 Faz entrar em campo
+78:4B5C Um deles às vezes consegue/se esquivar do ataque
+78:4BBA Não dá mais para mover/nem banir
+78:4BF0 ataca
+78:4CB7 Permite embaralhar
+78:4D15 Só tentando pra saber
+78:4DA6 Mas o HP não muda
+78:4DBE Deixa só 1 sem uso
+78:4E4B Também troca 2 de lugar
+78:4E5D Ataca todos os inimigos ou/o campo todo com "1P"/Só tentando pra saber
+78:4F04 Não dá pra saber quantas/vão aumentar
+78:4F31 é atacado
+78:4FD6 Só o monstro desaparece
+78:5025 Só consegue mirar isso
+78:50AD Monstro do tipo que mostra/sua força na Frente
+78:50E7 Monstro do tipo que mostra/sua força na Retaguarda
+78:5148 Se fizer a "Explosão",/vai levar dano também!
+78:5166 A "Bazuca" gasta Pedra,/mas ele é resistente!
+78:5188 Ao cair, faz entrar tudo que/está se preparando
+78:51A7 Só ataca o Mestre quando/está na Retaguarda
+78:51C5 Gruda em quem o derrubou/e causa dano!
+78:5207 Cura o HP dos aliados,/dá segurança ter por perto!
+78:5229 Cara de bobo, mas quando um/desses cresce...
+78:526A A "Rajada" também ataca/vários de uma vez!
+78:52CB Forte contra quem está na/Retaguarda! Use atrás.
+78:534D Em "pedaços", não se mexe e/não leva ataque nem efeito
+78:53AF Sem usar a "Língua" em quem/pode te atacar, não adianta!
+78:53D1 Tipo "Aleatório": o ataque/também afeta os lados
+78:540E Ao cair, cura "1" de HP/de todos os monstros
+78:542E Tem um poder de decisão/que é um charme!
+78:544B Só ataca o Mestre se estiver/do lado direito
+78:546B Fácil e útil. Cuide bem/para não cair!
+78:548A Com HP cheio, o/"Chupão" tira ele/do campo
+78:54CD A "Paralisia" passa se/levar ataque e perder HP
+78:550D Fazer "Fusão" com quem vai/cair é muito útil!
+78:5561 Se bobear, pode virar um/monstro assustador num piscar
+78:5583 Ao cair, fica "Happy"!
+78:55C9 Fica poderoso ao subir de/nível. E se virar Super...
+78:560C Bom quando você tem mais/Pedras que o adversário
+78:5690 O "Olhar" é melhor em quem/tem nível alto
+78:56B2 Só ataca o Mestre se estiver/do lado esquerdo
+78:56D2 Um fofo que rebola o/bumbum e usa "Teleporte"
+78:570D Vamos lá, de uma vez só!
+78:5721 Use atrás. Dá mais Pedras,/a batalha fica fácil?
+78:5743 Gruda em quem o derrubou/e tira Pedras
+78:5763 Use atrás. "Paralisa"/até mesmo o Mestre!
+78:57E3 Com a "Grande Explosão",/não sobra nem o pó!
+78:5843 Use atrás. Também cura/o HP do Mestre!
+78:58C2 Fraco no começo, mas quando/cresce é demais!
+78:599B Os aliados também rodam,/pense bem antes de usar
+78:59B9 Muito útil: se tiver na mão,/use logo
+78:59D6 Com ela o monstro já pode/atacar na hora!
+78:5A31 Não use se houver aliado/com HP "1"!
+78:5A8E Útil para o golpe final e/para subir de nível
+78:5AC0 Use sem falta no/seu monstro querido
+78:5B79 Puxa para fora aquele chato/que fica lá atrás!
+78:5B96 Carta que vale a pena ter/no deck: ao menos 1
+78:5BB4 Seria bom se não sobrasse/pros aliados...
+78:5BD1 Funciona bem na habilidade/especial do Mestre
+78:5BEF Use em quem você não quer/que vá para trás
+78:5C0E Use na habilidade que você/não quer que usem
+78:5C47 Use em quem você não quer/naquele lugar
+78:5C62 Será que a carta que quero/já vem? Vamos ver antes
+78:5C7F O básico é usar no/Mestre mesmo
+78:5C98 Use quando o Mestre estiver/em perigo para escapar
+78:5CE7 Será que vem uma carta boa?/Vamos ver
+78:5D00 Contra o Mestre deve fazer/um bom efeito
+78:5D59 Ataca até os aliados,/pense bem antes de usar

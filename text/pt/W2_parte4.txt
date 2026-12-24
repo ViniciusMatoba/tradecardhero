@@ -1,0 +1,196 @@
+1A:475D [Ami] Vamos começar a batalha?//     Sim          Depois
+1A:4781 Então até depois.
+1A:478C Vamos decidir no joquempô quem começa. Quem ganhar sai na frente.
+1A:47E4 Da próxima, eu não perco, viu!
+1A:47F5 Até outra hora.
+1A:4800 [Ami] Agora vamos trocar quem começa e batalhar de novo.
+1A:4824 Está pronto?//     Sim        Ainda não
+1A:4843 Vamos desempatar!//     Sim          Depois
+1A:4866 Vamos decidir quem começa.
+1A:487C [Ami] Empatamos, hein./({A} vitórias, {B} derrotas)
+1A:4898 [Ami] Como deu empate, vamos de novo com você sendo {A}.
+1A:48BD [Ami] Toda vez que vou, tá tudo esgotado na Maruhigeya. Que desânimo...
+1A:48EF Você ainda não recebeu os produtos, né? Mesmo tendo ganhado o torneio...
+1A:4921 Com o Robô Kurama dá pra ganhar medalhas, mas sem ter o que comprar...
+1A:494C [Ami] Que chatice...
+1A:495A [Ami] {P}! Já dá pra fazer compras na Maruhigeya!
+1A:495D {P}! Já dá pra fazer compras na Maruhigeya!
+1A:4985 [Ami] Que bom!
+1A:4993 [Ami] ? Será que quebrou?
+1A:49A8 [Ami] Muito prazer, sou a Ami. Tenho um pouco mais de prática que você, tá?♡
+1A:49B9 Tenho um pouco mais de prática que você, tá?♡
+1A:49D5 [Ami] {P}, me mostra um instantinho o seu deck...
+1A:49F7 Uau, você tem cartas boas! Ah, você tem o "Water".
+1A:4A20 A "Rajada" do Water é um "ataque perfurante". Por exemplo, se atacar o monstro da frente...
+1A:4A4F Se atacar o monstro da frente...
+1A:4A5A ...o ataque chega também no monstro que está atrás dele, só que a força...
+1A:4A8B ...diminui 1P... Bom, só falando você não vai entender, então...
+1A:4AB3 Na batalha que vamos começar, experimente usar o Water! Como o Water...
+1A:4AE1 Saber usar bem os monstros que têm golpes especiais (habilidades) é o segredo da vitória!
+1A:4B1D Primeiro, pra ficar mais fácil, vou dar um jeitinho no seu deck. Deixa ver...
+1A:4B4F Deixa ver... Pro Water vir pra sua mão, faço assim e assado... Pronto, OK!
+1A:4B83 Não embaralhe. Faça a batalha nesta ordem, tá? É só pra você se acostumar!
+1A:4BB7 [Ami] Vamos batalhar com o {P} começando. Já vamos começar!
+1A:4BE6 [Ami] {P}, você leva jeito!
+1A:4C02 [Ami] Então, eu também tenho um presente pra você! Toma.
+1A:4C24 Você ganhou o monstro de Frente "Ponka"!
+1A:4C3D [Ami] Pra começar, recomendo trocar o Manatot por esse Ponka.
+1A:4C66 Você sabe como se troca uma carta?//     Sim          Esqueci
+1A:4C80      Sim          Esqueci
+1A:4C90 O Manatot tem só 4 de HP, então não dá muito pra contar com ele.
+1A:4CB4 Recomendo pôr um monstro de Frente com bastante HP no lugar do Manatot.
+1A:4CE5 Ei, {P}, por que não vai à Maruhigeya? Você ganhou medalhas e dá pra comprar um pacote!
+1A:4D23 Tomara que saiam cartas boas! Por exemplo...
+1A:4D41 Se sair o "Kowairu" ou o "Shigotonin", é uma baita sorte...
+1A:4D67 Ele é do tipo perfurante e, no nível 2, o ataque vai pra nada menos que 4P...
+1A:4D9C Se tirar um "Jares" ou algo assim, melhor impossível!
+1A:4DC9 Aperte o botão "Start" e depois
+1A:4DF9 [Ami] Tomara que você consiga umas cartas boas pra próxima batalha♡
+1A:4E23 [Ami] {P}, finalmente vamos ter um duelo pra valer!
+1A:4E4C Hoje meu deck tá mais forte que da outra vez. Você é novato, mas não dá pra bobear!
+1A:4E82 No deck de hoje eu coloquei o "Water". Será que vou conseguir comprar ele?♡
+1A:4EAE Falando nisso, você também tem o Water, né? Se reparar bem em como eu uso...
+1A:4EE3 ...talvez aprenda alguma coisa. Posso usar de um jeito meio diferente♡
+1A:4F15 [Ami] Parece que hoje tô com sorte! Então, {P}...
+1A:4F3B [Ami] Desculpa, fiquei um pouco cansada... Até mais tarde♡
+1A:4F3E Desculpa, fiquei um pouco cansada... Até mais tarde♡
+1A:4F5E [Ami] {P}, vamos começar a segunda partida?
+1A:4F61 {P}, vamos começar a segunda partida?
+1A:4F82 [Ami] {P}! Vamos fazer uma batalha sem arrependimentos, tá?
+1A:4FAB Agora, joquempô! A disputa já começa aqui!
+1A:4FD2 [Ami] {P}, se esforça por mim também!
+1A:4FF1 Então vou ficar aqui torcendo!
+1A:5007 Deu empate.
+1A:5010 Antes da batalha, você pode ajustar o deck, mas...
+1A:5034 Ficar mexendo no deck à toa não é boa ideia, cuidado.
+1A:505A Vai ajustar o deck?//     Sim          Não
+1A:507C Tudo pronto, OK. Então vamos começar!
+1A:5095 [Ami] Ficou uma vitória pra cada. Vamos desempatar!
+1A:50BA Agora, começando pelo joquempô!
+1A:50DD [Ami] {P}, parabéns! Você tem toda a minha admiração♡
+1A:50F0 Você tem toda a minha admiração♡
+1A:5100 Desta vez, vamos trocar o Manatot pelo Ponka.
+1A:511E No Deck (lista de cima), usando o direcional...
+1A:513C Escolha o Manatot e aperte o botão A.
+1A:5158 Depois, aperte o direcional pra baixo, mova o cursor...
+1A:5176 ...até o Ponka, aperte o botão A, e a troca está feita.
+1A:5199 Quando terminar, aperte o botão B.
+1A:51B3 [Ami] Perdi, mas não esquenta! Pra próxima, vou preparar um deck bem forte!
+1A:5B29 [Komai] Desde quando você tem o Trovão?!
+1A:5B42 [Komai] Você comprou uma carta cara dessas, hein. Mas...
+1A:5B69 O efeito é demais. Preciso rever o meu "deck" também ou tô frito, hmm...
+1A:5B99 E falando nisso, quem são vocês?
+1A:5BAD [Komai] Ah, então vocês acabaram de começar no Card Hero.
+1A:5BD6 Então eu ensino!
+1A:5BE6 [Komai] Um "deck" é o maço com as várias cartas que você escolhe.
+1A:5C0F Quantas cartas vocês têm?
+1A:5C26 [Komai] Como a gente joga com a "regra Júnior"...
+1A:5C48 ...o deck tem 15 cartas.
+1A:5C4E ...tem 15 cartas.
+1A:5C5B [Komai] No começo, você fica com 5 cartas na mão, e no início de cada turno, 1 por vez...
+1A:5C85 ...compra (puxa) do resto do deck. Isso vocês já viram, né?
+1A:5CB2 [Komai] Só que com quais cartas você monta o deck de 15, aí é que está...
+1A:5CDD É isso que decide o jogo, sabe.
+1A:5CEA ...decide o jogo, sabe.
+1A:5CF6 [Komai] Olha, veja isto!
+1A:5D07 [Komai] Esta é a Carta de Magia "Escudo Duro". Usando 2 Pedras...
+1A:5D36 ...você põe no monstro um "Escudo" que anula um ataque de 1P.
+1A:5D65 [Komai] É uma carta muito útil, eu também queria uma...
+1A:5D7B Eu também queria uma...
+1A:5D88 [Komai] Tem várias outras Cartas de Magia. Algumas são tão raras que quase...
+1A:5DB8 ...ninguém consegue, e tem um monte de cartas ainda mais úteis e fortes!
+1A:5DDB Tem um monte delas!
+1A:5DE9 [Komai] ...é o que chamam de um ótimo deck. A gente também fica pensando mil coisas...
+1A:5E18 ...e agora tá todo mundo viciado em escolher 15 cartas e montar o melhor deck!
+1A:5E46 [Komai] Na verdade, aqui é... Ah, o Kurama.
+1A:5E61 [Komai] Bora batalhar já!//     Sim          Depois
+1A:5E83 Então até depois.
+1A:5E8E Vamos decidir no joquempô quem começa. Quem ganhar sai na frente.
+1A:5EE4 Empate...
+1A:5EFD Até outra hora.
+1A:5F08 Agora é a batalha trocando quem começa.
+1A:5F28 Tudo pronto?//     Sim        Ainda não
+1A:5F47 Vamos desempatar!//     Sim          Depois
+1A:5F7C [Komai] Deu empate.
+1A:5F8C [Komai] Empate, hein. Vamos refazer a última, então você é {A}.
+1A:5FB6 [Komai] ?! Você é aquele que veio outro dia com aquela menina barulhenta, né?
+1A:5FE5 Você é forte, hein! Um novato chegar até aqui é incrível!
+1A:600D Tenho que me concentrar... Não vou pegar leve!
+1A:602C Certo, vamos começar pelo joquempô.
+1A:6044 [Komai] Parabéns, {P}! Dá raiva perder, mas foi uma ótima batalha!
+1A:6048 Parabéns, {P}! Dá raiva perder, mas foi uma ótima batalha!
+1A:6067 Foi uma ótima batalha!
+1A:6076 Com a sua chegada, o clube tá cada vez mais divertido! Mal posso esperar a próxima!
+1A:60D1 Então vamos começar!
+1A:60DE Uma vitória pra cada, é? Vamos desempatar!
+1A:60F9 [Komai] Você sofre, hein... Mas é divertido quando aquela menina tá por aqui, né?
+1A:611A Quando aquela menina tá por aqui.
+1A:6128 Então vamos! Minha Super Carta é o "Elgoma"! Poder 5 e 2 ações, é de dar medo!
+1A:6163 [Komai] Fui cair contra você logo na primeira rodada. Vai ser duro...
+1A:618D [Komai] Você me pegou... Mas dei o meu melhor, não me arrependo!
+1A:61B2 [Komai] Ué? Você era tão fraco assim? Então da última vez foi pura sorte...
+1A:61E2 [Komai] ? Cochilando antes da partida... Que tranquilidade, hein!
+1A:6210 [Komai] É que no último torneio, o {P}, sabe...
+1A:623B [Komai] Então, vamos lá. Se você perder desta vez, pode não sair barato...
+1A:6265 Agora vamos começar do joquempô de novo, mas antes disso...
+1A:6288 [Komai] Que boa ideia!
+1A:629A Vamos começando.
+1A:62A9 O deck desta vez é o "{B}"?//     Sim          Trocar
+1A:62D6 [Komai] Como deu empate, vamos refazer com você ainda {A}.
+1A:6754 [Yuichi] Bora jogar já!//     Sim          Depois
+1A:6755 [Yuichi] Bora jogar já!//     Sim          Depois
+1A:6768      Sim          Depois
+1A:6782 Então, mano, vamos de joquempô!
+1A:67C7 Deu empate, mano.
+1A:67F3 Agora é a batalha trocando quem começa.
+1A:6814 Tá pronto?//     Sim        Ainda não
+1A:6831 Mano {P}, vamos desempatar!//     Sim          Depois
+1A:6860 Vamos decidir no joquempô quem começa!
+1A:687B [Yuichi] Empatamos./({A} vitórias, {B} derrotas)
+1A:6895 [Yuichi] Deu empate, então você vai de {A} de novo, mano!
+1A:68BF [Yuichi] Oi!
+1A:68CD Eu sou mais novo que você, mas vamos ser amigos, tá!
+1A:68EB [Yuichi] Ih, o Kurama já começou o discurso de novo.
+1A:68F0 Ih, o Kurama já começou o discurso de novo.
+1A:6911 [Yuichi] No começo da batalha, decidir no joquempô quem começa e quem joga depois...
+1A:693F ...é o jeito certo de começar uma batalha!
+1A:6958 Então, vamos de joquempô.
+1A:6968 [Yuichi] Mano, você é muito forte! Nem dá pra acreditar que acabou de começar!
+1A:6995 [Yuichi] Eu queria te dar um presente também, mas não tenho muitas cartas, então...
+1A:69C5 ...te dou 2 medalhas de presente! Pega umas cartas boas com elas, tá!
+1A:69F7 Tomara que saiam o "Yanbaru", o "Gunter" ou o "Sly"!
+1A:6A27 [Yuichi] Usa as medalhas que eu te dei pra comprar um pacote de reforço!
+1A:6A4E [Yuichi] Mano {P}, agora o duelo é comigo!
+1A:6A76 Hoje é a primeira vez que ponho no deck um monstro chamado "Getty"!
+1A:6A88 É a primeira vez que ponho essa Carta de Monstro no deck!
+1A:6AA8 O Getty, igual à Rouge, só chega a 3P no nível 3, mas tem 6 de HP...
+1A:6AE0 ...e tem um golpe chamado "Lança Lula", que ataca lá longe!
+1A:6B11 Não sei se vai dar certo, mas queria comprar ele e usar!
+1A:6B42 [Yuichi] Vai batalhar comigo de novo? Então...
+1A:6B67 Mano {P}, tenho que passar em casa. Volto mais tarde, tá.
+1A:6B75 Tenho que passar em casa. Volto mais tarde, tá.
+1A:6BA2 [Yuichi] Mano {P}, vamos começar a segunda partida!
+1A:6BCD Vai ajustar o deck?//     Sim          Não
+1A:6BF0 Então vamos começar!
+1A:6BFE [Yuichi] Ficou uma pra cada. Vamos desempatar!
+1A:6C23 [Yuichi] Mano {P}, parabéns pelo título. Que demais!
+1A:6C4E [Yuichi] Mano {P}...
+1A:6C64 [Yuichi] Força, mano {P}! Olha, o Takumi também veio!
+1A:73FF [Mestre X] Então você é o desafiante... Sim, eu sou o Mestre X.
+1A:7426 Primeiro, o Mestre Fantasma que eu uso...
+1A:7440 ...vou apresentar o "Mestre Maravilha"!
+1A:745A O Mestre Maravilha é o terceiro Mestre Mágico. Como você acabou de ver...
+1A:7487 ...ele tem os golpes "Retorno", "Escudo Mola" e "Rotação".
+1A:74B8 Nas mãos de um duelista talentoso, ele pode se tornar o Mestre mais forte.
+1A:74E9 Pois bem... {P}, está na hora de começarmos a batalha.
+1A:750C É uma batalha só. Se você conseguir me derrotar uma única vez...
+1A:7538 ...você será reconhecido como o Rei dos Duelistas...
+1A:7554 ...e poderá ficar com este "Mestre Maravilha"!
+1A:7579 Vamos, {P}, arranque de mim à força o Mestre Fantasma!
+1A:75B0 Vai usar o deck "{B}"?//     Sim          Trocar
+1A:75D9 Vai ajustar o deck?//     Sim          Não
+1A:75FD Primeiro, o joquempô.
+1A:761A Empate. Mais uma vez...
+1A:7648 A vitória é minha...
+1A:7654 Vai me desafiar outra vez?//     Sim          Não
+1A:7677 Então, agora vamos trocar quem começa e quem joga depois.

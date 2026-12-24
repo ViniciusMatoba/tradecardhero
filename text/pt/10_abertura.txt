@@ -1,0 +1,232 @@
+# Abertura (anime), primeira conversa em casa, chegada do avo e loja
+18:49C3 A série "Card Hero", que estreou semana passada...
+18:49E3 É a história do jovem Masaru Kado, que enfrenta rivais e vilões em batalhas de cartas!
+18:4A20 E a NANTENDO lançou um jogo de cartas com o mesmo nome do anime...
+18:4A40 ...lançou um jogo...
+18:4A4A Agora, Card Hero é a nova febre entre a gente!
+18:4A63 ...a nova febre!
+18:4A72 Eu queria batalhar bonito como o Masaru. Será que eu consigo...?
+18:4ED4 Xi, essa não! Hoje tem o especial do anime Card Hero! Já começou!
+18:4F6A Ah! Hoje é dia de Card Hero na TV. Tenho que assistir!
+
+54:5C10 [Mãe] Ai, esse menino! Mal chega em casa e já gruda na televisão...
+54:5C9A [Mãe] Nada disso, você precisa cumprimentar o vovô.
+54:5C3F Isso mesmo! Logo depois que você nasceu, ele foi pros EUA, não sei por quê...
+54:5C54 ...foi pros EUA, não sei por quê, e nunca mais voltou...
+54:5C71 O vovô voltou hoje! Que bom que ele está vivo...
+54:5CBB [Mãe] Bem-vindo, {P}. Ué, o que houve? Está tão desanimado...
+54:5CEA O que foi, está com dor de barriga?
+54:5D00 [Mãe] {P}, chegou uma coisa da NANTENDO pra você. Toma.
+54:5D31 [Mãe] Olha só como ficou contente. Você fica uma graça sorrindo, {P}.
+54:5FCE [Mãe] O vovô voltou e está te esperando no 2º andar.
+54:5FF8 [Mãe] Você pode ir agora?//     Sim          Depois
+54:601F Então, por favor.
+54:602B Então depois você vai.
+54:603B [Mãe] {P}, feliz aniversário! Chegou uma carta pra você.
+54:6041 {P}, feliz aniversário! Chegou uma carta pra você.
+54:6049 Feliz aniversário! Chegou uma carta pra você.
+54:6059 Chegou uma carta pra você.
+54:6145 [Mãe] Vai lá, o vovô está esperando.
+54:6163 [Mãe] Volte antes do jantar. Hoje tem curry de novo.
+54:6182 Hoje tem curry de novo.
+54:61B3 [Mãe] Vai sair de novo? Vai com Deus.
+54:61D3 [Mãe] Bem-vindo. Se bem que você já vai sair de novo, né?
+54:60B0 [Mãe] Kumi, fique à vontade.
+54:60F6 [Mãe] Vão sair de novo? Cuidado com os carros, vocês dois.
+54:6120 [Mãe] Desculpa, agora a novela está na melhor parte.
+54:6410 [Mãe] O vovô já voltou. Que pena, vocês se desencontraram.
+
+19:498C [Vovô] Ooh! Então você é o meu neto? Como você cresceu...
+19:49B5 Hmm... Como era mesmo o seu nome?
+19:49CB Sorry, sorry, {P}. Só te vi quando era um baby, e ainda tem o jet lag...
+19:4A08 Ah, é mesmo, preciso acertar o relógio pro horário do Japão. Que horas são?
+19:4A36 Muito bem, {P}, tenho um presente GREAT pra você!
+19:4A5F Era o que eu queria dizer, mas não comprei nada. I'm sorry, {P}...
+19:4A90 Eu nem lembrava se você era menino, então não soube o que escolher.
+19:4AC8 A propósito, {P}, o que mais te interessa hoje em dia?
+19:4AF5 O quê? "Card Hero"? Um anime sobre batalhas de cartas?
+19:4B1F Hum, hum, entendi. E o herói desse anime é...
+19:4B3D ...um mestre em batalhas de "trading cards", um jogo de cartas, imagino.
+19:4B6E Jogos de cartas colecionáveis fizeram sucesso nos EUA há um tempão.
+19:4BA7 Pra ser sincero, eu também era viciado. Batalha de cartas é divertido...
+19:4BD7 Pois bem, vou te ensinar a graça das batalhas de cartas!
+19:4C03 Já tem até anime! Então o jogo de cartas pegou de verdade no Japão.
+19:4C3E Tome 500 ienes no lugar do presente. Vá lá comprar esse jogo!
+19:4C6D Você ganhou 500 ienes!
+19:4C7A Vá lá, vá lá.
+19:4C89 [Vovô] E as cartas, cadê?
+19:4C9C [Vovô] Bem-vindo, ora? Quem é essa lady tão bonitinha?
+19:4CCC [Vovô] Ooh, que menina linda. É a girlfriend do {P}?
+19:4CF8 O quê? A Kumi também vai começar Card Hero? Isso vai ser divertido!
+19:4D2B Oho, este é o livro de regras. Deixa ver...
+19:4D49 Vejamos... "Card Hero é um jogo de batalha de cartas para dois..."
+19:4D74 Muito bem! Eu leio as regras. Vocês dois, podem ir jogando.
+19:4D9F Vamos tentar naquela mesa. Sentem-se um de frente pro outro.
+19:4DCF Primeiro, ponham as "Cartas de Mestre" uma de frente para a outra.
+19:4E08 Este Mestre é o centro da batalha de cartas...
+19:4E31 Mas mesmo um Mestre, assim como está, é só um pedaço de papel.
+19:4E52 Então, pelo poder da pedra mágica, a "Stone", vocês mesmos...
+19:4E7E ...viram o Mestre e entram na batalha! É o que diz o livro de regras.
+19:4EAE [Vovô] É essa a ideia. A Kumi é cheia de sonhos e romantismo!
+19:4EE1 A Carta de Mestre é especial: com ela vocês lutam como Mestres.
+19:4F1A [Vovô] Para vocês virarem Mestres...
+19:4F38 ...parece que se usa o poder das Pedras como vida (HP).
+19:4F5F Bom, como é só treino, vamos tentar com 2.
+19:4F84 Vocês dois, peguem 2 das suas Pedras.
+19:4FA6 [Vovô] Pronto, agora vocês podem ser Mestres com vida (HP) 2.
+19:4FD6 O HP do Mestre vai se perdendo com o dano dos ataques. E então...
+19:5003 Quando perde todo o HP, o Mestre não consegue manter a transformação...
+19:5033 [Vovô] Isso mesmo! Tirando primeiro o HP do Mestre adversário...
+19:5041 ...tirando primeiro o HP do Mestre adversário...
+19:505C ...e derrotando-o: esse é o objetivo da batalha! Bom, vamos começar!
+19:5093 [Vovô] Essa você guarda como "mão".
+19:50B2 Desta vez, fiquem com 2 cartas cada um. Vamos começar...
+19:50D9 Batalha de cartas, start!
+19:50ED [Vovô] E então, vocês dois? Entenderam o básico do jogo?
+19:5119 Parece que "subir o nível dos monstros" é o ponto mais importante do jogo.
+19:5153 Não esqueçam que subir de nível "precisa de Pedras"! E por falar nisso...
+19:518E Oh, parece que há monstros que não sobem de nível. Até onde cada um sobe...
+19:51C4 "Olhe bem cada carta!" É o que diz o livro de regras.
+19:51EF O Manatot vai até o LV (nível) 2, e a Valtel...
+19:5213 Ora, parece que a Valtel não pode subir de nível.
+19:5236 [Vovô] Ganhou de graça e ainda reclama?
+19:5257 Escutem bem, neste jogo chamado Card Hero...
+19:527B ...há muitas cartas de monstro com golpes e habilidades diferentes.
+19:52AD Aproveitar ou desperdiçar essas cartas depende da habilidade do Mestre.
+19:52D3 [Vovô] Pois é... Mesmo sendo treino, perder é perder.
+19:52FF Desse jeito, a Kumi também deve estar chateada...
+19:531D [Vovô] Então, mais uma vez! E desta vez, damas primeiro de novo...
+19:534D [Vovô] ... Bom, se a Kumi quer assim, não há o que fazer...
+19:5370 Tem certeza, certeza mesmo?
+19:5385 [Vovô] Para isto não acontecer, desta vez eu também sugeri à Kumi...
+19:53AD ...as damas primeiro, mas parece que ela não entendeu... Foi mal...
+19:53E1 [Vovô] Mas a Kumi sentiu na pele o efeito do "Foco".
+19:5400 ...sentiu na pele...
+19:5411 Que experiência valiosa!
+19:5423 [Vovô] O efeito do "Foco" é discreto, mas parece ser muito importante.
+19:5452 Por agora, guarde pelo menos isto.
+19:5467 Guarde isto.
+19:5470 Um monstro que concentra energia...
+19:5487 ...fica por um tempo "resistente" e "mais forte"!
+19:54B0 E, repetindo: não esqueça que cada nível "precisa de 1 Pedra"!
+19:54EE E com isso... Tomem, vocês dois!
+19:550E [Vovô] Bem...
+19:551A Até aqui, vocês aprenderam o básico de Card Hero...
+19:5544 Do jeito que estão, podem batalhar mil vezes que dá quase o mesmo...
+19:5575 Com esse dinheiro, comprem cartas de outros tipos!
+19:5599 [Vovô] Ooh, parece que o humor da Kumi melhorou. Que menina fácil!
+19:55C8 [Vovô] Cá, cá, cá! Ainda estava guardando rancor?
+19:55E6 [Vovô] Como demoraram! Olhem só isto!
+19:5609 [Vovô] Vocês estavam demorando tanto...
+19:5628 ...que eu também fui à Maruhigeya. Lá ouvi que vocês...
+19:564E ...compraram o Tapete de Batalha. Então, sem monstros de retaguarda...
+19:5685 ...não dá pra passar ao próximo nível. Comprei o Beyond, de retaguarda.
+19:56B8 O Yanbaru é melhor, tem 1 HP a mais, mas só tinha um...
+19:56EF Pra não dar briga, comprei 3 Beyond.
+19:56FF ...comprei 3 Beyond.
+19:5718 [Vovô] Claro que é presente! Tomem.
+19:573B {P} ganhou 2 cartas de "Beyond", um monstro de retaguarda!
+19:5762 [Vovô] A Kumi já tem a Valtel, então se contente com uma.
+19:5791 [Vovô] Cá, cá, cá! Se eu tivesse uma neta fofa como a Kumi...
+19:57BE ...eu seria o vovô mais very happy do mundo!
+19:57D7 Bem, parece que a aula de regras básicas chegou à fase final.
+19:580A Batalhem vocês dois: aprender fazendo! Deixem ver as cartas.
+19:5841 Ué? Há mais cartas... Onde vocês arranjaram este Takokke?
+19:5870 [Vovô] Entendo, vocês fizeram um bom amigo. Então...
+19:587C ...fizeram um bom amigo. Então...
+19:588C Então...
+19:5894 Desta vez, vão tentar com 5 cartas na mão e HP 3.
+19:58B8 {P}, você fica com estas 5, e a Kumi batalha com estas 5.
+19:58E6 5 cartas na mão é a regra oficial do Card Hero.
+19:590C Então, revisando tudo o que fizeram, batalhem e se divirtam.
+19:5943 Se tiver dúvida, eu ajudo. Comecem sem medo. Vamos, batalha, start!
+19:595C Comecem sem medo. Vamos, batalha, start!
+19:597C [Vovô] Deve ser porque a Kumi já entendeu as regras.
+19:598E ...já entendeu as regras.
+19:59A8 É que já conseguem fazer batalhas que os satisfazem.
+19:59C2 [Vovô] E você, {P}? Já está entendendo as regras?
+19:59EB [Vovô] Que bom, parece que a Kumi já entendeu as regras!
+19:5A18 {P}, faça de novo a mesma batalha de agora.
+19:5A3F É agora que você tem que aprender a vencer subindo de nível.
+19:5A71 Da próxima vez, vença sem falta. Então, comecem!
+19:5A90 [Vovô] Ooh, que ótima ideia!
+19:5AAC Parece que neste jogo, mudando quem começa, muda muita coisa.
+19:5AE1 Então fiquem jogando, vou dar uma saidinha. Muito bem, começar!
+19:5B11 [Vovô] Voltei. Então, vocês dois, como estão indo?
+19:5B3C A propósito, vocês não encontraram um velhinho no parque hoje?
+19:5B65 [Vovô] Entendo... Então eram mesmo vocês.
+19:5B89 Aquele velhinho é o Kurama, meu amigo de infância.
+19:5BB0 Fui cumprimentá-lo, conversa vai, conversa vem, falamos de Card Hero...
+19:5BE5 Contei de vocês, e ele: "o menino calado que vi hoje no parque...
+19:5C15 ...e a menina assustad... er, animada, será que são eles?"
+19:5C4A "Se forem, mande eles virem me visitar", foi o que ele disse.
+19:5C60 ...mande eles virem.
+19:5C6F Parece que o Kurama está viciado em Card Hero. Cá, cá, cá! Não muda...
+19:5C8C ...cá, cá, cá! Não muda...
+19:5CA9 Que tal irem lá os dois?
+
+15:53E1 [Gerente] Bem-vindos à loja de cartas Maruhigeya! Ah! Será que vocês também...
+15:540E Card Hero, não é? Nossa, que sucesso! Esperem um pouquinho...
+15:543D Aqui está, o kit inicial de Card Hero. Sem comprar isto, nada começa.
+15:546F Escute a explicação.
+15:5480 Muito obrigado... Mas só com isto não dá pra jogar.
+15:54A6 Sem uma carta para o Mestre comandar, não há batalha. Há várias cartas!
+15:54D8 ... Ah, vocês não têm mais dinheiro? Que problema, hein...
+15:5509 Já sei! Promoção especial: vou dar cartas de presente pra vocês!
+15:553C Pro menino, estas 3!
+15:5556 {P} ganhou 3 cartas de monstro "Manatot"!!
+15:557B [Gerente] Aqui, mocinha, estas 3 são pra você.
+15:55A5 [Kumi] Oba! Obrigada, tio!
+15:55BC [Gerente] De nada! Primeiro aprendam o básico com essas cartas.
+15:55ED O kit vem com o livro de regras. É bom pedir pra alguém ler e tentar.
+15:5625 [Kumi] Ei, {P}, vamos logo pra casa experimentar!
+15:5641 ...vamos experimentar!
+15:564E [Gerente] Aprendam logo as regras e voltem, vocês dois.
+15:5677 Temos um monte de cartas tentadoras!
+15:5695 [Gerente] Voltem quando tiverem dinheiro.
+15:56B3 Esta é a "Carta de Mestre"! É a carta central da batalha.
+15:56E3 Ela tem o poder de comandar as outras cartas.
+15:570B Agora, a explicação deste aqui.
+15:571F Sabe o que são essas "Stones" que vêm aos montes neste saquinho?
+15:574E São a fonte de energia do mundo de Card Hero, ou seja, "pedras mágicas"!
+15:577F Com o poder misterioso delas, o Mestre usa várias habilidades! É a ideia.
+15:57BF Quer que eu explique de novo?//     Sim          Não
+15:57E4 [Gerente] Ah! Já vieram comprar cartas? Que alegria!
+15:5815 [Gerente] Ora, ora, mocinha, hoje está de mau humor, hein?
+15:5844 Não foi por perder várias batalhas de treino seguidas, foi?
+15:586F [Gerente] Te dei a Valtel, então não tem como perder, né?
+15:5880 Te dei a Valtel, não tem como perder, né?
+15:58A0 ... Como? A Valtel é fraca e não serve?! Ué, não pode ser...
+15:58C9 Ah! Vocês leram no livro de regras a parte "Para os totalmente leigos"...
+15:5900 Terminaram as batalhas de treino? Batalharam com 2 monstros, né?
+15:5933 Na verdade, na regra oficial há 4 lugares para chamar monstros.
+15:5961 E pra vocês, acabou de ser lançado um produto perfeito!
+15:598C Tcharam! É o "Tapete de Batalha". Estende e batalha em cima.
+15:59BE Ele é desenhado para ficar fácil ver onde pôr as cartas...
+15:59F4 Perfeito pra vocês, que vão passar ao próximo nível!
+15:5A18 E este maravilhoso Tapete de Batalha custa só 250 ienes!
+15:5A40 [Gerente] Só que, veja bem, como estamos em campanha...
+15:5A6B ...sai por incríveis 200 ienes! É uma big chance!
+15:5A8F [Gerente] Com um tapete só, os dois podem usar. Ótima compra!
+15:5AC2 [Gerente] Hã? Mas vocês não estavam sem dinheiro?...
+15:5AE9 Como é?! Quer que eu dê de graça?!
+15:5B07 [Gerente] Que mocinha abusada... Não, não, não posso dar toda hora.
+15:5B3D [Gerente] Ei, não me olhe feio. O tio também tem um negócio pra tocar.
+15:5B43 Ei, não me olhe feio. O tio também tem um negócio pra tocar.
+15:5B6E [Gerente] Olá, vocês.
+15:5B7F Ué, sua amiga não veio junto?
+15:5B9C [Gerente] O quê? Se não há monstro que aja lá de trás?
+15:5BC7 Bem observado, há sim! Olhe esta carta.
+15:5BEC Este é o "Yanbaru", o monstro de retaguarda mais típico.
+15:5C02 ...o monstro de retaguarda mais típico.
+15:5C1E Pegue e olhe bem. Tem uma marca que você nunca viu, não tem?
+15:5C41 ...tem, não tem?
+15:5C4E Essa marca, no ataque "Salto Voador"...
+15:5C77 ...quer dizer que ele pula o monstro da frente: ataca "pulando um".
+15:5CAC Ou seja, fica atrás e ataca o lado adversário! Imagine só.
+15:5CE0 [Gerente] A sua imaginação está certa, mocinha, eu acho.
+15:5D03 [Gerente] Dar, não posso.
+15:5D1A [Gerente] Ora, eu já te dei a Valtel...
+15:5D3F [Gerente] Essa marca significa "pode atacar qualquer lugar".
+15:5D6E Ou seja, a Valtel pode usar o Ataque de Dano lá de trás!
+15:5D94 Mesmo com 1 HP, a Valtel atrás é muito útil, se você souber usar.

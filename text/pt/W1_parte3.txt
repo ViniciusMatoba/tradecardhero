@@ -1,0 +1,144 @@
+# Lote W1, parte 3: Kumi (banco 16)
+16:5F44 [Kumi] Que "fazer o quê" nada! Por que você foi entregar numa boa, hein?!
+16:5F71 ...Ai, ai... Você é obediente ou é honesto que nem um bobo...
+16:5F99 E o meu Tapete, como fica?! E ainda por cima ele levou a Valtel!
+16:5FD3 Agora, nem que seja à força, tenho que pegar tudo de volta daquele bobo!
+16:6000 {P},/vamos de novo pro parque!
+16:601D [Kumi] Perdeu de novo, né!
+16:602D Aliás, {P}, as nossas/batalhas... faz um tempão/que tem alguém olhando.
+16:6048 batalhas... faz um tempão/que tem alguém olhando.
+16:6058 que tem alguém olhando.
+16:6068 Olha,/aquele velhinho.../Quem será?
+16:606D aquele velhinho.../Quem será?
+16:6078 Quem será?
+16:6083 [Kumi] É, isso mesmo, mas...
+16:6086 É, isso mesmo, mas...
+16:6091 [Kumi] ?! O senhor entende mesmo de Card Hero, hein!
+16:6094 ?! O senhor entende mesmo de Card Hero, hein!
+16:60B4 [Kumi] ! Que monstro útil!/Demaaais ♡
+16:60D0 Ei, tio ♡/Essa carta...
+16:60E4 [Kumi] Tsc...
+16:60ED [Kumi] ? A Valtel também ataca pulando um? Deixa eu ver...
+16:60F0 ? A Valtel também ataca pulando um? Deixa eu ver...
+16:6117 [Kumi] Tem um símbolo todo molenga. O que é isso?
+16:6138 [Kumi] ! A Valtel é uma carta bem útil, hein!
+16:6156 Tio, obrigada pela carta ótima!! Olhando bem, o senhor é um gato ♡
+16:6184 [Gerente] É-é mesmo, é como a mocinha diz...
+16:61A8 [Kumi] Ei, Tameo! Pode devolver o Tapete e a Valtel!
+16:61D2 [Kumi] ?! Uma Carta de Monstro que eu nunca vi!
+16:61EE É o "Beyond", né? Um monstro que ataca pulando um, que nem o Yanbaru!
+16:6223 Então foi o vovô que comprou todos os Beyond.
+16:6243 [Kumi] ! Quer dizer que o Beyond é pra gente...
+16:6261 [Kumi] Aham, obrigada!
+16:6270 Oba, um Beyond ♡/Queria ser neta do vovô também!
+16:629A [Kumi] Sabe, ganhei de um amigo!
+16:62B3 Vai ver o deck?//     Sim          Não
+16:62D5 Vamos, bora batalhar!
+16:62E1 Uma vitória pra cada. Agora é pra decidir!
+16:6302 [Kumi] Ah, perdi....
+16:6314 [Kumi] Mas por que será?
+16:6323 Não estou sentindo aquela raiva toda de antes.
+16:634A [Kumi] Pode ser. Ficar pensando se faço assim ou assado...
+16:6376 parece que está ficando cada vez mais divertido, vovô!
+16:6395 [Kumi] Se quiser, vamos repetir essa mesma batalha?
+16:63BE E aí?//     Sim          Não
+16:63D8 Então vamos começar já!
+16:63EE [Kumi] Oba, oba ♡ Ganhei pela primeira vez!
+16:640B [Kumi] Ei, agora vamos batalhar com o {P} começando.
+16:6433 É que eu/quero testar um monte/de coisas ♡
+16:6439 quero testar um monte/de coisas ♡
+16:6449 [Kumi] O velhinho de óculos, né? Parecia entender de Card Hero.
+16:644C O velhinho de óculos, né? Parecia entender de Card Hero.
+16:647A [Kumi] Olha, {P}, estão jogando Card Hero!
+16:649C ?! Essa gente está batalhando com um monte de cartas!
+16:64C7 Olha, eles deixam um montinho de cartas do lado.
+16:64E9 Vamos pedir/pra ver!
+16:64EF pra ver!
+16:64FF [Kumi] Este é o {P}, e eu sou a Kumi, a heroína das cartas ♡
+16:6523 [Kumi] "Deck"? O que é isso?
+16:6534 Não é pra me gabar, mas/também não sei o que é/"Carta de Magia".
+16:6541 também não sei o que é/"Carta de Magia".
+16:6557 [Kumi] Deixa ver, eu tenho 6, e o {P}... 7.
+16:6578 [Kumi] Ah, era só isso...
+16:658F [Kumi] Hum, então as nossas não dão...
+16:65AB [Kumi] Aham, eu vi.
+16:65B9 [Kumi] Nossa, parece legal! E o que é "Carta de Magia"?
+16:65DA [Kumi] Eu também quero!
+16:65E9 [Kumi] Então vocês têm um montão de cartas! Demaaais ♡
+16:6617 Dá umas 10 pra gente.
+16:6630 [Kumi] Falei por falar./E por que vocês estão/jogando na casa dos outros?
+16:664C jogando na casa dos outros?
+16:665C [Kumi] Olááá! Vai, {P}, cumprimenta você também!
+16:6683 [Kumi] Clube Kuramaaa?
+16:6691 [Kumi] Medalhas? Eu preferia dinheiro vivo...
+16:66B0 [Kumi] Uau, que demais ♡
+16:66BF [Kumi] Incrível! A gente também quer entrar no Clube Kurama ♡
+16:66E6 [Kumi] Eu também tô super animada ♡ Beleza, vou já...
+16:6708 perguntar pra mamãe se tem algo pra ajudar. Ei, {P}, pergunta você também!
+16:6740 {P},/vamos nos esforçar e virar/membros juntos!
+16:6748 vamos nos esforçar e virar/membros juntos!
+16:6763 Nada de passar na frente!/Jura de dedinho: se mentir,/leva um sopapooo...
+16:6784 leva um sopapooo...
+16:6794 Jurado!//Tchau, até mais!!
+16:67A9 [Kumi] Ué, {P}?/O que está fazendo aqui?
+16:67B9 O que está fazendo aqui?
+16:67D1 ...Por quê? Por que, {P}!
+16:67EC Você disse que a gente ia se esforçar junto... A gente jurou de dedinho!!
+16:6818 [Kumi] .../{P}, você...
+16:682E {P},/eu te odeio!
+16:6841 [Kumi] {P}!/Que bilhete foi aquele?!
+16:685A Não entendi nada do que/quis dizer! Até por bilhete/você não sabe se explicar...
+16:6887 você não sabe se explicar...
+16:6895 E o Kurama me contou que, por não saber falar, você acabou virando membro!
+16:68D5 Francamente! Como você é um indeciso...
+16:68F9 Blá, blá, blá, blá...
+16:6908 [Kumi] ...Aliás, {P},/sobre aquela Rouge...
+16:6929 Valeu!
+16:6932 Mesmo no seu bilhete torto, entendi bem a parte que diz que sou fofa como a Rouge.
+16:696C Mas o certo era escrever que a Rouge é que é fofa como eu!
+16:69A2 Agora, {P}, deixa eu ver o quanto melhorou no Clube Kurama!
+16:69D9 Bora batalhar já!//     Sim          Não quero
+16:69F9 Tá, fica pra próxima.
+16:6A07 Até parece que eu ia dizer uma coisa tão mansinha!
+16:6A29 OK, então joquempô!
+16:6A39 Pô!
+16:6A3E {P} começa.
+16:6A4E {P} joga/em segundo.
+16:6A5E Ué, deu empate.
+16:6A6B {P},/até que você manda bem!
+16:6A86 Eu, lá na fazenda, todo santo dia, com as vacas...
+16:6AA1 só fazia treino mental. Por isso adorei batalhar com gente, {P}!
+16:6AD7 Então, como prometido, isto é seu. Toma!
+16:6AF8 A Kumi me deu 3 cartas:/"Bomzo" e "Bomnosuke"./Valeu, Kumi!
+16:6B2C Até depois, {P}. Você e eu somos rivais pra sempre!
+16:6B56 Estou pensando em como/afinar o meu deck/pra estreia.
+16:6B64 afinar o meu deck/pra estreia.
+16:6B85 Ai, que coisa! Assim eu me desconcentro!
+16:6B97 [Kumi] ! {P}, parece que na minha estreia o adversário é você.
+16:6BC2 Vamos batalhar já! É o que eu queria dizer, mas...
+16:6BE3 O Kurama saiu agora, então o duelo fica pra depois.
+16:6C0E Até o Kurama voltar, que tédio... Vai, mostra a sua coleção!
+16:6C3F Vejamos... Olha, você tem/umas cartas bem boas./Hum, então usa essas...
+16:6C54 umas cartas bem boas./Hum, então usa essas...
+16:6C75 Mas o meu deck é mais forte! Quer ver?//     Sim          Nem tanto
+16:6CA6 A gente se dá ao trabalho de mostrar, e é assim que você reage...
+16:6CCD Olha só! Essa, aquela... Esta aqui custou 500 ienes! E tem mais...
+16:6D0B [Kumi] Ei! Quem é você, hein? Todo metido!
+16:6D25 Não venha botar defeito nas cartas que consegui ralando na fazenda!
+16:6D55 [Kumi] Aaai, seu grosso! Hã? Um cheirinho? Claro que não! Bobão!
+16:6D86 [Kumi] Mas que coisa!/Que falta de respeito?!
+16:6D89 Mas que coisa!/Que falta de respeito?!
+16:6D90 Que falta de respeito?!
+16:6D9B [Kumi] {P}!/Dá uma lição nesse cara!!
+16:6DBF [Kumi] Tão zoado assim, é claro que o {P} vai aceitar o desafio!
+16:6DEB [Kumi] Bobo, bobo, nhé! Bate no bumbum! Língua pra você!
+16:6E13 [Kumi] ? {P}, "que pena, eu podia ganhar um monte de cartas"...
+16:6E3F é isso que está pensando? Nada de aceitar coisa de quem nem merece ser duelista!
+16:6E73 Kurama, quem é aquele? Grosso, antipático, feioso e com cara de burro!
+16:6EA9 [Kumi] Quêêê?!
+16:6EB4 O meu deck é fortíssimo! Claro que tem Super Cartas também!!
+16:6EEC ? Você não tem Super Carta?! Com esse deck não vai ter nem graça...
+16:6F21 Ah... esgotou e você ficou sem. Eu comprei um monte, tenho culpa também...
+16:6F58 ....Beleza, já sei! Deixa tudo com a Kumi aqui!
+16:6F85 Euzinha aqui vou te dar uma Super Carta de presente!
+16:6FAC Olha, esta é a famosa Super Carta! Olha bem!

@@ -1,0 +1,140 @@
+# Lote W1, parte 5: Kurama e o Clube Kurama (banco 17)
+17:557B [Kurama] Com um deck de/15 cartas,/HP 5 e regra Júnior,/vocês batalham...
+17:557F Com um deck de/15 cartas,/HP 5 e regra Júnior,/vocês batalham...
+17:5588 HP 5 e regra Júnior,/vocês batalham...
+17:55A4 E o amiguinho que vencer... como prêmio...
+17:55BE ganha de presente uma medalha especial do Clube Kurama!
+17:55E8 [Kurama] Kumi, com essas medalhas você pode fazer compras na Maruhigeya.
+17:5618 [Kurama] Vença, ganhe medalhas, com elas consiga cartas fortes...
+17:5646 e turbine o deck!/E aí, batalha de novo.
+17:5655 E aí, batalha de novo.
+17:5664 Divertindo-se, você vai juntando cartas. Que tal? Um sistema dos sonhos, não?
+17:5695 [Kurama] Mas primeiro é preciso ter 15 cartas ou mais na coleção.
+17:56C4 As crianças daqui deram uma ajuda em casa e foram juntando a mesada...
+17:56FA até ter 15 cartas. Hoje já devem ter coleções bem maiores.
+17:572E {P}, Kumi, vou esperar ansioso o dia em que virarem membros!
+17:5761 [Kurama] ...Anotei o endereço... E o aniversário do {P}, quando é?
+17:5795 Pronto, a carteirinha do {P} está feita.
+17:57BA Agora você é, com muita alegria, membro do Clube Kurama!
+17:57DB E tem um presente de lembrança. Todos os nossos membros têm um...
+17:580C o fichário especial do Clube Kurama. Com ele, as cartas ficam em ordem...
+17:5846 e ajustar o deck fica muito mais fácil.
+17:5865 [Kurama] Kumi! O {P}/já virou membro daqui.
+17:5880 já virou membro daqui.
+17:5892 [Kurama] ?! K-Kumi, violência não, violência não!
+17:58BA [Kurama] ...Entendo, vocês tinham feito essa promessa...
+17:58DD Então eu fiz uma coisa bem feia...
+17:58F2 [Kurama] ...
+17:58FC [Kurama] Ora? Parece que o duelo não se decidiu.
+17:5900 Ora? Parece que o duelo não se decidiu.
+17:591A Essa batalha vai ter que ser refeita.
+17:592F [Kurama] O adversário está esperando.
+17:5944 [Kurama] Parabéns, {P}./Tome, são {A} medalhas.
+17:5967 Chegou outro membro.
+17:597B [Kurama] Hum, que pena.
+17:598F [Kurama] Talvez seja preciso ajustar o deck, {P}.
+17:59BA Mas você é bom,/hein, {P}!
+17:59D0 [Kurama] Não há adversário agora. Volte mais tarde.
+17:59F1 [Kurama] As crianças todas, de olho no Mestre Mágico...
+17:5A11 parecem estar remontando os decks. Agora não tem ninguém.
+17:5A39 [Kurama] Volte mais tarde.
+17:5A4A [Kurama] Olá, {P}. Já montou um bom deck?
+17:5A6D [{P}] ...
+17:5A79 [Kurama] Oh, {P},/a Kumi finalmente/virou membro!
+17:5A8A a Kumi finalmente/virou membro!
+17:5AA4 A Kumi apareceu com uma quantidade tão absurda de cartas...
+17:5AD4 que me assustei: achei até que ela tinha assaltado um banco.
+17:5B02 Mas soube que ela ralou na fazenda do tio. É uma menina de fibra!
+17:5B3F Com a Kumi, isto aqui vai ficar ainda mais animado! Que alegria...
+17:5B79 [Kurama] Espere aí!
+17:5B87 [Kurama] ...Aqui não é lugar pra você! Vá embora agora mesmo!
+17:5BBF [Kurama] ...Aquele é o Toshio Kurama. Que vergonha, mas é o meu neto...
+17:5BED [Kurama] Quando pequeno, era um menino bonzinho como vocês...
+17:5C1B [Kurama] Ah, me desculpem...
+17:5C2E Vamos! Esqueçam as coisas ruins. Oh, por falar nisso...
+17:5C4E [Kurama] {P}, você estava aí?
+17:5C64 [Kurama] ? Quem é você...?
+17:5C76 Tenho algo importante a dizer a todos. Este Clube Kurama...
+17:5C9D um dia vai ser fechado.
+17:5CB5 [Todos] Quêêê!
+17:5CC2 [Kurama] Os membros aumentaram tanto que aqui ficou apertado.
+17:5CF1 E Card Hero faz tanto sucesso que até adultos andam querendo entrar no clube.
+17:5D2E Um deles é bem insistente,/e acabei não conseguindo/mais recusar.
+17:5D43 e acabei não conseguindo/mais recusar.
+17:5D61 Por isso vou construir um centro de lazer de Card Hero: o "Centro de Batalha"!
+17:5D99 Viram a obra que começou no/terreno ao lado do parque?/É ali!
+17:5DA3 terreno ao lado do parque?/É ali!
+17:5DCC No Centro de Batalha vai/ter, enfim,/a regra suprema...
+17:5DE4 a regra suprema...
+17:5DF1 a "Profissional"! O deck tem 30 cartas e o HP vai a 10!
+17:5E2C Com certeza haverá muitas partidas memoráveis. Mal posso esperar!!
+17:5E60 O centro ainda vai demorar, mas vão todos se aprimorando desde já!
+17:5E95 Hm? Alguém saiu... Ora? Tinha uma criança assim aqui??
+17:5EBB [Kurama] {P} já tem medalhas demais, então vou dar só {A}.
+17:5EF0 [Kurama] Olá, {P}, que bom que veio. Chegou a hora da sua estreia!
+17:5F1D Para se apresentar, batalhe com os membros daqui.
+17:5F46 Como novato, o importante é primeiro pegar o jeito das batalhas.
+17:5F6D Sua primeira adversária é a Ami, sócia número 4.
+17:5F92 [Kurama] A meta é vencer a Ami! Se bem que...
+17:5FB9 {P} ainda não tem experiência. Talvez não seja fácil vencer...
+17:5FEE Comece pensando que é um treino. Perder é normal, tudo é experiência.
+17:6027 Ver como os veteranos lutam também é importante. Há muito o que aprender.
+17:605D [Kurama] E então, vai tentar?//     Sim          Depois
+17:607F Então comece. Conto com você, Ami.
+17:609B Então fica para depois.
+17:60AC [Kurama] No começo é assim com todo mundo.
+17:60C6 E então, mais uma vez?//     Sim          Depois
+17:60EC Cansou?/Então descanse um pouco.
+17:60F6 Então descanse um pouco.
+17:610D (Dica) Para desligar, aperte START e, no menu que aparecer...
+17:617F [Kurama] Deu empate.
+17:618E [Kurama] Ooh! Que incrível, {P}! Vencer tão rápido assim!!
+17:61C2 [Kurama] Tome, {P}, são 3 medalhas de prêmio!
+17:61EA E ainda, pela sua primeira vitória, mais 3 de brinde, com fartura!
+17:621F [Kurama] Pode ir. Quando voltar, vai ter outro membro aqui.
+17:624E [Kurama] Vá, passe lá na Maruhigeya.
+17:6266 Kurama
+17:626A {P}, conseguiu pegar cartas boas?
+17:6288 Pôs no deck direitinho? O próximo adversário é o Yuichi.
+17:62B6 Ainda está no 1º ano, mas é um menino bem bom. É o sócio número 3.
+17:62EE [Kurama] Desta vez, "embaralhe" o deck antes de batalhar.
+17:6316 Embaralhando, nem sempre as cartas vêm na ordem que você queria.
+17:6350 Ou seja, um bom deck ou um duelista forte nem sempre vencem!
+17:637F Essa é a graça dos jogos de cartas! Com a mão que tem, escapar do apuro...
+17:63BE faz isto, faz aquilo... Hm?! Veio com essa?! Aí a carta que você compra...
+17:63F3 [Kurama] Pois é assim/de divertido!!/Cof, cof...
+17:6400 de divertido!!/Cof, cof...
+17:6418 Comecemos. Força, {P},/vença o Yuichi!/Mas antes...
+17:6443 Mas antes...
+17:644E guarde a regra de ouro do clube. Batalha de cartas é coisa séria! Mas...
+17:6486 quero que você nunca esqueça de "curtir a batalha".
+17:64AF Então fica pra depois. Batalhar assim, com calma, é uma boa coisa!
+17:64E4 Isso! É desse espírito que precisamos! Então, comecem!
+17:650F As compras de cartas não ajudaram? Bom, acontece de tudo.
+17:6539 [Kurama] Ora, acabou dando empate...
+17:6552 [Kurama] Você é impressionante, {P}!
+17:656C Então, {P}, 3 medalhas pela vitória!
+17:658E [Kurama] ? Ora, por falar nisso, um amiguinho que estreia hoje...
+17:65B4 Devia vir mais um, mas parece que ainda não chegou.
+17:65D6 [Kurama] Será que agora vai ter um duelo de novatos?!
+17:65F9 [Kurama] Oh, {P} e Tameo, vocês estão aí.
+17:661A E então, como terminou o duelo?
+17:6630 Oho, o {P} venceu? Parabéns! Tome 3 medalhas.
+17:665C O Tameo perdeu, mas pela estreia ganha 3 medalhas especiais!
+17:66C8 E o Tameo leva as medalhas da vitória e mais 3 de brinde!
+17:66EE [Kurama] Agora vão os dois, como bons amigos, até a Maruhigeya.
+17:6714 [Kurama] {P}, já está se acostumando? Agora é que começa pra valer.
+17:6746 As batalhas do clube/seguem uma regrinha/que é a seguinte, viu.
+17:6754 seguem uma regrinha/que é a seguinte, viu.
+17:6763 que é a seguinte, viu.
+17:676C [Kurama] Ou seja, só se decide quando alguém vence o mesmo duelista 2 vezes.
+17:679B É uma regra para que as batalhas sejam justas.
+17:67C2 As medalhas são por partida: quem vence ganha 3 de presente.
+17:67F0 Entendeu as regras do clube?
+17:6805 Quer confirmar de novo?//     Sim          Não
+17:682D Agora, {P}, a sua meta é decidir o duelo com 3 membros, vencendo 2 vezes.
+17:686B Se perder para alguém,/é só desafiar depois/e vencer, tudo certo!
+17:688A e vencer, tudo certo!
+17:6897 Chegou a hora de pôr a sua habilidade à prova!
+17:68BE Muito bem, já pode começar a batalha.
+17:68D9 [Kurama] {P}, você já está bem craque nas batalhas!

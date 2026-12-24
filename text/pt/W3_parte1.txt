@@ -1,0 +1,148 @@
+# Lote W3, parte 1: efeitos, dicas, meninos e a mae
+35:60A7 Coloca em campo 1 monstro "se preparando".
+35:6200 Compra até ficar com 5 cartas na mão.
+
+54:41E0 Lá na Maruhigeya tem uma máquina esquisita, a "Blend-kun". Você já tinha reparado?
+54:41F0 ...uma máquina bem esquisita. Você já tinha reparado?
+54:421D Trocar com outros duelistas é o atalho pra completar! Ah, você sabe o que é "completar"?
+54:425D Já ouviu o boato do "Mestre Fantasma", que tem a "Rotação" como um dos golpes?
+54:4296 Dizem que tem uma carta que nem chegou a ser vendida. Raríssima! Será que não dá pra ter?
+54:42D2 Quê?! Você conseguiu o Mestre Fantasma? Deixa eu ver! Deixa eu ver!!
+54:4301 Já ouviu que um tiozão durão vem falar com quem tem só 1 medalha?
+54:4341 Ouvi dizer que existe uma Super Carta do Manatot! Deve ser mentira, né...
+54:437A A "Rotação" é uma Carta de Magia bem útil. A série é... hum... Ah, "Strange Kind"!
+54:43B7 Dizem que existe uma Carta de Magia incrível, a "Trombeta do Anjo", mas não sai em pacote.
+54:43F1 O Manatot parou de ser fabricado! Será que... você vendeu o seu?
+54:4425 As trocas da classe Pro são um luxo! Dizem que rolam mais cartas de 4 e 5 estrelas.
+54:4465 Teria coragem de pôr na Blend-kun o "Manatot", a "Gaskin" e uma Super Carta "4 estrelas"?
+54:44A3 Se puser 2 ou mais Cartas de Monstro, a Blend-kun sempre solta uma Carta de Monstro.
+54:44DB Se puser 2 ou mais Cartas de Magia, dizem que a Blend-kun sempre solta uma de Magia.
+54:4513 Pra sair as cartas que só a Blend-kun dá, tem que pôr 1 "Manatot" sem falta!
+54:454E "Manatot, careta no espelho..." O que será isso? Até parece um haicai.
+54:4587 Tem um duelista da classe Sênior, o Daisuke, que coleciona a "Ratinu".
+54:45B9 O "Espelho Mágico" é uma Carta de Magia demais! Sabe de que série é? "Super Include"!!
+54:45FA Tem gente que ganhou "60 medalhas" numa só batalha! Como será que fez?!
+54:47CD Hã? No monstro...
+54:4804 Dá pra ver a "magia ativa" nele e "até que nível" sobe! Que útil!!
+54:483F Entendi! O "Lavar" da "Claire" também funciona contra maldição.
+54:4854 ...também funciona contra maldição.
+54:4865 Hum... Será que junto Pedras com o "Criar Pedra"? Mas perdi assim agora há pouco...
+54:487B Junto Pedras? Mas perdi assim agora há pouco...
+54:488A Perdi assim agora há pouco...
+54:489C Ah! Usei a "Rotação" e o Bomzo do adversário, cheio de Foco, veio pra frente! Droga.
+54:48DA Quê! Você conseguiu o Mestre Fantasma? Então você é o famoso {P}!
+54:490C Entendi! A "Fúria" custa 1 de dano, mas sabendo aproveitar, é muito útil!
+54:4945 Na batalha no PC, mesmo desistindo você não perde medalha. Dá pra tentar numa boa.
+54:495E Não perde medalha, então dá pra tentar numa boa.
+54:496B Dá pra tentar numa boa.
+54:497A A "Nairi" é o terror das Super Cartas. Confio nela! Ainda bem que comprei "Super Include"!!
+54:49B7 Ah, juntando esta com esta dá pra fazer isso. É o que chamam de combo, hum...
+54:49F7 ! Pôr "Escudo Mola" no meu monstro na frente do "Penski" é um baita erro! Né??
+54:4A33 Monstro "paralisado" volta a se mexer quando toma dano... A gente sempre esquece.
+54:4A73 Ih! Usei a "Fúria da Terra" e o adversário ficou cheio de Pedras. Que troco vai vir?
+54:4AB7 Hã? O PC usou "Substituto" no "Nuncha". O que vai acontecer?
+54:4AE2 A batalha no PC é perfeita pra aprender a usar as cartas que você acabou de ganhar!
+54:4B13 A melhor posição do "McCoy" é mesmo atrás do "Bomzo"...
+54:4B3D Na batalha no PC, o "Derodero" é o Mestre Negro... ! Então o Branco é...?!
+54:4B7C Hum, veio um "Escudo Mola"... Se eu atacar com a "Layla"... o que acontece??
+54:4BB6 Deck que você mesmo montou tem que passar pelo Dr. Takumi. Ficou bem mais equilibrado!!
+54:4BF4 Não dá pra pôr Super Carta num deck de aposta... O equilíbrio de sempre não serve...
+
+54:4E16 [Menino] Ontem vi um drama triste: o cara leva um fora da namorada por um mal-entendido.
+54:4E4A [Menino] Você parece meio tristinho... Ânimo, vai!
+54:4E76 [Menino] Sou afobado e perco batalhas por errinhos bobos. Preciso tomar cuidado.
+54:4ED4 [Menino] Vamos à próxima batalha! GO pro Clube Kurama! Tô me metendo demais?
+54:4F00 [Menino] Nas derrotas estão as dicas pra vencer, não acha?
+54:4F21 Não acha?
+54:4F3F Ah, então vai ser agora.
+54:4F4C [Menino] Um amigo meu vai virar membro do Clube Kurama.
+54:4F7B [Menino] ! Não conseguiu vencer o Tameo?? Deve estar se roendo, né?
+54:4FA5 [Menino] Conhece o Takumi? Ele é meio otaku, mas é gente boa.
+54:4FD6 [Menino] E aí, Card Hero está ficando divertido?
+54:4FF6 [Menino] Já foi à casa do Takumi? Se não foi, vai lá!
+54:502A [Menino] Dizem que o monstro "Kekko" é bem útil, né? Não foi trocadilho.
+54:505D [Menino] O torneio vai começar, né? É verdade que o Tameo é o favorito?
+54:5063 O torneio vai começar, né? É verdade que o Tameo é o favorito?
+54:508F [Menino] Dizem que conhecer a força do próprio deck é o atalho pra vitória.
+54:50C0 [Menino] O torneio vai começar. Já que é assim, tem que mirar o título!
+54:50F0 [Menino] Tá com cara de quem teve um sonho péssimo. Está tudo bem?
+54:511D [Menino] "Vou decidir isso na batalha!" Queria falar uma vez a frase do Masaru!!
+54:5152 [Menino] Ora, não conseguiu a Super Carta, mas parece tão contente, hein?
+54:5185 [Menino] Sua namorada comprou um monte de cartas de uma vez. Que rica...
+54:51B6 [Menino] Você deu nome pro seu deck? Eu recomendo dar.
+54:51EB [Menino] Aquela sua namorada parece muito rica. É filha de empresário, né?
+54:521D [Menino] Sua cara diz que apareceu um rival forte. Ou é impressão minha?
+54:5250 [Menino] Vai ter torneio de novo. Aposto que você quer vencer outra vez, né?
+54:5267 Aposto que você quer vencer outra vez, né?
+54:5284 [Menino] Compraram tudo e as vendas dobraram. O gerente deve estar meio dividido...
+54:52BB [Menino] ...Dá pra derrubar o "Ginji", mas se a "Happy" sobrar, é ruim...
+54:52E8 Ou derrubo os dois de uma vez... Uso o "Selo"...? Ah, você está aí.
+54:5323 [Menino] Soube que você venceu de novo! Você é demais!
+54:5349 [Menino] ? Que sorrisinho bobo é esse na sua cara?
+54:5369 [Menino] ...Não subir o nível do "Gangara" lá atrás seria desperdício. Então...
+54:538C Seria desperdício. Então...
+54:539D O combo com o "Ginji" parece bem útil! Ah, oi. Me perdi pensando de novo.
+54:53DA [Menino] ...Se o "Telepo" estiver em campo, a formação vai virar uma bagunça...
+54:5410 Sem acabar com o "Telepo" primeiro, não venço... Ah, oi. Precisa de mim?
+54:541D Sem acabar com ele, não venço... Ah, oi. Precisa de mim?
+
+54:59DF [Mãe] Hã? Ajuda? Não tenho nada em especial...
+54:59FB O que foi? A mesada não dá? ...Ah, vai comprar cartas. Que cartas, hein?
+54:5A2F ...Falando nisso, faz um tempinho que não te dou, né, a mesada.
+54:5A43 Faz tempo que não te dou a mesada.
+54:5A50 A mesada.
+54:5A59 Aqui está, a mesada de três dias: 150 ienes.
+54:5A74 Sua mesada é de 50 ienes por dia, né? De agora em diante, venha pedir todo dia.
+54:5AA9 Senão a mamãe "esquece", bem conveniente. Nisso, dona de casa é implacável.
+54:5ADF Pode achar 50 ienes pouco, mas pra um menino da 4ª série é por aí.
+54:5B1E [Mãe] Toma, {P}, a mesada de hoje. Não vá gastar à toa.
+54:5B4C Ganhei {A} ienes.
+54:5B59 [Mãe] O que será que eu faço pro jantar de hoje?
+54:5B7A [Mãe] Hã? Não precisa de mesada porque não cabe mais? Está com a vida boa, hein!
+54:5BAD [Mãe] O vovô saiu. Será que foi passear no parque?
+54:5BDB [Mãe] Olá, Kumi. {P}, o vovô está esperando no 2º andar.
+54:5D61 [Mãe] Bem-vindo, {P}. Sabe, o vovô...
+54:5D86 ...parece que fez amizade com um tipo meio otaku. Será que esquisitos se entendem?
+54:5DB0 Será que esquisitos se entendem?
+54:5DBF Acho que agora mesmo está na casa dele. Escuta, não quer ir dar uma olhada?
+54:5DDC Escuta, não quer ir dar uma olhada?
+54:5DF8 O que será que dois esquisitos ficam fazendo?
+54:5E15 [Mãe] Bem-vindo, {P}...
+54:5E29 Ora, ora, como você está falante hoje. Que raro! O que houve? Deixou de ser calado?
+54:5E61 ...Quêêê?! Você é o campeão? Que demais, {P}!
+54:5E8B Que alegria!! Campeão de quê, será... ! Não vai ser concurso de comilão?
+54:5EC5 Hoje vai ter que ter banquete!
+54:5EDC Parabéns, {P}!! Anda, anda, vai contar pro vovô!
+54:5F09 [Mãe] Ora, ora, que animação. Até as narinas estão abertas...
+54:5F39 Olha, {P}... Vendo TV com você agora, a mamãe pensou uma coisa...
+54:5F6B Nada de imitar palavreado bruto como "Vou decidir isso na batalha!".
+54:5F94 Não combina com {P}. Numa hora dessas, diga "Vamos resolver isso, tá?"...
+54:606A Ganhei do Kurama um vale de 500 ienes da Maruhigeya!
+54:607F Ganhei um vale de 500 ienes!
+54:6081 Ganhei um vale de presente!
+54:6088 Ganhei de presente!
+54:6097 O Kurama me deu os parabéns!
+54:60CB [Mãe] Vocês dois parecem contentes! Aconteceu alguma coisa boa?
+54:618F [Mãe] Quando {P} fica desanimado, a mamãe fica triste...
+54:61FE [Mãe] Ora, que carinha radiante. Aconteceu alguma coisa boa?
+54:622B [Mãe] Bem-vindo. Se bem que você logo vai sair de novo, né?
+54:6258 [Mãe] Vai sair de novo, né? Será que peço um favor? Acabou o shoyu.
+54:628E [Mãe] Você anda indo à casa do Kurama, né? O vovô me contou.
+54:62F6 [Mãe] Ora, o que foi? Está com uma cara de raiva. Aconteceu algo?
+54:6321 [Mãe] Encontrou gente esquisita? Não se julga ninguém só pela aparência.
+54:6356 [Mãe] Não tenho visto a Kumi... Brigaram? Nem pense nisso: você vai perder.
+54:635C Não tenho visto a Kumi... Brigaram? Nem pense nisso: você vai perder.
+54:638B [Mãe] Conferir o equilíbrio do deck? Do que se trata? A mamãe não entende...
+54:63C0 [Mãe] Ora? Será impressão minha, ou você está um pouco nervoso?
+54:63EB [Mãe] Já foi lá na casa do tal otaku?
+54:6445 [Mãe] Nossa, hoje você está com um ar tão valente, {P}!
+54:6450 Hoje você está com um ar tão valente, {P}!
+54:646E [Mãe] Você gemeu tanto dormindo... Sonhou com a Kumi brava?
+54:649D [Mãe] Palavreado bruto não combina com o meu fofo {P}.
+54:64C8 [Mãe] Super Carta? Eu tenho. É a carteirinha do supermercado, né?
+54:64FD [Mãe] Ora, ora, que alegria. Fez as pazes com a Kumi?
+54:652D [Mãe] Se dê bem com a Kumi. Mesmo que briguem, você não tem chance.
+54:6560 [Mãe] Brincando com o Shiro? Ele é tão quietinho, seja gentil com ele.
+54:6596 [Mãe] Ultimamente você parece mais valente! Ou será impressão minha...
+54:65C7 [Mãe] Soube que virou campeão de novo? Parabéns! Mas a Kumi estava brava...
+54:65FE [Mãe] Quê, compraram todas as cartas? Coisa de maníaco. Não vire um desses.

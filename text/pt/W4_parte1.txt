@@ -1,0 +1,164 @@
+# W4 parte 1: recepção do Centro de Batalha Kurama (banco 57)
+57:4EC4 [Recepção] Seja bem-vindo. Primeiro, permita-me ver sua carteirinha...
+57:4EF1 Bem-vindo ao Centro de Batalha Kurama! Você é {P}, certo?
+57:4F16 Sou a recepcionista deste Centro. Meu nome é Hiromi Kado.
+57:4F42 Primeiro, vou explicar as instalações do Centro. Olhe por aqui, por favor.
+57:4F74 [Recepção] No Centro há a conhecida Maruhigeya. Ao lado, o consultor do Centro...
+57:4FA6 ...o pesquisador de Card Hero, Dr. Takumi, na sua sala. E o próprio Dr. Takumi criou...
+57:4FE5 ...o simulador de deck "Card Hero PC", que você pode usar na nossa Sala de PCs.
+57:501F Dizem que na Sala de PCs há muita "troca de informações"...
+57:5056 Para pegar "informações quentes", recomendamos usar a sala de vez em quando.
+57:5095 E o corredor que você vê à sua esquerda, {P}, leva à "Sala de Batalha".
+57:50CE Para usar a Sala de Batalha, é preciso conferir a carteirinha e tudo mais...
+57:5103 ...então sempre fale comigo antes. As outras instalações são de uso livre...
+57:5135 A seguir, vou explicar as "regras de batalha".
+57:515B Neste Centro, além da Classe Júnior, que você já conhece bem, {P}...
+57:5187 ...há a "Classe Sênior", com a Carta de Mestre Mágico, e, com as regras supremas...
+57:51C3 ...a "Classe Pro". Você poderá aproveitar essas batalhas.
+57:51E4 Para entrar na Classe Pro, há o sistema de "promoção" a partir da Classe Sênior.
+57:521D A promoção será explicada quando você conseguir a Carta de Mestre Mágico.
+57:525E Agora, o mais importante: como conseguir a Carta de Mestre Mágico...
+57:5268 ...como conseguir a Carta de Mestre Mágico...
+57:5289 Você fará uma "Batalha de Teste" na regra Sênior, usando o Mestre Mágico.
+57:52C5 E, se você conseguir vencer essa batalha, {P}...
+57:52EF ...ganhará de presente a Carta de Mestre Mágico que tiver usado!
+57:531B A pedido do presidente do Centro, o Sr. Kurama, os membros do Clube Kurama...
+57:5353 ...devem todos encarar a "Batalha de Teste". Contamos com sua compreensão...
+57:5386 Agora, o Dr. Takumi vai explicar o Mestre Mágico. Vá até ele, por favor.
+57:53BD {P}, boa sorte, viu!
+57:53D5 [Recepção] Bem-vindo, {P}.
+57:53EA Vai tentar a Batalha de Teste?//    Sim          Não
+57:5413 Então vá até a sala do Dr. Takumi, por favor.
+57:5433 No momento, {P}, além da Batalha de Teste, você pode batalhar na Classe Júnior.
+57:546A Na Sala de Batalha, tudo segue a tradicional Regra Kurama: vence quem ganhar 2.
+57:548A ...segue a tradicional Regra Kurama.
+57:54A5 As medalhas de prêmio são contadas a cada partida, mas...
+57:54CA ...o acerto das medalhas é feito aqui, quando a batalha estiver decidida.
+57:54FF Em todas as classes, o prêmio por um "Final Normal" é de 3 medalhas.
+57:553A E num "Super Final", decidido com uma Super Carta, são 5 medalhas.
+57:5572 Então, {P}...
+57:5580 Deseja uma Batalha Júnior?///    Sim          Não
+57:55A7 Aguardamos sua próxima visita.
+57:55C0 Siga para a Sala de Batalha, por favor. Vamos acompanhá-lo. Mimi, por favor...
+57:55F4 /Escolha o destino.
+57:560B [Recepção] {P}, bom trabalho.
+57:5627 {P}, seu total na Classe Sênior agora é de {A} ponto(s).
+57:5659 Vamos fazer o acerto das medalhas.
+57:5672 {P}, você ganhou um total de {A} medalha(s). Aqui estão.
+57:56A6 Vai continuar batalhando na mesma classe?//    Sim          Não
+57:56D6 [Recepção] {P}, parabéns por conseguir o Mestre Mágico!
+57:5703 Agora você já pode batalhar na Classe Sênior, {P}!
+57:5730 Continue assim e tente a promoção para a Classe Pro!
+57:5745 ...tente a promoção!
+57:575D Vou explicar agora como funciona essa promoção.
+57:578A Você vai batalhar na "Classe Sênior", onde há muitos duelistas fortes...
+57:57C9 ...e, pelo sistema de pontos, cada batalha vencida vale "1 ponto"...
+57:57F6 ...e quem passar de "10 pontos" pode ser promovido.
+57:5833 Se vencer por 2 vitórias seguidas, leva "2 pontos" de uma vez, mas...
+57:5843 ...leva "2 pontos" de uma vez, mas...
+57:5864 Se terminar com 2 vitórias e 1 derrota, vale "1 ponto".
+57:5890 Se sofrer 2 derrotas, vale "0 ponto".
+57:58B2 {P}, vamos sempre avisar como estão seus pontos, então fique tranquilo.
+57:58E9 Quer que eu explique outra vez?//    Sim          Não
+57:5912 Medalhas da Classe Sênior: Final Normal, 3. Super Final, 5. E tem mais...
+57:594D Como "bônus de classe", quem fizer 2 vitórias ganha mais 3 medalhas.
+57:5986 Assim termino a explicação da Classe Sênior.
+57:59AC {P}, à sua esquerda está o quadro do ranking. Não deixe de dar uma olhada.
+57:59EA Vai usar a Sala de Batalha?///    Sim          Não
+57:5A0E Qual classe você deseja?/    Classe Sênior/    Classe Júnior
+57:5A37 Qual classe você deseja?/    Classe Pro/    Classe Sênior/    Classe Júnior
+57:5A6A Seus pontos na Classe Sênior no momento: {A} ponto(s), {P}.
+57:5A75 No momento, você tem {A} ponto(s), {P}.
+57:5ACD [Recepção] Parabéns! Finalmente você foi promovido para a Classe Pro!!
+57:5AFA A regra profissional, com deck de 30 cartas e 10 de HP...
+57:5B27 ...vai deixar você aproveitar ao máximo o verdadeiro encanto de Card Hero!
+57:5B57 E mais: vai começar o "Torneio Mata-Mata", disputado na regra Pro!
+57:5B8F Toda quarta é o "Dia da Batalha Branca", e sexta é o "Dia da Batalha Negra".
+57:5BC9 O prêmio do campeão são 50 medalhas! Participe, sim, {P}.
+57:5BFF O Dr. Takumi vai preparar agora o deck de amostra para a regra Pro, mas...
+57:5C37 ...antes disso, vamos acertar as medalhas da última batalha.
+57:5C5F Bem, {P}, sei que é muito de repente, mas...
+57:5C83 ...agora mesmo vamos fazer o "Quiz Card Hero".
+57:5CAB A cada resposta certa, você ganha 2 medalhas de presente!
+57:5CD4 Então vamos começar já.
+57:5CEE     - Pergunta 1 -/Como se chama o grande/rival de Masaru Kado?
+57:5D1A /    Derodero/    Deroniro/    Deerodero
+57:5D3C Excelente! A resposta é//"Derodero".
+57:5D9B /    Era o irmão dele!/    Era o avô dele!/    Era o pai dele!
+57:5E48 /    Pedra Forte/    Criar Pedra/    Pedra Criada
+57:5E6F Excelente! A resposta é//"Criar Pedra".
+57:5E7C /"Criar Pedra".
+57:5E8D Que pena, a resposta era//"Criar Pedra"...
+57:5EAB Parabéns! Você acertou tudo, então ganha {B} medalha(s).
+57:5EDD Você acertou {A}, então ganha {B} medalha(s).
+57:5F02 Infelizmente, você não acertou nenhuma. Não há medalhas de presente.
+57:5F32 Bom trabalho. Agora, {P}, vá até a sala do Dr. Takumi, por favor.
+57:5F68 [Recepção] {P}, enfim vão começar as batalhas na Classe Pro!
+57:5F96 Medalhas da Classe Pro: Final Normal, 3. Super Final, 5. E tem mais...
+57:5FD0 Como "bônus de classe", quem fizer 2 vitórias ganha mais 10 medalhas.
+57:600B Vou continuar a explicação.
+57:6027 Na Classe Pro, você também ganha pontos, do mesmo jeito que na Sênior.
+57:605B E quando passar de "10 pontos"...
+57:607A ...ganha o direito de desafiar o duelista mais forte, o "Mestre X"!
+57:60A7 A propósito, {P}, conhece o "Mestre Fantasma"?//    Sim         O que é?
+57:60DF Muito bem, {P}! Você está por dentro!
+57:60FC Dizem que é mais um tipo de Mestre Mágico.
+57:611E Infelizmente, não sei como ele é. Afinal, é um fantasma...
+57:6150 Dizem que o "Mestre X" é um duelista que usa esse Mestre Fantasma.
+57:617A O duelista que derrotar o Mestre X será reconhecido como o Rei dos Duelistas...
+57:61AA ...e, vejam só!, vai receber do Mestre X o "Mestre Fantasma"!!
+57:61DE Até hoje, vários duelistas fortes já o desafiaram, mas...
+57:6206 ...ninguém ainda conseguiu derrotar o Mestre X. O caminho é duro, mas...
+57:623B {P}, dê o seu melhor e conquiste o Mestre Fantasma!
+57:6268 E se, {P}, você conseguir o Mestre Fantasma...
+57:6290 ...mostre para mim, tá? Estou curiosa♡
+57:62BA Então, quer começar já a batalhar na Classe Pro?//    Sim          Não
+57:62EB Boa sorte, {P}!
+57:6302 {P}, seu total na Classe Pro agora é de {A} ponto(s).
+57:6333 [Recepção] Parabéns! Enfim você pode desafiar o "Mestre X"!
+57:6365 Mas antes, vamos fazer o acerto das medalhas.
+57:6386 {P}, chegou a hora de desafiar o "Mestre X"!
+57:63AB Que você consiga derrotar o Mestre X, {P}...
+57:63CB ...e ficar com o Mestre Fantasma. Torço por isso de todo o coração!
+57:63FC Quer começar agora mesmo?///    Sim          Não
+57:641F Venha quando estiver tudo preparado, por favor.
+57:643F Vamos começar. Mimi, leve {P} à sala especial...
+57:6472 Vai desafiar o Mestre X?///    Sim          Não
+57:6499 [Recepção] Uau, então esse é o famoso Mestre Maravilha... Nunca tinha visto!
+57:64B9 Nunca tinha visto um!
+57:64CA {P}, meus mais sinceros parabéns!
+57:64EA Vamos preparar um deck de amostra. Vá até a sala do Dr. Takumi, por favor.
+57:6524 {P}, contamos com você no Centro de Batalha daqui pra frente.
+57:6551 Se o adversário é {P}, que tem o Mestre Maravilha, os duelistas Sênior e Pro...
+57:6591 ...com certeza vão se esforçar mais do que nunca, {P}!
+57:65F3 Que pena, {P}, você não tem o Mestre Negro...
+57:6620 Hã? {P}, parece que você não tem um deck que use o Mestre Negro.
+57:664A Parece que não tem.
+57:6653 Se quiser participar, volte com o deck preparado.
+57:6667 Volte com o deck pronto.
+57:6683 Às quartas há o "Mata-Mata da Batalha Branca". Venha participar!
+57:66F1 Que pena, {P}, você não tem o Mestre Branco...
+57:671E Hã? {P}, parece que você não tem um deck que use o Mestre Branco.
+57:6751 Às sextas há o "Mata-Mata da Batalha Negra". Venha participar!
+57:678A O Mata-Mata usa a regra Pro, em partida única...
+57:67B7 ...e quem vencer 5 seguidos leva o prêmio de campeão: 50 medalhas!
+57:67E8 Se perder, está eliminado na hora e não ganha prêmio nenhum.
+57:6812 Não dá para escolher o adversário. Quem vai enfrentar depende da sorte.
+57:683D No Mata-Mata não se ganham pontos da Classe Pro, fique atento.
+57:6872 Quer que eu explique outra vez?//    Sim          Não
+57:689A E então? Vai se inscrever?///    Sim          Não
+57:68C2 Então, desejo boa sorte.
+57:68DB Inscreva-se de novo na semana que vem, tá?
+57:68F9 Parabéns! Você ganhou 50 medalhas.
+57:691B Que pena. Inscreva-se de novo na semana que vem.
+57:6941 {P},/vitória na partida {A}!
+57:6956 {P}, chegou a hora de desafiar o último duelista!
+57:6975 Ir para a próxima batalha?///    Claro       Desistir
+57:6999 Medalhas Júnior: Final Normal, 3. Super Final, 5. Não há bônus de classe.
+57:69DC Medalhas Sênior: Final Normal, 3. Super Final, 5. O bônus é de 3.
+57:6A1C Medalhas Pro: Final Normal, 3. Super Final, 5. O bônus é de 10.
+57:6A54 ...medalhas.
+57:6A5C O resultado de {P}: {A} vitória(s) e {B} derrota(s). Ganhou {C} ponto(s)...
+57:6A96 Ora? {P}, parece que não cabem mais medalhas nem dinheiro com você.
+57:6ACD Com sua licença, o que sobrar será doado para a caridade, está bem?
+57:6B0A Bom trabalho, {P}. E então, o Mestre X é mesmo duro de vencer?

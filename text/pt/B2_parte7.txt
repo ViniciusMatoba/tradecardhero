@@ -1,0 +1,148 @@
+# Lote B2, parte 7: ator samurai
+6F:5D84 Este samurai começa. Com vossa licença!
+6F:5D95 É a vez deste samurai!
+6F:5DA8 Nobre {P}, porventura não apreciais dramas de samurai?
+6F:5DF8 É a vez deste samurai!
+6F:5E0E Trajado como num drama de época e jogando cartas... Que figura estranha, não?
+6F:5E60 Pois bem, novamente vos rogo um duelo leal!
+6F:5EA6 Nuu, o suor está derretendo a minha maquiagem!
+6F:5EC2 Pelo visto, estou ligeiramente à frente...
+6F:5EDE Nobre {P}, estais à minha frente.
+6F:5EF8 Nuu! Estou num "pinch"... Oh, não! "Pinch" é palavra inglesa!
+6F:5EFB Nuu! Estou num "pinch"... Oh, não! "Pinch" é palavra inglesa!
+6F:5F22 Nobre {P}, estais lutando de costas para o rio!
+6F:5F3D A-ah, monstro maldito! Hei de vos castigar!
+6F:5F5F Findou o monte. Vence quem tiver mais HP. Seria sensato encerrar este duelo...
+6F:5F99 Que dizeis? Não encerramos aqui?//     Seja        Recuso
+6F:5FBB Nobre {P}, não encerramos?//     Seja        Recuso
+6F:5FE3 Hum... Talvez seja o espírito do bushido, mas não sei se convém...
+6F:6025 Cá, cá, cá! O primeiro ponto é deste samurai.
+6F:6047 Cá, cá, cá! E assim o caso está encerrado!
+6F:6061 Rendo-me! Fui derrotado.
+6F:6078 Eis o vencedor! Nobre {P}, esplêndido!
+6F:60F2 Eis o vencedor! Nobre {P}, esplêndido!
+6F:6111 Tão magnífica moeda de ouro... Sou-vos grato.
+6F:612D É um empate.
+6F:6146 O quê? Desistir? Atitude indigna de um guerreiro... Perdestes o juízo, nobre {P}?!
+6F:6172 Quereis perder 1 medalha à toa?//     Sim         Não vou
+6F:6198 Pelo visto, não trazeis medalha... Conformai-vos!
+6F:61BC Isso é um verdadeiro guerreiro! Bem fizestes em mudar de ideia!
+# Bobokov (russo, portugues quebrado)
+6F:61FF EU IR PRIMEIRO, COM SUA LICENÇA.
+6F:6214 AGORA SER VEZ DE BOBOKOV, SIM?
+6F:622B BOBOKOV FALAR JAPONÊS TODO TROPEÇADO, NÉ?
+6F:624A CARD HERO COMBINAR COM ALMA DO CHÁ, NÉ.
+6F:62BC RÚSSIA SER MUITO FRIA.
+6F:62D1 NA RÚSSIA, NO INVERNO, DAR PARA PREGAR PREGO COM BANANA.
+6F:6315 QUEM PERDER AQUI VIRAR CADÁVER, NÉ. NÃO TER QUEM RECOLHER?
+6F:6360 NÃO TER QUEM?
+6F:636D POR QUE JAPONÊS JOGAR FORA COQUE DE SAMURAI?
+6F:638B RUSSO SER MUITO PACIENTE, NÉ.
+6F:63A2 BOBOKOV ESTAR NA FRENTE, NÉ.
+6F:63B7 {P} ESTAR NA FRENTE, O DANADO, NÉ.
+6F:63D1 ISSO SER WABI-SABI...
+6F:63DE {P} PARECER CERCADO POR TODOS OS LADOS.
+6F:63FB SUPER CARTA SER SOM DE QUE TUDO PASSA NESTA VIDA?
+6F:641E ACABAR MONTE, NÉ. GANHAR PESSOA COM MAIS HP. SER BOM TERMINAR BATALHA?
+6F:6454 TERMINAR SER OK, NÉ?//     SIM        NÃO QUERO
+6F:6473 SERÁ QUE TERMINAR?//     SIM        NÃO QUERO
+6F:6490 ISSO TAMBÉM SER TEIMOSIA DE PAÍS-ILHA?
+6F:64AA RUSSO SER MUITO PACIENTE, NÉ.
+6F:64C5 JAPONÊS GOSTAR DE PALAVRA "GARRA", NÉ.
+6F:64E6 BOBOKOV SER CLARAMENTE MAIS FORTE QUE {P}?
+6F:650A {P} GANHAR DE LAVADA, NÉ. O QUE LAVAR?
+6F:6544 BOBOKOV GANHAR UMA.
+6F:655C "{P} VIRAR CACHORRO PERDEDOR". ISSO SER JAPONÊS CERTO?
+6F:6581 {P} GANHAR DE BOBOKOV, NÉ.
+6F:65A2 ME ENSINAR QUE ESPÍRITO DO BUSHIDO SER SEGREDO DE VITÓRIA.
+6F:65C6 BOBOKOV "NEVER GIVE UP". EM JAPONÊS SER "ESPERNEAR À TOA", NÉ?
+6F:65F5 VIR AO JAPÃO E APRENDER ESPÍRITO DE ESPERNEAR À TOA.
+6F:661B SER ESPLÊNDIDO. ISSO SER FAMOSA GARRA DE PAÍS-ILHA, NÉ!
+6F:6646 KHOROSHO! GARRA DE PAÍS-ILHA ME DEIXAR DE QUEIXO CAÍDO!
+6F:666A GANHAR MEDALHA. NÃO PARECER MUITO COM MOEDA RUSSA.
+6F:668E DUELO SER EMPATE.
+6F:66C5 NADA DESEJAR ATÉ VENCER.
+6F:66D7 ESSA TAL MEDALHA, NO CÂMBIO NEGRO, VALER QUANTO?
+6F:66FF COM 50 MEDALHAS DAR PARA COMPRAR RÁDIO COM CD?
+6F:672F EU VENCER, ENTÃO DESEJAR.
+6F:6742 NADA DESEJAR, PORQUE PERDER.
+6F:6769 NADA DESEJAR, PORQUE PERDER. SER VITÓRIA DA GARRA DE PAÍS-ILHA, NÉ!
+6F:67B7 SE EMPATAR, PODER DESEJAR?
+6F:67D6 DESISTIR? SER HARAQUIRI, NÉ. VOCÊ DAR 1 MEDALHA PARA BOBOKOV.
+6F:67DB DESISTIR? SER HARAQUIRI, NÉ. VOCÊ DAR 1 MEDALHA PARA BOBOKOV.
+6F:680C FAZER HARAQUIRI?//     Sim          Não
+6F:6825 NÃO TER MEDALHA, ENTÃO HARAQUIRI SER IMPOSSÍVEL.
+6F:6840 HARAQUIRI DOER MUITO, ENTÃO VOCÊ DESISTIR DELE?
+# Tia falante
+6F:6885 Olha, a tia vai começar, viu? Desculpa aí.
+6F:689F É a vez da tia, ó.
+6F:68AC Eu vivo jogando esse jogo com o meu filho.
+6F:68CA Já tá na hora do segundo tempo, né?
+6F:692D Meu filho, sabe... adora vestir roupa de menina. Fico sem jeito com os vizinhos.
+6F:6961 Meu filho faz bico aqui nesta lojinha de cartas, viu?
+6F:69A8 Bora, vamos decidir isso.
+6F:69B8 Bora, vamos decidir isso.
+6F:69CA Esse meu filho é um palhaço, não dá pra saber o que se passa na cabeça dele. Difícil!
+6F:69FE A tia fala demais e enche o saco, né? Desculpa.
+6F:6A1C A tia tá na frente, viu?
+6F:6A2E Ué, você tá na frente, ó!
+6F:6A40 Ai, ai, a tia tá quase apanhando. Que sufoco! E agora?
+6F:6A6A Ih, você tá quase perdendo, ó. Que sufoco, hein? Desculpa, viu?
+6F:6A96 Eita! Super Carta! Se me vem com essa, não pode, assim não dá!
+6F:6AC1 Acabou o monte, viu? Ganha quem tiver mais HP. Não quer encerrar, hein?
+6F:6AF8 Posso encerrar, né?//     Pode        Não
+6F:6B16 Vamos parar, vai?//     Tá         Não mesmo
+6F:6B33 Mas que menino, viu... Era melhor escutar a tia. Assim não dá!
+6F:6B66 Se eu ficar avoada, perco sem nem perceber.
+6F:6B86 Se cuida, seu HP caiu um bocado. Tá sabendo? Desculpa me meter.
+6F:6BBD A tia tá mandando ver! Tô numa fase ótima, viu?
+6F:6BDB Ih! A tia tá perdendo feio, ó. O que você fez?
+6F:6C17 A tia ganhou uma. Forte, né, a tia?
+6F:6C38 A tia acabou ganhando. Desculpa, viu? Não fica bravo, tá?
+6F:6C5B Você ganhou. Mas na próxima a tia não perde, não!
+6F:6C7D Você é forte, hein? A tia perdeu... Nem sei o que dizer.
+6F:6D0C Você é forte, hein? A tia perdeu, nem sei o que dizer.
+6F:6D32 Que chato ganhar uma coisa tão boa... Obrigada, vou ficar com ela. Desculpa.
+6F:6D5B Deu empate. Isso quase nunca acontece, né?
+6F:6D9D Falaram que davam 50 medalhas, e a tia entrou sem pensar duas vezes.
+6F:6DC9 Bem que essas medalhas podiam valer no mercado do bairro... Não acha?
+6F:6DFF Bora, tenho que dar duro.
+6F:6E28 A tia ganhou! Desculpa. Vou pra próxima, viu? Desculpa mesmo!
+6F:6E5B Se o prêmio fosse dinheiro, a tia não perdia, não.
+6F:6F2A Se falar em desistir, tem que me dar 1 medalha, viu?
+6F:6F52 Vai desistir?//     Sim          Não
+6F:6F6F Mas você nem tem medalha! Não, não, não dá pra desistir.
+6F:6F97 Para com isso, vai. Desistir é a maior bobagem, sério.
+# Tio das piadas (Kinoshita)
+6F:6FD9 I'm sorry, I'm sorriso! Vou primeiro, com licença!
+6F:6FF8 Bora, vou Yanbaralhar! Brincadeirinha!
+6F:700B Este jogo me cansa... É o Card... Hérnia! Haha! Pegou?
+6F:705C No segundo jogo também vou fazer você rir!
+6F:7073 Segundo jogo! Bora, vou Yanbaralhar! Brincadeirinha!
+6F:7090 Uma carta no chão... Vou catar... Card... Catar Hero... Hum, forcei, né?
+6F:70E0 Vamos pôr um fim! E na omelete, pôr ketchup! Nahaha! Ih, o tio pifou!
+6F:714B Seu pai também faz você rir com piadas ótimas como as do tio?
+6F:7179 Estou na frente! Lide... rança e bonança! Como eu digo essas coisas!
+6F:71A2 Huum, estou atrás! Atrás, atrás... Ah! Não me vem nenhuma piada boa!
+6F:71D2 Hmm, apuros, a coisa ficou feia. Vida de homem é Stallone... digo, é dureza!
+6F:7208 Será que dou o golpe final com esta? Depois do dois vem o... três-vão! Sacou?
+6F:7241 Uaaa, Super Carta!! Minha casa é virando a esquina do supermercado! Snif...
+6F:7276 Cabô o monte! Ganha quem tiver mais HP, então bora acabar, iogurte!
+6F:72AE Posso acabar, hein?//     Sim        Não quero
+6F:72C8 Ei, ei, encerra-te, Sésamo!//     Sim        Não quero
+6F:72F0 Vixe, o Kinoshita aqui ficou sem piada...
+6F:7320 1 vitória pro tio! Vou lembrar disso a vida inteira, e a meia também! Haha!
+6F:734B Oba! Ganhei! Ganha... fanhoto! Hahaha! Que cara divertido que eu sou, né?
+6F:7386 Uooo! Perdi, a patroa vai brigar! Ela é uma fera... fe-ro-zíssima!
+6F:73B8 Perdi de novo, a patroa me bate! Ela é uma fe... Hã! Já usei essa piada?
+6F:73F2 Ganheeei! O tio venceu e você tá vendo... tudo vermelho! Piada de tiozão, né?
+6F:73F5 Ganheeei! O tio venceu e você tá vendo... tudo vermelho! Piada de tiozão, né?
+6F:742F Ganhei sem alegria... Mentira?! Uau, me pegaram, me Valtelaram! Fraquinha?
+6F:7466 Ai! Perdi. Na próxima vou Yanbaralhar! Hã? Já falei essa no começo?
+6F:749F Droga! Perdi por um triz... Beatriz! Atriz! Ai, ai...
+6F:74CB Thank you very match! Um fósforo só causa incêndio!
+6F:74E4 Ora, ora! Empate, empada, repartido de lado, 7 pra 3! Já nem entendo nada!
+6F:751E Vai desistir? Então 1 medalha pro tio. Give me chiclete! Jovem não pega essa...
+6F:7557 Vai desisti-ti-tir mesmo?//     Tá          Não
+6F:7573 Você não tem medalha, ora bolas de gude! Não dá pra desistir.
+6F:75A4 Isso, never give up, power up, level up! Hum... essa piada foi fraca...

@@ -1,0 +1,461 @@
+# Batalha tutorial e duelos da historia (banco 61). O nome de quem fala vem da caixa de nome do jogo.
+61:4148 Ooh! Agora {P} e a Kumi viraram Mestres!
+61:416A ... E o truque para se divertir é ir falando essas coisas pra entrar no clima.
+61:4195 Ah, a tal da imaginação!
+61:41A8 Segundo o livro de regras, este jogo é jogado "por turnos"...
+61:41CA Ou seja, um de cada vez.
+61:41DF Então, damas primeiro! Vamos começar pelo turno da Kumi.
+61:4207 Então sou eu. Vovô, continua lendo, tá?
+61:4224 Vejamos... No começo de cada turno seu, o Mestre recebe "3 Pedras"...
+61:4255 E a batalha segue com você usando bem essas Pedras.
+61:427C É como ganhar mesada todo dia.
+61:4297 Ai, vovô... O senhor não tem nada de romântico.
+61:42AD Cá, cá, cá! Mas é um exemplo fácil, não é?
+61:42C3 Vamos, Kumi. Pegue 3 Pedras do seu saquinho.
+61:42E7 Então vou pegar!
+61:42F2 Usando as Pedras, começa-se chamando um monstro com uma "Carta de Monstro".
+61:4325 Carta de Monstro são as cartas que a gente tem na mão?
+61:434B Ah! Será que é juntar forças com esses monstros...
+61:436A ...e derrotar o Mestre adversário?
+61:4387 Ding-dong! Essa é a base do Card Hero! Vamos, Kumi, chame seus aliados!
+61:43B9 OK, vovô! Hmm, qual eu escolho?
+61:43D2 Ponha a carta que quer chamar ao lado do seu Mestre, virada para baixo...
+61:43FF Aí é preciso "1 Pedra". Coloque a Pedra junto com a carta.
+61:442B É só fazer assim? Então o monstro já apareceu?
+61:4450 Esse monstro ainda está se preparando. Parece que entra no próximo turno.
+61:447F Por quêêê?
+61:4486 O poder da Pedra sopra vida na Carta de Monstro...
+61:44AA Para surgir como um monstro aliado, ela precisa de um tempinho.
+61:44D4 Nossa! Vovô, como o senhor é romântico!!
+61:44ED É o que diz o livro de regras.
+61:44FF Ah, tá... Então chamo mais um do outro lado, né?
+61:451E Quanto mais aliados, melhor.
+61:4532 Assim está bom. Tem mais alguma coisa pra fazer?
+61:4550 Por agora, parece que é só isso.
+61:4566 Bem, é a vez de {P}.
+61:4578 Primeiro, pegue você também "3 Pedras" do seu saquinho.
+61:459C Toma! Aqui está, {P}.
+61:45AF Use essas Pedras para chamar um monstro da sua mão.
+61:45CF Esse é você, {P}, transformado em Mestre!
+61:45F7 Chame 2 monstros da mão do Mestre!
+61:4615 Encerrar o turno, só depois.
+61:4627 Chame ali um monstro da mão do Mestre.
+61:4645 Agora é escolher um monstro da sua mão...
+61:465E Duas cartas são iguais, então nem precisa pensar.
+61:4683 Agora escolha onde chamar o monstro.
+61:4699 Pode ser ali mesmo. Vai chamar os dois de qualquer jeito.
+61:46BD Chame também no outro lado.
+61:46D1 Depois de chamar os monstros, encerre o turno.
+61:46EA Agora sim! Vão surgir os monstros da Kumi!
+61:4706 Apareçam, meus monstros!!
+61:4718 Dizendo isso, ela vira as cartas... São Valtel e Manatot.
+61:474D Toma, Kumi. Suas 3 Pedras.
+61:4761 É só atacar o Mestre de {P} com eles, né?
+61:4784 Isso mesmo. Cada monstro tem sua força de ataque.
+61:47A8 A força é marcada na carta com um "P" de Poder. Hmm, o Manatot...
+61:47DA O Manatot dá uma trombada de 2P, é?
+61:47F7 Lá vai! Mana, trombada neles!
+61:480F ... Será que ganhei?
+61:481C Ora? O Mestre tem um "Escudo" que anula ataques de até 2P...
+61:4847 ...é o que diz aqui no livro de regras...
+61:4865 Quê?! Então não adianta nada atacar com a Mana!
+61:4891 Pelo jeito, sem pelo menos "3P", o Mestre nem se mexe.
+61:48BB Ah! Vai ver a Valtel deste lado tem um poder daqueles!
+61:48ED ... Como assim, 0P? Buá, pior ainda! Valtel, sua boba!!
+61:491B ... Oh?! Nem tanto, Kumi. Olhe de novo para a Valtel.
+61:494B Que "1D" é esse? Quer dizer a pior de todas?
+61:4970 Nada disso! O "D" significa "Ataque de Dano"...
+61:498F Como o Ataque de Dano ignora o Escudo...
+61:49AF ...é quase certo que tira vida do Mestre!
+61:49D4 Incrível! Desculpa, Valtel, eu te amo!
+61:49EF Mas parece que o Ataque de Dano precisa do poder das Pedras.
+61:4A1C E quantas precisa?!
+61:4A2D Parece que são 3 Pedras! Lá vai...
+61:4A4A Ataque de Dano da Valtel, direto no Mestre de {P}!
+61:4A6F Consegui! Tirei 1 HP do Mestre de {P}!
+61:4A8F Hein? Vovô, o senhor não passou 1 Pedra escondido pro {P}?
+61:4AB8 O HP perdido pelo Mestre, ou seja, a Pedra...
+61:4AD2 ...volta para a mão desse Mestre, que pode usá-la.
+61:4AF4 Tipo reciclagem, né? Bom, se a regra é essa...
+61:4B15 Ah! Se a Valtel atirar mais uma vez, eu já ganhei!
+61:4B45 Então mais uma... Só que não tenho Pedras suficientes.
+61:4B68 Kumi, um monstro comum só pode agir "1 vez por turno".
+61:4B96 Então, mesmo com Pedras, a Valtel descansa até o próximo turno.
+61:4BC4 Tanto faz... No próximo turno eu ganho! Foi mal, {P}.
+61:4BF1 Então é isso. Fim do meu turno.
+61:4C05 Que monstros será que {P} chamou? Que nervoso...
+61:4C25 Ah! Ho, ho! Dois Manatot! Essa partida já é minha!
+61:4C54 Será mesmo? Hu, hu, hu...
+61:4C67 Que foi, vovô? Tá rindo de quê, lendo esse livro?
+61:4C8F Vamos, {P}, é a sua vez. Primeiro, 3 Pedras.
+61:4CB9 E agora? A trombada do Manatot não faz nem cócegas na Mestra Kumi.
+61:4CE5 Mas, se ficar assim, o Ataque de Dano da Valtel acaba com você.
+61:4D0E Agora o Mestre {P} precisa dar ordens aos monstros aliados...
+61:4D33 ...e pensar num jeito de sair deste aperto!
+61:4D53 Seus monstros, cheios de energia, esperam suas ordens.
+61:4D78 A trombada do Manatot, inútil contra o Mestre...
+61:4D92 ...funciona em monstros! Dê uma trombada de 2P no da frente!
+61:4DC3 Hum, quer que seu Manatot dê uma trombada no Manatot dela?
+61:4DE9 Mas que tal o Manatot da esquerda dar uma trombada na Valtel?
+61:4E1A Assim explico as regras melhor. Faça isso por enquanto.
+61:4E3D Olhe, olhe! Seu Manatot da esquerda está encarando a Valtel!
+61:4E65 Hum, com esse aí você ataca a Valtel!
+61:4E82 Hein? Tô com um mau pressentimento...
+61:4E8F Ooh! O Manatot vai dar uma trombada na Valtel!
+61:4EB1 Ei! Vovô, por que o senhor tirou a minha Valtel?!
+61:4EDC Cada monstro também tem vida, o HP. O da Valtel é 1.
+61:4F10 Como a Valtel é fraquinha...
+61:4F27 Atingida pela trombada de 2P do Manatot, a Valtel...
+61:4F4C ...perdeu todo o HP e voltou a ser apenas uma carta.
+61:4F74 E a Pedra que você pôs ao chamar a Valtel...
+61:4F94 ...volta para a mão do Mestre.
+61:4FAB Ah... Por isso ganhei uma Pedra. Entendi.
+61:4FCE Não é hora de ficar admirando! Vou chamar a Valtel de novo...
+61:4FFD Que pena, Kumi. Um monstro derrotado, que voltou a ser carta...
+61:502B ...não pode entrar na batalha outra vez.
+61:5044 Mentira! Isso é um problema!
+61:5058 E, já que o azar é seu, mais uma: ao Manatot que venceu a Valtel...
+61:5083 ...você dá "1 Pedra"!
+61:5096 C-como assim?
+61:50A0 O monstro que derrota outro monstro...
+61:50B5 ..."sobe de nível"!
+61:50C7 Como é? Subir de nível?
+61:50D7 Ou seja, o monstro fica mais forte. Hmm, o Manatot...
+61:5100 Ooh! No nível 2, a trombada passa a valer "3P"!
+61:512D Subindo de nível, o Manatot virou um monstro que assusta Mestres!
+61:515F Vamos, {P}! Ataque e suba de nível o Manatot da direita também!
+61:5190 Isso, mande esse aí dar uma trombada também.
+61:51A8 O alvo, claro, é o Manatot da frente.
+61:51C2 Vai! Manatot contra Manatot, trombada!
+61:51DE A minha Mana também foi derrotada...?
+61:51F1 O Manatot tem 4 HP. Atingido por uma trombada de 2P...
+61:5218 Ficou com 2 HP. Não caiu, mas se machucou.
+61:5242 Que maldade, {P}!
+61:5255 É um jogo, não há o que fazer.
+61:526F {P}, já chega! Encerre logo o seu turno! Humpf!
+61:5296 Bom, é o meu turno, mas... a coisa tá ficando feia...
+61:52BE Que raiva! Vou judiar do Manatot de {P}!
+61:52DD Ho, ho, ho! Bem feito! Deixei ele com 2 HP!
+61:52FD Se bem que não consigo derrotar... Sem nada a fazer, fim de turno.
+61:532E Bem, {P}, com o ataque do Manatot que subiu de nível, já empata.
+61:5361 E ainda ganha a chance de subir o outro Manatot de nível!
+61:5391 Faça como quiser. Vai, {P}!
+61:53B2 A trombada de 3P tirou 1 HP da Mestra Kumi. Empatou!
+61:53E0 Muito bem, {P}! Os dois subiram de nível!
+61:5404 Oh?! O HP do monstro que sobe de nível é todo recuperado!
+61:5433 Fica forte e ainda sara? Que história generosa...
+61:5461 Por agora é só, {P}. Encerre o turno.
+61:5479 Ué?! Seu bobinho! Um Manatot sem subir de nível não me faz nada!
+61:54AF Ih, essa foi uma pequena falha...
+61:54C4 Ei, {P}, ainda não é hora de encerrar o turno!
+61:54DD Agora é a minha vez!
+61:54E9 ... Só que não tenho aliados, nem nada pra fazer...
+61:550A Então é claro: Mana, trombada!
+61:5521 E aí, com 1 Pedra, sobe de nível!!
+61:553D Ah! A Mana ficou mais forte e ainda toda animada!!
+61:5565 Será que essa partida já não é minha?!
+61:5585 Vamos, {P}. Chegou a hora de decidir a partida.
+61:55A5 Nem preciso dizer nada. Sinto pela Kumi, mas dê o golpe final, {P}!!
+61:55CE Faz o que quiser...
+61:565F Tá, pode ser.
+61:5668 Hmm... Assim está bom?
+61:567B Hum, está ótimo. Muito bem, Kumi!
+61:5695 He, he, he! Recebi um elogio. Fim do meu turno.
+61:56B0 O melhor é pôr 2 Takokke na frente e 1 Beyond atrás.
+61:56DD Isso, isso. Assim está OK.
+61:56EE Meus servos, apareçam!
+61:5702 Oh, a Kumi está empolgada!
+61:5715 Agora, claro, com 3 Pedras...
+61:5729 Valtel, mire direto no Mestre de {P}!
+61:5748 E fim do turno. Os Takokke ficam "concentrando"!
+61:5767 Takokke com beijão de 3P estão te encarando. O que vai fazer, {P}?
+61:5796 Preciso chamar mais um, senão fico insegura. Desta vez não vou atirar.
+61:57C5 Vamos, é a chance de subir de nível! É importante, pense bem!
+61:57F3 O ponto-chave aqui é que subir de nível recupera o HP do monstro!
+61:5829 Portanto, aqui, com esse monstro, o da Kumi...
+61:5847 Ei, vovô, não vale ensinar! {P}, pense sozinho!
+61:586F Ela tem toda a razão! Força, {P}!
+61:588A Se não derrotar pelo menos 1 Takokke da Kumi, você vai perder.
+61:58BA Ai, vovô, não se mete...
+61:58CF Ah, se o monstro da frente cai, a Valtel vai pra frente...
+61:58F9 Ah, como o monstro da frente caiu, o Beyond vai pra frente...
+61:5922 Ah, como o monstro da frente caiu, eles vão pra frente...
+61:594C É que os monstros estão cheios de disposição.
+61:5963 Disposição é bom, mas assim não dá... Vovô, o que eu faço?
+61:5991 Para horas como esta, os monstros...
+61:59A8 ...podem "Mover"! É o que diz o livro de regras.
+61:59C9 Mover?
+61:59CE Kumi, recue o monstro que foi para a frente.
+61:59EE E ponha a carta que sobrou na mão na frente de um deles.
+61:5A13 O monstro que se move não pode atacar nem agir neste turno.
+61:5A3E Seu Beyond também foi para a frente. Para aprender a mover, como a Kumi...
+61:5A6F ...recue o Beyond e ponha na frente dele a última carta da mão.
+61:5A9B Vamos, ataque a Mestra Kumi com o monstro que subiu de nível!
+61:5AC1 Ai, vovô... Fala como se fosse fácil, porque não é com o senhor!
+61:5AE3 Ih, no fim o Beyond vai pra frente... Ele é cheio de energia.
+61:5B0F Mover não adianta... Então daqui mesmo dou um "Boing" no Beyond de {P}!
+61:5B41 E aí, a Valtel atira!
+61:5B57 Muito bem, agora é pra valer! Mana, conto com você!
+61:5B77 Primeiro, a Valtel atira!
+61:5B8B Então, {P}! ... Como? Já sabe o que fazer? Que ótimo!
+61:5C76 Sem ataque de "3P" ou mais, o Escudo não deixa causar dano.
+61:5CA8 Não vá encerrar o turno sem atacar.
+61:5CC4 Que é isso?! Esse é seu aliado! Ficou doido, {P}?
+61:5CEA Vai desperdiçar a chance de ferir o Mestre? Perdeu o juízo, {P}?
+61:5D1B Quando der para decidir a partida, decida logo! É o básico!
+61:5D46 Se não chamar todos que puder, não vai ter jogo!
+61:5D61 Suba de nível os dois monstros antes de encerrar o turno.
+61:5D8A Chame todos os monstros que puder! Encerre o turno só depois.
+61:5DB3 O Manatot de {P} está querendo dar uma trombada.
+61:5DD3 Não há mais lugar para chamar monstros.
+61:5DE9 Não é melhor chamar pra frente um monstro com mais HP?
+61:5E12 Ainda tem monstro pra chamar. Chame antes de encerrar o turno, {P}!
+61:5E41 Um monstro com só 2 de Poder não adianta. Tem que subir de nível!
+61:5E6F Não é hora de brigar entre vocês! Ataquem o inimigo!
+61:5E95 Ainda tem monstro que pode atacar! O turno termina depois.
+61:5EBE Não há Pedras.
+61:5ECA Não há mais lugar pra chamar monstros.
+61:5EE2 Deve chamar o Takokke, que tem 1 HP a mais.
+61:5EFB Você tem 3 Pedras, então chame 3 monstros.
+61:5F1B O Beyond é do tipo Retaguarda, um monstro que brilha lá atrás.
+61:5F42 O básico é pôr o tipo Frente na frente.
+61:5F5D Ei! Atacando o próprio aliado? Que ideia!
+61:5F79 Esse é o lugar reservado do Beyond.
+61:5F8E Chame mais um Beyond.
+61:5FA4 Use o "Boing" (2P), o golpe especial do Beyond.
+61:5FC4 O beijão do Takokke concentrado agora é 3P. Vai deixar assim?
+61:5FF3 É bom pegar o costume de chamar primeiro os monstros do tipo Frente.
+61:601F Parece que não há para onde mover.
+61:6034 O botão B volta um passo.
+61:6047 O botão B volta um passo.
+61:605B Monstro que já agiu descansa até o próximo turno, né?
+61:607E Monstro que já agiu não pode mais agir neste turno.
+61:60A6 Esse é um monstro inimigo.
+61:60B6 Esse é um monstro inimigo.
+61:60C7 Esse é o Mestre adversário.
+61:60D7 Esse é o Mestre adversário.
+61:60E8 Esse monstro está "se preparando".
+61:60FE Esse monstro ainda está "se preparando".
+61:6119 Aqui é onde o inimigo chama monstros.
+61:6132 Aqui é onde o inimigo chama monstros.
+61:614A Você não tem cartas na mão.
+61:6157 Não tem cartas na mão.
+61:6162 Ei, {P}, ainda não é hora de encerrar o turno!
+61:617B (Instrução) Aperte o botão B para cancelar.
+61:619D Vamos, encerre o turno e passe a vez para a Kumi.
+61:61BF Se não chamar a Mana para a frente, ela não pode fazer nada.
+61:61DC A partida já está decidida! Ataque o Mestre!
+61:61FC Vamos chamar 3 também, {P}.
+61:6213 Chame mais um você também!
+61:6226 Tira a concentração desse Takokke chato, {P}!
+61:624D Esse aí não consegue atacar este lado!
+61:6267 Ei! {P}, o que tá fazendo? Não faça coisas inúteis!
+61:628B O alvo é o Takokke! Ele se concentrou e está com "3P"!
+61:62AE Não há quem atacar.
+61:62C0 Faltam Pedras.
+61:62CD Eu disse "Explosão"! Lançar Bomba não adianta.
+61:62F0 No que você tá pensando? Que cara esquisito, {P}...
+61:6310 Não dá pra mover e subir de nível ao mesmo tempo!
+61:6330 Concentrar agora não adianta!
+61:63EF O número de Pedras e outras coisas complicadas...
+61:640D ...deixem tudo comigo, e se concentrem na batalha.
+61:6434 Então, como a Kumi quer, você começa, {P}.
+61:6455 Já pegou o jeito, não? Tente fazer sozinho.
+61:6471 Se for fazer algo estranho, eu aviso. Fique tranquilo.
+61:649B Primeiro, como antes, comece chamando monstros.
+61:64C2 Hu, hu, hu... Desta vez eu não perco...
+61:64D8 Hu, hu, hu... Fim do meu turno...
+61:64EA Ooh, a Kumi está com um ar sinistro!
+61:6503 Hooo, ho, ho! Vieram de mansinho, hein, Manatots de {P}!
+61:652B Vieram, mas não há ninguém pra vocês trombarem!
+61:654A E vão levar primeiro o ataque dos meus monstros, que vêm depois...
+61:6573 ...virando presa fácil pra eu subir de nível! Ho, ho, ho, ho, ho!
+61:659A Kumi! Você mudou completamente de personalidade!
+61:65B9 Entendo, a Kumi aprendeu com a amarga experiência de antes...
+61:65DA ...e de propósito recusou o "damas primeiro", é isso?
+61:65F8 Isso! Algum problema?!
+61:6602 Muito bem pensado. Parabéns, Kumi!!
+61:661E Ho, ho, ho, ho...
+61:6626 ...Porém, contudo...
+61:662F Hein? Q-que foi...?
+61:663A ... {P}, pelo visto, só resta encerrar o turno.
+61:6662 Vovô, o senhor pôs uma marca nos Manatots de {P}? O que é isso?
+61:6694 A marca no monstro que terminou o turno sem fazer nada significa...
+61:66BD ...que ele está "concentrando energia". E o efeito disso...
+61:66EA ...vai aparecer no turno da Kumi. Vamos, Kumi, por favor.
+61:670D ... De novo esse mau pressentimento...
+61:671F Ora, não vai usar a Valtel?
+61:6735 Claro que não! Se usar aquela fracote, acontece a mesma coisa!
+61:6779 Ahh! A Kumi, que era tão fofa...
+61:6794 Ho, ho! As minhas Manas deram uma trombada daquelas, e as suas...
+61:67C5 ...ficaram com 3 HP.
+61:67D4 Hã?! Impossível! Não é igual a antes, era pra ficar 2 HP! Como assim?!
+61:680A Os dois Manatots de {P} tinham concentrado energia, não tinham?
+61:682F E daí?!
+61:683C O monstro que concentrou energia...
+61:684F ...fica por um tempo "resistente" e "mais forte".
+61:6870 O monstro resistente...
+61:6884 ...pode reduzir em 1P o ataque que recebe, parece.
+61:68A5 Por isso os Manatots de {P} perderam 1P a menos e ficaram com 3 HP.
+61:68D9 ... Vovô, o senhor não tá inventando regra pra ajudar o netinho?
+61:6907 É o que diz o livro de regras!
+61:6919 E o que aconteceu com o "Foco"?
+61:692F Sumiu com o choque do ataque.
+61:6967 Ela saiu na frente, {P}.
+61:6979 Quem será que sobe de nível primeiro?
+61:6993 Uhuuu! Neste turno, minhas duas Manas sobem de nível!
+61:69C0 Não, Kumi, é que...
+61:69CF ...? Ahh!
+61:69DB Com o "Foco", aquele Manatot ficou com 3 HP, ou seja...
+61:6A0F ...ainda sobra 1 HP, não caiu.
+61:6A33 {P}, sinto muito pela Kumi, mas...
+61:6A4D Tudo é experiência. Sem hesitar, suba os dois de nível.
+61:6A7B Snif...
+61:6A82 ... {P}. A vitória já é sua. Vamos encerrar a lição por aqui...
+61:6AB1 Não quero a sua pena! {P}, dê logo o golpe final!
+61:6ADE Ugh, você fez mesmo...
+61:6B66 Ah, isso é trapaça!
+61:6B70 Quem ensina começa primeiro, é lógico, falou?!
+61:6B8F Bom, até que faz sentido...
+61:6BA0 É assim, chamando um atrás do outro, sem dó!
+61:6BB8 Ah, dá pra chamar atrás também...
+61:6BCB E aí, fim do meu turno!
+61:6BDC Faz igual a esse grandalhão suado, pra ver no que dá.
+61:6BFD Ei! Não vai chamando aí do nada! Assim não dá pra ensinar, pô!
+61:6C2B Tô com dúvidas, mas faz o que ele diz, {P}.
+61:6C4D Chama logo pra frente, anda!
+61:6C64 Olha só! Chegou o senhor Takokke!
+61:6C7D Ué?! Nunca vi essa carta. Será que é forte?
+61:6C9E O Takokke tem só 2P de ataque, mas 5 HP. Um monstro casca-grossa!
+61:6CCD {P}, aquele Takokke tem 1 HP a mais que o Manatot.
+61:6CF9 Chama todos que der, pô!
+61:6D07 No fim do turno, eles concentram energia!
+61:6D1B Viraram Takokkes fortes e resistentes!
+61:6D36 Aqui vai a minha Mana!
+61:6D43 Que monstrinho fracote!
+61:6D53 {P}, ataque os polvos com as trombadas das Manas!
+61:6D7C Concentrado, resistente e ainda forte (3P)? Que metido!
+61:6DA6 A Mana do outro lado também dá uma trombada no Takokke!
+61:6DC4 Gya, ha, ha! Os Takokkes ainda têm 4 HP! Não caem fácil, não!
+61:6DF5 Com o Foco eles ficaram resistentes, só passa 1P a menos!
+61:6E22 Só resta encerrar o turno.
+61:6E34 Chegou a hora do ataque!
+61:6E46 Tomem o beijão (2P) do Takokke!
+61:6E8B Fim do meu turno, pô!
+61:6E96 ... {P}, será que a gente não caiu na lábia desse bobão?
+61:6EBB Só agora percebeu? Tarde demais! Cair na lábia de um bobo, que vergonha!
+61:6EE7 Não parece que dá pra ganhar essa... Eu já não entendo mais nada...
+61:6F0A Gya, ha, ha! Tá se desesperando!
+61:6F23 É o que se chama resistir à toa!
+61:6F37 Ficaram esticando uma batalha sem chance!
+61:6F51 A vitória do grande Tameo está aí! O Tapete de Batalha é meu!
+61:6F79 Mesmo que concentre agora, seu Manatot já era, pô!
+61:6FA4 Gya, ha, ha! Subiu de nível! Agora o beijão é 3P!
+61:6FC9 Fim do meu turno!
+61:6FD6 Ei, Tameo! Por que tá pondo a nossa Mana na frente?!
+61:7012 O Foco continua, então a trombada do seu Manatot vale "3P" só agora!
+61:7046 Porééém, o meu Takokke vocês não derrubam, não!
+61:7066 Ah, que golpe atrevido!
+61:707A Como é que é?! Eu perdi?!
+61:708C Gya, ha, ha! O Tapete de Batalha já é praticamente meu!
+61:70AB Sem hesitar, beijão com o Takokke nível 2!
+61:70CA Este é o golpe final!
+61:7126 Vai, chama um monstro aí também!
+61:713D Ué? Por que você pôs essa Mana na frente, Tameo?!
+61:715C Eu já falei que a regra é essa!
+61:7173 Toma, toma! É o batalhão dos polvos!
+61:7188 Manatot é sempre um fracote, pô!
+61:719E Ei! {P}, monstro que concentra energia fica forte!
+61:71C0 O Takokke deve estar com "3P". Dê uma trombada pra quebrar o Foco!
+61:71F1 Lá vou eu sem dó!
+61:71FE Vai, é a sua vez! Pode vir de onde quiser!
+61:7220 Pelo visto, o Tapete de Batalha é meu mesmo!
+61:723D Apareceu um Manatot que está com "3P" de concentração!
+61:7261 Mas com "3P" você não derruba o meu Takokke!
+61:7282 Ou seja, trombar no Takokke é totalmente inútil, pô!
+61:72A9 Pelo visto, eu venci de novo, falou!
+61:72C8 ... Por exemplo, se o monstro estivesse aqui...
+61:72E8 ...o ataque chegaria até aqui.
+61:72FA Se estivesse aqui...
+61:730B ...o ataque chegaria até aqui, com certeza!
+61:735E Ah! Restam 2 HP pra cada lado. Que disputa acirrada!
+61:7379 Ah, pegou 1 carta do monte e pôs na mão!
+61:7399 É regra básica comprar 1 do monte, ué... Ooh!! Finalmente veio!
+61:73C9 Parece baralho... E o que foi que veio?
+61:73E1 Beleza, hoje eu ganho de novo! Concentro o Foco do Polygoma e...
+61:7406 ...Ataque Giratório de 3P!
+61:7414 Concentrar e atacar? Que estranho, monstro só age 1 vez... Falta sua!
+61:744B O Polygoma é um monstro de "2 ações"!
+61:7463 Duas ações?!
+61:746B E pra fechar, o que acabei de comprar...
+61:7484 Carta de Magia "Escudo Duro" no Polygoma!
+61:749E E agora? Assim ninguém derruba ele!
+61:74B2 "Carta de Magia"???
+61:74BF ... O truque de sempre. Mas! Hoje eu estou um pouco diferente!!
+61:74E5 Carta de Magia "Trovão"!! É o golpe final!
+61:7501 Q-quêêê?!
+61:7534 Prove a Fúria da Terra!
+61:7547 C-como é?!
+61:7550 Então este é... o poder do Mestre Mágico...!
+61:759F Gente como vocês não é páreo para nós... Esta é a batalha final!
+61:75CB Será mesmo...? Eu não desisto até o fim!
+61:75E8 Veio o trunfo... Tudo ou nada... Troca de Nível!
+61:760A Ugh! I-isso é...?!
+61:7619 Bomzo nível 3, Super Carta de Poder 6: Bomnosuke!
+61:7639 O-o quê?! Uma Super Carta de Poder 6?!
+61:7651 Parece que está decidido... Vai, Bomnosukeee!
+61:7669 Gah! Q-quando foi que você pegou a Super Carta?!
+61:7685 Eu jamais vou perdoar o plano de vocês! Podem vir quando quiserem!
+61:76B0 Vou decidir isso na batalha!
+61:76C5 Muito bem, {P}, hora de estudar! Lá vai a questão.
+61:76E9 Qual Bomzo precisa "explodir" para virar o Bomnosuke?
+61:770C Olhe bem as cartas... Vamos, tente! Preste atenção no HP dos Bomzo.
+61:773F Como fazer o Bomzo (nível 1) virar o Bomnosuke?
+61:7761 Desta vez, "Lançar Bomba" vale. Vamos, tente!
+61:77A2 Derodero! Você não tem mais cartas na mão... Acabou!
+61:77C6 Hu, hu, hu... Continua ingênuo, Masaru...
+61:77DE Hã?!...
+61:77E3 Você ainda não percebeu que eu sou um Mestre Mágico... Que descuido, Masaru!
+61:7812 O-o quê?!
+61:781A Observe bem... Este é o Ataque do Mestre!
+61:7835 E esta é a ordem que só o Mestre Mágico pode dar...
+61:7856 "Banir"!
+61:7860 S-seu próprio aliado... Por quê...?
+61:7872 E esta é a magia mais forte do Mestre Negro...
+61:7890 Fúria da Terra!
+61:789B C-como é?!
+61:78A4 Então este é... o poder do Mestre Mágico...!
+61:78BD Hu, hu, hu... O Mestre Mágico tem mais um...
+61:78D7 ...este golpe! Olhe bem, Masaru!!
+61:7956 P-por quê, Derodero?! Por que perdeu de propósito? Que golpe foi esse...
+61:7978 Que golpe foi esse?! Responda, Derodero!!
+61:7996 Gohf! ... Hu, hu, hu... Esse gênio forte... é igualzinho ao da sua mãe...
+61:79BE Hã?! N-não pode ser... Você é... o pai que nos abandonou?!
+61:79EA Masaru... Você terá que enfrentar "Deroringa", o chefe da gangue Derodero...
+61:7A15 Derrote-o e acabe com a ambição da gangue Derodero...
+61:7A34 Quê?! Deroringa está vivo?!
+61:7A47 Depressa, Masaru... Não há mais tempo...
+61:7A5B A bomba-relógio implantada no meu corpo... vai explodir logo...
+61:7A83 P-pai!
+61:7A8B Masaru, guarde bem isto...
+61:7A9E Esse golpe é... o último golpe do Mestre Mágico...
+61:7AB8 Quê?! O último golpe do Mestre Mágico...
+61:5129 ...
+61:564B Tudo bem a Kumi começar?
+61:63DA Vamos lá, mais uma lição de batalha.
+61:675F Toma, toma! Pode se preparar, {P}!!
+61:6949 Ah, é? Bem feito! Pronto, fim do meu turno!
+61:6A26 Buááá! N-não pode ser...
+61:6A77 ...
+61:6B56 Primeiro este que vos fala, pô!
+61:6E60 Gya, ha, ha! Seus Manatots tão tontos, moídos e em frangalhos!
+61:7002 É a regra, pô!
+61:7344 Beleza, por mim é só. É a sua vez.
+61:7511 Wa, ha, ha, ha! Masaru, é o fim. Magia do Mestre...
+61:757F Hu, hu, hu... Masaru, parece que você finalmente perdeu...
+61:78F3 Hã?!...
+61:791C Hu, hu, hu... O Mestre Mágico tem mais um...
+61:7935 ...este golpe! Olhe bem, Masaru!!
+61:7951 Hã?!...
+61:7ACC ...São Pedras... de maquiagem... M-Masa... Gohf!
+61:7AE6 P-pai?! Pai!!

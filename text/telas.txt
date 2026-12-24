@@ -1,0 +1,803 @@
+# Textos fixos fora das caixas de dialogo: menus, confirmacoes, nomes de cartas e golpes, perfis, regras.
+# Cada linha: ENDERECOS texto   (o japones nao fica aqui: e lido da ROM do usuario)
+#   BB:AAAA+N  N bytes a partir desse endereco (sem +N: ate o FF)
+#   a,b        pedacos na mesma linha     a|b  linhas seguidas na tela     *  trecho variavel ({A}, {B})
+#   @Nome      nome proprio (tambem usado em {A}/{B} e no nome do falante da batalha)
+#   '/' no texto forca quebra de linha
+
+# nomes de cartas (registro da carta em 10:4226 + 0x39*n; @ = nome proprio)
+10:4226+5 @Jabel
+10:4298+4 @Apple
+10:42D1+5 @Valtel
+10:430A+4 @Water
+10:437C+5 @Uzufura
+10:43B5+4 @Elgoma
+10:43EE+5 @Oyakodama
+10:4427+3 @Gaaga
+10:4499+4 @Gasats
+10:4544+5 @Kappara
+10:457D+5 @Gabuccho
+10:45EF+4 @Gunter
+10:4661+3 @Claire
+10:46D3+4 @Kuroro
+10:4745+4 @Geiri
+10:477E+4 @Kekko
+10:4829+4 @Getty
+10:48D4+5 @Kokappa
+10:4946+4 @Kowairu
+10:49B8+3 @Ginji
+10:4A2A+5 @Shigotonin
+10:4A9C+4 @Jares
+10:4B0E+5 @Jaretto
+10:4B47+4 @Suito
+10:4B80+5 @Suppin
+10:4BF2+4 @Dongara
+10:4C2B+3 @Sly
+10:4C64+4 @Happy
+10:4CD6+3 @Dain
+10:4D48+5 @Takokke
+10:4DBA+4 @Chami
+10:4E2C+4 @Nuncha
+10:4E65+4 @Chutoro
+10:4E9E+3 @Telepo
+10:4ED7+5 @Doganta
+10:4F10+5 @Dratti
+10:4F49+5 @Torigomi
+10:4FBB+4 @Gangara
+10:502D+5 @Donchan
+10:509F+4 @Nairi
+10:50D8+5 @Nazoemon
+10:514A+3 @Layla
+10:51BC+3 @Bita
+10:522E+5 @Penski
+10:5267+5 @Poponka
+10:52A0+5 @Bomnosuke
+10:52D9+4 @Bomzo
+10:534B+4 @Polygoma
+10:53BD+4 @Ponka
+10:542F+4 @Reibaba
+10:5468+4 @McCoy
+10:54A1+4 @Kappun
+10:5513+3 @Yami
+10:554C+4 @Yanbaru
+10:55BE+5 @Yanperon
+10:5630+3 @Raon
+10:56A2+4 @Ratti
+10:5714+5 @Ratinu
+10:5786+4 @Rabure
+10:57BF+4 @Rouge
+10:586A+5 @Rusta
+10:58DC+3 @Reon
+10:594E+5 @Wilder
+10:5987+5 @Manatot
+10:59F9+4 @Beyond
+10:5A6B+4 @Morgan
+10:5ADD+4 @Gaskin
+10:5B4F+4 @Nyao
+10:5B88+5 @Papatot
+
+# golpes (mesmos registros, +9 e +18)
+10:422F+3 Golpe
+10:4238+4 Dardo
+10:4271+6 Super Dardo
+10:42A1+7 Megassoco
+10:42AA+7 Tcharaaam
+10:42DA+3 Soco
+10:42E3+5 Tiro Certeiro
+10:4313+4 Bicada
+10:431C+5 Rajada
+10:4385+3 Cabeçada
+10:438E+7 Lambe-Pedra
+10:43BE+7 Ataque Giratório
+10:43F7+5 Trombada
+10:4400+7 Bomba Eco
+10:4430+5 Bicaço
+10:4439+5 Lança Gaaga
+10:44A2+3 Bicar
+10:44AB+5 Fúria Cega
+10:454D+6 Racha Bambu
+10:4556+5 Paralisia
+10:4586+4 Mordida
+10:45BF+4 Nhac!
+10:45F8+3 Chute
+10:4601+4 Bazuca
+10:466A+3 Tapa
+10:4673+5 Lavar
+10:46DC+5 Chute Alto
+10:471E+4 Saravá
+10:4757+7 Engole-Cospe
+10:4790+4 Ploft
+10:4802+5 Plooft
+10:4832+5 Soco Lula
+10:483B+6 Lança Lula
+10:494F+4 Retalhar
+10:4958+6 Onda de Choque
+10:49C1+7 Corpada
+10:4A33+2 Cortar
+10:4A3C+7 Serviço B
+10:4A75+7 Serviço A
+10:4AA5+4 Tiro
+10:4AE7+7 Tiro Vazante
+10:4B50+2 Cipó
+10:4B59+7 Super Cura
+10:4B89+6 Rabada
+10:4B92+7 Raio Suppin
+10:4BFB+5 Bengalada
+10:4C04+7 Dança Dongara
+10:4C34+3 Cutucar
+10:4C3D+5 Bumerangue
+10:4CDF+5 Corte Dain
+10:4D51+5 Beijão
+10:4DCC+5 Língua
+10:4E35+4 Aiá!
+10:4E6E+4 Morcego
+10:4E77+5 Chupão
+10:4EB0+3 Teleporte
+10:4EE9+7 Megabazuca
+10:4F19+7 Soco Milagre
+10:4F22+4 Arremesso
+10:4F5B+4 Fusão
+10:4FCD+7 Dança Gangara
+10:5036+3 Porrada
+10:503F+7 Força Total
+10:50A8+4 Queixada
+10:50B1+4 Olhar
+10:50E1+3 Bater
+10:5153+4 Bola de Fogo
+10:5207+6 Morde-Morde
+10:5237+4 Bicar
+10:5279+7 Popom-Pom
+10:52A9+6 Grande Explosão
+10:52B2+4 Lançar Bomba
+10:52E2+4 Explosão
+10:547A+5 Cura
+10:551C+5 Soco Chuva
+10:5525+5 É Meu!
+10:5555+4 Bico
+10:555E+6 Salto Voador
+10:55C7+3 Lambida
+10:5639+7 Soco Forte
+10:5642+5 Ataque Duplo
+10:571D+5 Palmada
+10:578F+5 Lambidão
+10:5798+5 Vira-Vira
+10:57D1+7 Ataque do Coração
+10:587C+7 Despertar
+10:5957+5 Machadada
+10:5A02+3 Boing
+10:5A0B+4 Boooing
+10:5A74+4 Bicuda
+10:5A7D+6 Mergulho
+10:5B58+4 Arranhão
+10:5B91+6 Trombada Dura
+10:5B9A+5 Cópia Mana
+
+# carta de mestre
+02:4119+4 Mestre
+10:4012+4 Ataque
+35:608E+24 Tem um Escudo que reduz o poder recebido em "2"
+35:62B6+51 A carta central da batalha: tem o poder de comandar várias outras cartas
+
+# batalha: comandos
+10:4009+7 Usar carta
+02:4171+6 Fim do turno
+
+# batalha: confirmacoes
+02:402E+11 Uma carta a mais
+02:403C+3 Usar
+02:4041+3 Jogar fora
+02:405A+7 Qual descartar?
+02:4062+10 Embaralhar?
+02:4070+2 Sim
+02:4075+3 Não
+02:4078+8 Escolha 2 cartas
+02:4081+8 Confirma?
+02:408F+2 Sim
+02:4094+3 Não
+02:4097+8 Quantas Pedras?
+02:40AC+1 Pedra(s)
+02:40AD+11 Subir de nível?
+02:40C3+11 Parar por aqui?
+02:40D9+10 Vai perder a batalha!
+02:40EF+7 Fim dos turnos
+02:40FA+9 Fim da batalha
+02:4112+6 Decisão por HP
+02:4119+11 Mestre perde 2 HP
+02:412F+11 Mestre perde 1 HP
+02:4145+9 Girar para onde?
+02:4153+3 Esquerda
+02:4158+2 Direita
+02:415B+10 É uma Super Carta.
+02:4166+11 Não dá para chamar direto
+02:4171+11 Encerrar o turno?
+02:4187+11 Vai ser castigado...
+02:419D+11 Esse já agiu...
+02:41B3+11 Estão mostrando a língua...
+
+# batalha: estados dos monstros (02:76FA..)
+02:76FA+13 O poder virou "2"
+02:7708+6 Poder +
+02:7713+12 O poder aumentou em "1"
+02:772B+12 O poder aumentou em "2"
+02:7738+6 Poder -
+02:7743+12 O poder diminuiu em "1"
+02:7750+7 Fúria
+02:775B+29 Poder +"1". Depois de atacar, leva "1" de dano
+02:7779+7 Escudo Duro
+02:7784+13 Reduz em "1" o poder recebido
+02:7792+6 Escudo Gosma
+02:779D+7 O poder recebido
+02:77AA+6 cai à metade
+02:77B1+7 Escudo Mola
+02:77BC+39 Leva metade do poder e devolve o que levou, mas não alcança quem está longe
+02:77E4+4 Amuleto
+02:77EF+8 Se atacado,
+02:77FC+12 às vezes desvia
+02:7809+4 Prende Sombra
+02:7814+10 Não pode mover
+02:7821+4 nem ser banido
+02:7826+5 Despejo
+02:7831+8 Se ficar aqui por
+02:7840+23 sai do campo
+02:7858+5 Cópia Mana
+02:7863+11 Virou um "Manatot"
+02:7870+5 nível 1
+02:7876+7 Espelho Mágico
+02:7881+9 Virou outro monstro
+02:7894+6 Selo
+02:789F+18 Um dos golpes está bloqueado
+02:78BD+10 Não usa golpes
+02:78C8+7 Custo Dobrado
+02:78D3+24 Um dos golpes, ao ser usado, gasta
+02:78ED+13 o dobro de Pedras
+02:7906+10 Usar golpes
+02:7913+10 gasta o dobro
+02:7920+8 de Pedras
+02:7929+5 Paralisia
+02:7934+8 Até perder HP,
+02:7941+8 não pode agir
+02:794A+4 Substituto
+02:7955+9 Leva no lugar
+02:7962+10 do seu Mestre os
+02:796F+3 ataques
+02:797E+11 Os ataques contra ele
+02:798B+21 vão para um monstro aliado
+02:79A1+5 Língua
+02:79AC+23 Se estiver ao alcance do inimigo,
+02:79C6+12 só ele vira alvo
+02:79DE+23 Se puder alcançar aquele inimigo,
+02:79F8+13 só pode mirar nele
+02:7A06+4 Pedra
+02:7A11+9 A cada ação
+02:7A1E+10 gasta 2 Pedras
+02:7A2B+8 a mais
+02:7A34+4 Dano
+02:7A4C+10 leva "1" de dano
+02:7A6F+10 leva "2" de dano
+
+# descricoes de magia na batalha (bank 35, mesmo sentido das do banco 78)
+35:60A7+26 Faz surgir um monstro que está se preparando
+35:60C2+24 Reduz em "1" o poder que um monstro recebe
+35:60DB+28 Recupera "2" de HP de um monstro
+35:60F8+51 O poder de um monstro sobe "1", mas ele leva "1" de dano depois de atacar
+35:612C+36 Escolha a frente de um dos campos e ataque com "1P"
+35:6151+24 Ataca o campo todo com "3P"
+35:616A+36 Gira uma casa os 4 lugares dos monstros de um campo
+35:618F+53 Um monstro leva metade do poder e devolve o que levou (não alcança quem está longe)
+35:61C5+32 Manda um monstro em preparo para o fim do monte
+35:61E6+25 Embaralha a mão no monte e compra de novo
+35:6200+23 Compra até ter 5 cartas na mão
+35:6218+25 Compra o mesmo número de cartas que descartou
+
+# titulo e avisos
+05:4A0F+5 Novo jogo
+05:4A15+4 Conexão
+05:4AE6+12 Os dados antigos serão apagados!
+05:4E35+8 (Aviso...)
+05:4E3E+13|05:4E4C+9|05:4E56+12|05:4E63+11|05:4E6F+10|05:4E7A+13 A conexão ainda não/pode ser usada./Quando estiver pronta,/a palavra "Conexão"/ficará preta./Aguarde até lá...
+
+# menu do mundo
+14:4499+6 Coleção
+14:44A8+5 Informações
+14:44B7+7 (Pausar)
+14:448A+3 Deck
+14:42A6+7 Quer parar
+14:42AE+6 agora?
+7E:773A+10 Está bom assim?
+12:5B84+6 Tudo certo?
+12:5BAC+10 Escolha a carta
+7E:7776+5 Seu nome?
+14:42B9+2 Sim
+14:42BE+3 Não
+1D:44FF+16 Escolha 3 cartas
+15:7387+10 Qual vai ser?!
+15:738A+6 Qual vai ser?
+16:6C16+3 Voltar
+18:4A28+3 Nome
+10:5B9C+3 Copiar
+15:61E9+4 Trocar
+2D:6274+4 Lista
+*,10:6488+4 Deck de {A}
+13:4E6E+13 Escolha a regra
+13:4E5C+9 Qual você quer?
+13:4E35+7 Regra Júnior
+13:4E42+7 Regra Sênior
+13:4E4F+7 Regra Pro
+13:4E91+13 Batalhar com esta regra
+13:4E22+7 Batalha por cabo
+13:4E2B+8 Troca por cabo
+13:4EB3+11 Hora do joquempô!
+13:4F63+6 Jo-quem
+13:4F75+3 Pô!
+13:4F87+11 Você começa
+13:4F99+11 Você joga depois
+13:4FAB+8 Aguarde...
+13:4FBD+3 Empate
+13:4ED6+12 Continuar batalhando?
+13:5168+9 Trocando...
+13:5056+9 Quer trocar?
+13:51EE+5 A troca
+13:51FF+13 não foi feita...
+13:5233+13 Aguarde um pouco...
+13:51CF+16 Troca concluída
+
+# lugares do mapa
+13:5616+8 Parque de todos
+*,13:5624+3 Casa de {A}
+13:5629+5 Casa da Kumi
+13:5632+5 Maruhigeya
+13:563B+6 Casa do Takumi
+13:5643+8 Mansão Kurama
+13:564C+7 Centro de Batalha
+13:5656+6 Casa do Tetsuo
+13:565F+6 Casa do Shiro
+13:5667+8 Caverna suspeita
+13:5671+6 Tenda do circo
+13:5679+7 Casarão velho
+11:60B7+5 Passou pelo
+11:60BF+9 parque
+
+# tela de batalha por cabo / livre
+32:7EFC+5 Jogador
+32:7F03+5 CPU rival
+32:7F3D+3 Deck
+32:7F4D+4 Escolher
+32:7F7D+7 Começar
+
+# quadro de medalhas e informacoes do centro (paginas inteiras)
+11:68D9+16|11:68EC+12|11:68F9+14|11:6908+11|11:6916+5|11:691C+11|11:6928+13|11:6938+16|11:6949+16 (As batalhas no Centro)//Nas batalhas normais, vence quem ganhar "2 partidas"./Na 2ª partida, troca-se quem começa./Na final, o joquempô decide quem começa.
+11:696F+16|11:6982+10|11:698D+12|11:699A+12|11:69A9+10|11:69B4+16|11:69C5+12|11:69D4+14|11:69E3+15|11:69F3+11 (Sobre as medalhas...)//Final Normal (vitória comum): "3 medalhas"./Super Final (vencer com Super Carta): "5 medalhas"./Mesmo perdendo por 1 a 2, você ganha as medalhas do que venceu.
+11:6A12+16|11:6A25+15|11:6A35+13|11:6A43+16|11:6A56+15|11:6A66+11|11:6A74+14|11:6A83+16|11:6A96+15|11:6AA6+6 (Sobre o bônus de classe...)//Nas classes Sênior e Pro, quem "vencer 2 partidas" ganha o bônus de classe./Sênior: "3 medalhas"./Pro: "10 medalhas"./Na Júnior não há bônus.
+11:6AC0+12|11:6ACF+12|11:6ADC+16|11:6AED+16|11:6AFE+16|11:6B0F+12|11:6B1E+14|11:6B2D+14 (Informações...)//Às quartas e sextas, o Centro de Batalha tem a Batalha Especial com as regras Profissionais./Jogadores da classe Pro, participem!
+11:6B50+3 Fim
+11:6AC0+12 (Informações...)
+
+# regras da clube: paginas que a extracao nao pegou (bank 4F)
+4F:48B1+10 Sobre as Super Cartas
+
+# oponentes: nomes (tabela do banco 30)
+30:644D+3 @Zadai
+30:613F+3 @Tameo
+30:6153+4 @Totoride
+30:6175+3 @Mariko
+30:618E+4 @Yuichi
+30:61AA+3 @Noriko
+30:61C4+3 @Komai
+30:61E0+4 @Narcy
+30:61FA+3 @Shiro
+30:6215+4 @Sugiyama
+30:6230+2 @Ami
+30:6261+4 @Kinoshita
+30:6283+3 @Tameko
+30:629B+3 @Masuyo
+30:62B2+4 @Uzumasa
+30:62ED+4 @Jenny
+30:6308+4 @Daisuke
+30:6323+5 @Lucky's
+30:633E+4 @Idegawa
+30:6375+3 @Erika
+30:638F+4 @Kenishiki
+30:63AC+4 @Bobokov
+30:63C6+5 @Tia
+30:63E3+2 @Kumi
+30:6418+3 @Toshio
+30:6433+2 @Tame
+11:50F1+5 @Vovô
+
+# computador de treino (a letra da versao fica como esta)
+57:500E+4 @PC
+
+# perfis dos oponentes que a extracao nao pegou (banco 30)
+30:6453+15|30:6463+15|30:6473+16|30:6484+14|30:6493+16 Tameo, duelista Júnior que, não se sabe por quê, só quer saber de Takokke. Os resultados são fracos, mas essa dedicação chega a comover.
+30:64A4+14|30:64B3+16|30:64C4+14|30:64D3+13|30:64E1+16 Totoride, ex-membro dos Jokers, um bando de encrenqueiros que já acabou. Um duelista esquisito: ninguém sabe o que ele pensa.
+30:64F2+14|30:6501+13|30:650F+15|30:651F+14|30:652E+16 Mariko, duelista Júnior que vive num mundo de conto de fadas. Seus poemas dão nos nervos de quem a enfrenta.
+30:6591+14|30:65A0+10|30:65AB+15|30:65BB+16|30:65CC+16 Noriko, a sexy duelista Júnior. Modelo famosa, com um visual de arrasar, ela enfeitiça os duelistas homens ♡
+30:661C+13|30:662A+16|30:663B+13|30:6649+16|30:665A+13 Narcy, mágico de profissão e duelista Júnior. Começou Card Hero há pouco, mas não conta por quê.
+30:6741+15|30:6751+15|*,30:6766+10|30:6771+11|30:677D+13 Komai, duelista Branco, ex-campeão do Clube Kurama. Desde que perdeu o título para {A}, anda meio em má fase.
+30:678B+9|30:6795+16|30:67A6+16|30:67B7+15|30:67C7+16 Kinoshita, duelista Branco cheio de humor. Acha que rir é saúde e vive fazendo piadas... que ninguém acha graça.
+30:6826+14|30:6835+12|30:6842+15|30:6852+15|30:6862+16 Masuyo, duelista Branca que joga os adversários no fundo do terror. A vida dela é um mistério. Um dia você também será amaldiçoado...
+30:6873+15|30:6883+16|30:6894+16|30:68A5+14|30:68B4+16 Uzumasa, ator veterano de filmes de samurai e duelista Branco. A peça está chegando e ele só pensa no papel. Pode ficar brincando?
+30:6916+10|30:6921+13|30:692F+16|30:6940+14|30:694F+16 Jenny, duelista Negra: é uma macaca, mas tem QI altíssimo. Seu talento raro foi até apresentado em congresso.
+30:6960+14|30:696F+13|30:697D+16|30:698E+10|30:6999+16 Esporte! Juventude! Daisuke, ardente duelista Negro. Um bom rapaz, mas esse jeito antiquado talvez seja um defeito.
+30:69AA+12|30:69B7+14|30:69C6+11|30:69D2+16|30:69E3+16 Os Lucky's, jovem dupla de comediantes. Fazendo jus ao nome, jogam um deck aleatório de tudo ou nada com o Mestre Negro.
+30:69F4+13|30:6A02+13|30:6A10+16|30:6A21+16|30:6A32+16 Idegawa, duelista Negro das teorias sem base e dos comentários a mais. Pode ser guerra psicológica, ou só irrita os outros?
+30:6ADE+14|30:6AED+15|30:6AFD+16|30:6B0E+16|30:6B1F+16 Kenishiki, esperança do sumô. Vai vencer sem abrir a guarda, como no ringue? Por superstição, joga com o Mestre Branco.
+30:6B30+16|30:6B41+16|30:6B52+16|30:6B63+16|30:6B74+16 Bobokov, duelista Branco que veio da Rússia para entender a alma do Japão. Fala japonês, mas às vezes troca o sentido.
+30:6B85+16|30:6B96+15|30:6BA6+12|30:6BB3+15|30:6BC3+14 Economizar é comigo! A tia de Osaka, duelista Branca tarimbada. Não desperdiça uma Pedra: coisa de dona de casa!
+30:6C21+8|30:6C2A+16|30:6C3B+13|30:6C49+16|30:6C5A+15 Sugiyama, um duelista Negro cheio de brio. Seu estilo dinâmico, com o Trovão como trunfo, emociona quem assiste.
+30:6C6A+15|30:6C7A+15|30:6C8A+16|30:6C9B+12|30:6CA8+15 Toshio, duelista Negro, ex-líder dos Jokers. Tem orgulho da força fora do comum... que não serve de nada nas cartas?
+30:6CB8+16|30:6CC9+14|30:6CD8+15|30:6CE8+12|30:6CF5+15 Tame, duelista Negra de estilo agressivo. Em geral é uma velhinha gentil, mas, quando se empolga, surge outra personalidade?
+
+# titulos dos oponentes
+30:612A+7 Primário
+30:6145+7 Ginasial
+30:6403+6 Colegial
+30:6160+6 Autora infantil
+30:616E+6 Poética
+30:6196+7 Supermodelo
+30:61CC+5 Mágico
+30:6253+6 Assalariado
+30:641E+5 Senhora
+30:6361+6 Moça rica
+30:6397+7 Intercambista
+30:637C+4 Lutador
+30:632B+4 Artista
+30:642C+6 Agressiva
+30:6354+4 Lógico
+30:636F+5 Princesa
+30:638A+4 Dosukoi
+30:62CD+7 Estilosa
+30:62DA+6 Chimpanzé
+30:62F5+6 Esportista
+30:6310+7 Dupla cômica
+30:62A4+7 Ator
+30:61A4+5 Charme
+30:6189+4 Animado
+30:63C0+5 de Osaka
+30:63DB+6 da fazenda
+30:6246+6 Fênix
+
+# paginas de regras restantes (banco 4F)
+4F:48D8+15|4F:48E8+18|4F:48FB+18|4F:490E+14|4F:491D+17|4F:492F+15|4F:493F+15|4F:494F+18 Subir de nível é o monstro crescer e ficar mais forte. Ele sobe, por exemplo, ao derrubar outro monstro. Até onde pode subir muda de monstro pra monstro: convém olhar bem a carta antes.
+4F:51EB+9|4F:51F5+14|4F:5204+11|4F:5210+14|4F:521F+13|4F:522D+18|4F:5240+16|4F:5251+15 (Dica 3!) Carta que você nunca usou, use sem dó! Pode olhar bem antes ou, se der preguiça, experimentar direto. Tesouro parado é desperdício!
+4F:52F4+9|4F:52FE+18|4F:5311+14|4F:5320+18|4F:5333+16|4F:5344+14|4F:5353+14|4F:5362+15 (Dica 5!) Quando estiver perdendo, pense primeiro em sobreviver! Olhe bem a mão: se achar um jeito de derrubar o monstro que pode ferir o seu Mestre...
+4F:5509+16|4F:551A+11|4F:5526+17|4F:5538+13|4F:5546+18|4F:5559+17|4F:556B+17|4F:557D+14 Super Cartas são Cartas de Monstro poderosas. Fazê-las surgir exige técnica, mas, uma vez em campo, causam um dano fatal e até viram uma batalha perdida. Que cartas tentadoras!
+4F:558C+16|4F:559D+16|4F:55AE+17|4F:55C0+16|4F:55D1+14|4F:55E0+18|4F:55F3+17|4F:5605+15 Por isso o rival faz de tudo pra derrubá-las. A hora de fazer surgir uma Super Carta é importante. Se virar Super só porque dá, ela cai sem fazer nada! Se tiver Escudo Duro na mão, use sem pensar duas vezes.
+4F:5615+18|4F:5628+18|4F:563B+17|4F:564D+18|4F:5660+17|4F:5672+14|4F:5681+17|4F:5693+18 Um último conselho: não tenha pressa nem dependa demais das Super Cartas. Siga o fluxo, conforme a mão e as compras! Muita gente perde uma batalha ganha só por querer vencer com a Super.
+
+# palavras montadas com pedacos (nao existem inteiras na ROM)
+05:4A0C+3,05:4A12+2 Continuar
+10:43EC+1,10:421D+1,10:4239+1,10:43B3+1,10:4231+1 Organizar
+10:6489+3,02:405C+1,02:4032+1,57:55FC+8 Escolha o deck
+
+# loja: carta revelada (texto montado pelo jogo)
+61:4300+8 Carta de Monstro
+61:7484+7 Carta de Magia
+61:6346+7 Super Carta
+31:587B+1,*,31:7C10+3,15:4DDC+1 É "{A}"!
+
+# batalha: menu de comandos (banco 03)
+03:5819+7 Usar técnica
+03:5820+7 Criar Pedra
+03:582E+5 Concentrar
+03:5835+3 Mover
+03:583C+4 Banir
+
+# cartas de magia: registros do banco 53 (7 letras de nome, atributos, descricao a partir do byte 23)
+53:5D4D+5 @Cura
+53:5D64+23 Recupera "2" de HP de um monstro
+53:5D7C+7 @Escudo Duro
+53:5D93+23 Reduz em "1" o poder que um monstro recebe
+53:5DAB+6 @Poder -
+53:5DC2+19 Reduz em "1" o poder de um monstro
+53:5DD6+7 @Troca de Nível
+53:5DED+39 Sobe ou desce o nível de um monstro/Só tentando pra saber
+53:5E15+7 @Despertar
+53:5E2C+26 Faz entrar em campo 1 monstro que está se preparando
+53:5E47+4 @Recomeço
+53:5E5E+33 Embaralha a mão no monte e compra de novo
+53:5E80+4 @Compra 5
+53:5E97+23 Compra até ter 5 cartas na mão
+53:5EAF+7 @Fúria
+53:5EC6+36 Monstro ganha "1" de poder, mas leva "1" de dano após atacar
+53:5EEB+4 @Trovão
+53:5F02+19 Ataca um monstro com "3P"
+53:5F16+6 @Poder +
+53:5F2D+19 Aumenta em "1" o poder de um monstro
+53:5F41+5 @Vento Cortante
+53:5F58+45 Ataca com "1P" uma linha de frente, sua ou do rival
+53:5F86+4 @Tchau-Tchau
+53:5F9D+23 Tira do campo um monstro seu
+53:5FB5+4 @Poder 2
+53:5FCC+19 O poder de um monstro vira "2"
+53:5FE0+7 @Mais Pedras
+53:5FF7+39 Um Mestre ganha "1 a 3" Pedras/Não dá pra saber quantas
+53:601F+6 @Selo
+53:6036+25 Um monstro fica sem poder usar 1 técnica
+53:6050+7 @Fúria da Terra
+53:6067+28 Ataca o campo todo com "3P"
+53:6084+7 @Dança do Diabo
+53:609B+51 Um monstro desce de nível. Super Carta vai pro topo do monte
+53:60CF+3 @Teleporte
+53:60E6+52 Muda um monstro de lugar num dos campos. Também troca 2 de lugar
+53:611B+4 @Aguaceiro
+53:6132+32 Tira os efeitos de todos no campo
+53:6153+7 @Supercura
+53:616A+23 Recupera "1" de HP de um monstro
+53:6182+5 @Língua
+53:6199+51 Quem levou a língua, se puder, só pode mirar em quem a mostrou
+53:61CD+7 @Trombeta do Anjo
+53:61E4+22 Um monstro sobe de nível
+53:61FB+7 @Some-Pedra
+53:6212+39 Um Mestre perde "1 a 3" Pedras/Não dá pra saber quantas
+53:623A+5 @Embaralhar
+53:6251+50 Veja até 5 próximas cartas do monte. Depois pode embaralhar
+53:6284+5 @Furacão
+53:629B+52 Ataca todos os inimigos ou o campo todo com "1P"/Só tentando pra saber
+53:62D0+5 @Reordenar
+53:62E7+50 Veja até 5 próximas cartas do monte e reordene, se quiser
+53:631A+7 @Fogo Louco
+53:6331+48 Ataque de "1 a 4P". Se sair "4P", quem usou leva "3P"
+53:6362+4 @Tentação
+53:6379+52 Ao tirar um monstro seu, pode tirar o vizinho junto. Pode falhar
+53:63AE+6 @Escudo Gosma
+53:63C5+24 Um monstro recebe só metade do poder
+53:63DE+7 @Rotação
+53:63F5+52 Gira os 4 monstros de um campo. Escolha o sentido
+53:642A+4 @Amuleto
+53:6441+25 Um deles às vezes consegue se esquivar do ataque
+53:645B+5 @Despejo
+53:6472+46 Se o monstro não sair do lugar, é tirado do campo
+53:64A1+6 @Renovar
+53:64B8+25 Compra o mesmo número de cartas que descartou
+53:64D2+4 @Prende Sombra
+53:64E9+32 Não dá mais para mover nem banir
+53:650A+7 @Chuva Negra
+53:6521+32 Ataca o campo todo com "1P"
+53:6542+4 @Exorcismo
+53:6559+19 Tira a maldição de um monstro
+53:656D+4 @Retorno
+53:6584+34 Manda um monstro em preparo para o fim do monte
+53:65A7+7 @Custo Dobrado
+53:65BE+32 Escolha a técnica de um monstro e use pelo dobro de Pedras
+53:65DF+7 @Escudo Mola
+53:65F6+52 Recebe metade do poder e rebate o resto. Não alcança quem está longe
+53:662B+4 @Substituto
+53:6642+42 No lugar do Mestre, um monstro aliado recebe o ataque
+53:666D+5 @Concentrar
+53:6684+23 Faz um monstro concentrar energia
+53:669C+7 @Espelho Mágico
+53:66B3+52 Ganha a forma e o poder de um rival/Mas o HP não muda
+53:66E8+3 @Anular
+35:6086+4 @Escudo
+
+# banco 02: repeticoes e complementos
+02:41BE+11 Ataque esse alvo!
+02:7A3F+9 A cada ação
+02:7A57+4 Dano
+02:7A62+9 A cada ação
+02:7A7A+4 Dano
+02:7A85+9 A cada ação
+02:7A92+10 leva "3" de dano
+
+# cartas: efeitos e dicas da tela de detalhe (banco 78)
+78:447A+9|78:4484+9 Um monstro sobe de nível
+78:4490+11|78:449C+11|78:44A8+8 Evolui do Lv2 "Ginji" ou do Lv2 "Happy"
+78:44B4+11|78:44C0+11|78:44CC+12|78:44D9+12|78:44E6+9 Os dois Mestres perdem Pedras iguais, à escolha, até 6
+78:44F6+11|78:4502+8 Evolui do Lv2 "Polygoma"
+78:450D+13|78:451B+12|78:4528+13|78:4536+8 Ataca 1 casa do campo rival e, com "1P", as casas em volta
+78:4542+12 Trava 1 alvo
+78:4560+12|78:456D+8 Evolui do Lv2 "Kokappa"
+78:457A+11|78:4586+8 Evolui do Lv2 "Kappun"
+78:4592+10|78:459D+11 Tira os efeitos de um alvo
+78:45AA+9|78:45B4+10 Tira um monstro do campo
+78:45C0+13|78:45CE+13|78:45DC+11|78:45E8+13|78:45F6+13|78:4604+13|78:4612+11 Arremessa 1 monstro em outro lugar. "2P" se ele for nível 1, "4P" se for 2 ou mais. Quem for atingido leva o mesmo
+78:4621+9|78:462B+7 Deixa um monstro sem agir
+78:4642+11|78:464E+8 Evolui do Lv2 "Jares"
+78:4658+8|78:4661+10 Recupera "2" de HP
+78:466F+10|78:467A+8 Evolui do Lv2 "Bita"
+78:4685+9|78:468F+11|78:469B+12|78:46A8+9 Desce o nível de 1 monstro e sobe o de outro
+78:46B3+11|78:46BF+8 Evolui do Lv2 "Gangara"
+78:46CA+9|78:46D4+9 Um monstro sobe de nível
+78:46E1+10|78:46EC+6 Atrai o ataque: vira isca
+78:46FC+12|78:4709+13|78:4717+12 Causa "1" de dano e Chutoro recupera "1" de HP
+78:4725+13|78:4733+11|78:473F+3|78:4743+13 Muda um monstro de lugar num campo. Pode trocar 2
+78:4757+11|78:4763+8 Evolui do Lv2 "Gunter"
+78:4772+11|78:477E+8 Evolui do Lv2 "Ratti"
+78:4788+12|78:4795+7|78:479D+10|78:47A8+12|78:47B5+11 Funde-se a um aliado: poder +"1", e o outro sai do campo
+78:47C2+9|78:47CC+9 Um monstro desce de nível
+78:47D6+9|78:47E0+9 Um monstro desce de nível
+78:47EB+8|78:47F4+10 Poder +"1" para um Mestre
+78:4802+8|78:480B+10 Poder +"2" para um Mestre
+78:481A+9|78:4824+13|78:4832+13 Dano a um monstro igual ao nível dele
+78:4842+12|78:484F+11|78:485B+13|78:4869+9 Ao derrotar um monstro e subir de nível, vale qualquer Super Carta da mão
+78:4874+13|78:4882+13 Quem foi possuído leva 2 de dano ao agir
+78:4892+13|78:48A0+13 Quem foi possuído leva 3 de dano ao agir
+78:48B2+8|78:48BB+12 Um Mestre ganha "4" Pedras
+78:48CB+11|78:48D7+8 Evolui do Lv2 "Ponka"
+78:48E0+8|78:48E9+10 Depois de atacar, leva "6" de dano
+78:48F7+11|78:4903+8 Evolui do Lv2 "Bomzo"
+78:490C+8|78:4915+10 Depois de atacar, leva "2" de dano
+78:4921+8|78:492A+10 Depois de atacar, leva "3" de dano
+78:4938+13|78:4946+13 Quem foi possuído leva 3 de dano ao agir
+78:4957+10|78:4962+8 Evolui do Lv2 "Layla"
+78:496D+13|78:497B+10 Recupera "2" de HP de um monstro
+78:4988+13|78:4996+13 Um Mestre vizinho perde "2" Pedras
+78:49A6+13|78:49B4+13 Quando o possuído agir, toma 2 Pedras
+78:49C4+13|78:49D2+13 Quando o possuído agir, toma 2 Pedras
+78:49E2+13|78:49F0+12 Soma o poder com Reon e ataca o Mestre
+78:49FF+13|78:4A0D+10 Recupera "1" de HP de um monstro
+78:4A18+8|78:4A21+10 Recupera "1" de HP
+78:4A2D+9|78:4A37+10|78:4A42+10|78:4A4D+13|78:4A5B+3 Ataca 1 monstro com "2 a 5" de dano e leva o mesmo dano
+78:4A61+12|78:4A6E+13 Faz entrar em campo 1 monstro em preparo
+78:4A7D+13|78:4A8B+12 Soma o poder com Raon e ataca o Mestre
+78:4A9E+11|78:4AAA+8 Evolui do Lv2 "Kowairu"
+78:4AB6+13|78:4AC4+11|78:4AD0+3|78:4AD4+13 Muda um monstro de lugar num campo. Pode trocar 2
+78:4AE3+9|78:4AED+11|78:4AF9+3 Transforma um monstro em "Manatot" nível 1
+78:4B08+13|78:4B16+10 Recupera "2" de HP de um monstro
+78:4B21+14 O poder de um alvo vira "2"
+78:4B30+16|78:4B41+8 Faz entrar em campo 1 monstro em preparo
+78:4B4A+17 Tira a maldição de um alvo
+78:4B5C+13|78:4B6A+12 Às vezes se esquiva do ataque
+78:4B77+18|78:4B8A+6|78:4B91+13|78:4B9F+16 Ataca com "1 a 4P". Se sair "4P", quem usou leva "3P"
+78:4BB0+9|78:4BBA+17 O monstro não pode mais mover nem banir
+78:4BCC+17|78:4BDE+17|78:4BF0+6 Ataca com "1P" uma linha de frente, sua ou do rival
+78:4BF7+18 Recupera "1" de HP de um alvo
+78:4C0A+16|78:4C1B+3 Faz um monstro concentrar energia
+78:4C1F+17|78:4C31+18|78:4C44+17 Recebe metade do poder e rebate o resto. Não alcança quem está longe
+78:4C56+18 Ataca um alvo com "3P"
+78:4C69+17|78:4C7B+13|78:4C89+12 Se o monstro não sair do lugar, é tirado do campo
+78:4C96+13|78:4CA4+18|78:4CB7+10 Vê até 5 próximas cartas e pode embaralhar o monte
+78:4CC2+16|78:4CD3+14 Manda um monstro em preparo para o fim do monte
+78:4CE2+17|78:4CF4+6 Ataca o campo todo com "3P"
+78:4CFB+13|78:4D09+11|78:4D15+13 Sobe ou desce o nível de um monstro. Só tentando pra saber
+78:4D23+18|78:4D36+7 Embaralha a mão no monte e compra de novo
+78:4D3E+14 Poder -"1" de um alvo
+78:4D4D+13|78:4D5B+14|78:4D6A+15 Monstro ganha "1" de poder, mas leva "1" de dano após atacar
+78:4D7A+16|78:4D8B+14|78:4D9A+11|78:4DA6+13 Um monstro ganha a forma e o poder de um rival. O HP não muda
+78:4DB4+9|78:4DBE+12 Um alvo fica sem poder usar 1 técnica
+78:4DCB+13|78:4DD9+18|78:4DEC+3 Vê até 5 próximas cartas e pode reordená-las
+78:4DF0+17|78:4E02+6 O monstro recebe "1" a menos de poder
+78:4E09+14|78:4E18+13|78:4E26+6 Usa a técnica de um monstro pelo dobro de Pedras
+78:4E2D+13|78:4E3B+15|78:4E4B+17 Muda um monstro de lugar num campo. Pode trocar 2
+78:4E5D+11|78:4E69+17|78:4E7B+6|78:4E82+13 Ataca os rivais ou o campo todo com "1P". Só tentando pra saber
+78:4E90+14 Poder +"1" para um alvo
+78:4E9F+17|78:4EB1+6 O monstro recebe só metade do poder
+78:4EB8+17|78:4ECA+6 Ataca o campo todo com "1P"
+78:4ED1+18|78:4EE4+7 Compra de novo o número de cartas que descartou
+78:4EEC+13|78:4EFA+9|78:4F04+13 Um Mestre ganha "1 a 3" Pedras. Não dá pra saber quantas
+78:4F12+13|78:4F20+16|78:4F31+9 No lugar do Mestre, um monstro aliado recebe o ataque
+78:4F3B+13|78:4F49+9|78:4F53+13 Um Mestre perde "1 a 3" Pedras. Não dá pra saber quantas
+78:4F61+18|78:4F74+11 Tira os efeitos de todos no campo
+78:4F80+18|78:4F93+18|78:4FA6+14|78:4FB5+16|78:4FC6+15|78:4FD6+12 Ao tirar um monstro seu, o vizinho pode sair junto. Se falhar, só o escolhido sai
+78:4FE3+13|78:4FF1+10 Tira do campo um monstro seu
+78:4FFC+11|78:5008+12|78:5015+15|78:5025+16 Quem levou a língua, se puder atacar quem a mostrou, só pode mirar nele
+78:5036+16|78:5047+3 Um monstro sobe de nível
+78:504B+16|78:505C+3 Um monstro desce de nível
+78:5060+18|78:5073+17|78:5085+18 Gira os 4 monstros de um campo, no sentido que escolher
+78:5098+14|78:50A7+5 Compra até ter 5 cartas na mão
+78:50AD+28 Monstro que brilha mesmo é na Frente
+78:50CA+28 Use na Retaguarda. A "Cópia Mana" é demais?
+78:50E7+28 Monstro que brilha mesmo é na Retaguarda
+78:5104+33 Se levar dano de vizinhos, revida com "Trombada" (Lv2)
+78:5126+33 Tipo "sorte". Na "Fúria Cega" às vezes ele erra
+78:5148+29 Com a "Explosão" você também leva dano
+78:5166+33 A "Bazuca" gasta Pedra, mas ele é resistente!
+78:5188+30 Ao cair, faz entrar em campo todos em preparo
+78:51A7+29 Só atinge o Mestre quando está na Retaguarda
+78:51C5+33 Possui quem o derrotou e causa dano!
+78:51E7+31 Ao subir de nível, HP +"1". Vale a pena
+78:5207+33 Cura o HP dos aliados. Dá segurança tê-lo
+78:5229+33 Cara de bobo, mas quando um desses cresce...
+78:524B+30 Tipo "dano". "Raio Suppin": bzzzz...
+78:526A+32 Com a "Rajada" dá para atingir vários de uma vez
+78:528B+31 As Pedras tiradas viram Pedras do seu Mestre
+78:52AB+31 Se descer de nível, a Super vai pro topo do monte
+78:52CB+32 Forte contra quem está atrás. Use na Retaguarda
+78:52EC+32 A "Onda de Choque" alcança até quem está longe
+78:530D+30 Com "Ataque do Coração" você ajuda um aliado a subir de nível
+78:532C+32 O "Arremesso" alcança até quem está longe
+78:534D+33 Em pedaços, não age, mas também não sofre ataques nem efeitos
+78:536F+32 Tipo "sorte". Pode derrubar monstros de uma vez
+78:5390+30 Dá para contar com o HP e o poder dele. Use!
+78:53AF+33 "Língua" só vale em quem pode te atacar
+78:53D1+29 Tipo "sorte". O ataque atinge também os vizinhos
+78:53EF+30 Age até 2 vezes por turno. Muito útil
+78:540E+31 Ao cair, todos os monstros recuperam "1" de HP
+78:542E+28 O poder de decidir é o charme dele!
+78:544B+31 Só ataca o Mestre se estiver do lado direito
+78:546B+30 Fácil e útil. Cuide para ele não cair
+78:548A+33 Com HP cheio, o "Chupão" tira ele do campo
+78:54AC+32 A "Lança Lula" alcança até quem está longe
+78:54CD+31 A "Paralisia" passa se o HP cair por um ataque
+78:54ED+31 Ao levar dano, dá uma "Bicar" no monstro à frente
+78:550D+31 Faça "Fusão" com quem vai cair: muito útil
+78:552D+31 O "Engole-Cospe" às vezes atinge o Mestre
+78:554D+19 No Lv2 ataca até o Mestre
+78:5561+33 Cuidado, ou logo vira um monstro terrível
+78:5583+22 Se cair, vira "Happy"
+78:559A+26 Com o "Tcharaaam" ele some do campo
+78:55B5+19 Age até 2 vezes por turno
+78:55C9+33 Subindo de nível fica poderoso. Se virar Super...
+78:55EB+32 O "Tiro Vazante" atravessa e é muito forte!
+78:560C+33 Vale usar quando você tem mais Pedras que o rival
+78:562E+33 Maldição chata e escudo duro somem num instante!
+78:5650+33 Se "trabalhar", sai do campo. Um profissional!
+78:5672+29 Contra monstro chato, "Saravá" funciona bem
+78:5690+33 O "Olhar" funciona bem em quem tem nível alto
+78:56B2+31 Só ataca o Mestre se estiver do lado esquerdo
+78:56D2+28 Fofo que rebola o bumbum e usa "Teleporte"
+78:56EF+29 Varra vários monstros com o "Tiro Vazante"!
+78:570D+19 Bora soltar uma bomba daquelas!
+78:5721+33 Use na Retaguarda. Dá Pedras e facilita a batalha
+78:5743+31 Possui quem o derrotou e tira Pedras
+78:5763+33 Use na Retaguarda. Paralisa até um Mestre
+78:5785+26 Com a "Força Total" ele some do campo
+78:57A0+32 Use na Retaguarda. "Tcharaaam" quantas vezes quiser
+78:57C2+32 A "Onda de Choque" alcança até quem está longe
+78:57E3+28 A "Grande Explosão" não deixa nem rastro
+78:5800+32 O "Arremesso" alcança até quem está longe
+78:5821+33 Age até 2 vezes por turno. Útil demais
+78:5843+30 Use na Retaguarda. Cura até o Mestre
+78:5862+33 Possui quem o derrotou e causa dano!
+78:5884+31 Se descer de nível, a Super vai pro topo do monte
+78:58A4+29 Se levar dano de vizinhos, revida com "Mordida" (Lv3)
+78:58C2+32 Fraco no começo, mas depois fica incrível!
+78:58E3+33 Sonho dos duelistas. Carta raríssima
+78:5905+30 Sonho dos duelistas. Carta raríssima
+78:5924+29 Sobe e desce de nível, mas é na sorte
+78:5942+28 Útil num monstro com pouco HP, em perigo
+78:595F+28 Seja malvado e tire Pedras do rival
+78:597C+30 Com 2 ou 3 de poder leva "1P"; com 4, "2P"
+78:599B+29 Os seus também giram. Pense bem antes
+78:59B9+28 Muito útil: se tiver na mão, use
+78:59D6+29 Faz um monstro atacar na hora
+78:59F4+30 Você leva dano, mas às vezes isso ajuda
+78:5A13+29 Tira do campo até o monstro mais forte. Se der certo...
+78:5A31+30 Não use se houver aliado com "1" de HP!
+78:5A50+30 A carta que volta é a última a ser comprada
+78:5A6F+30 Que mão na roda! A hora de usar é com você!
+78:5A8E+29 Ótimo no golpe final e para subir de nível
+78:5AAC+19 Se vier a carta que você quer, que sorte!
+78:5AC0+26 Use nos seus monstros importantes
+78:5ADB+24 Só amaldiçoado você dá valor
+78:5AF4+28 Use se o Mestre correr perigo. Depois é sorte
+78:5B11+18 Dá para curar até o Mestre
+78:5B24+24 Reduz um pouco o poder do rival
+78:5B3D+28 A Super que desce de nível vai pro topo do monte
+78:5B5A+30 Atacado com 2P, só leva 1P
+78:5B79+28 Puxe aquele chato lá de trás!
+78:5B96+29 Tenha pelo menos 1 no seu deck
+78:5BB4+28 Seria bom se os aliados não sofressem...
+78:5BD1+29 Bom contra uma técnica que o Mestre tem
+78:5BEF+30 Para quem não quer ser levado para trás
+
+# habilidades passivas (banco 10)
+10:44BD+4 Golpe no Ar
+10:45A1+4 Revide
+10:49DC+3 Troca de Pele
+10:4A4E+5 Um Serviço
+10:4C88+5 Uma Vez Só
+10:4E50+4 Em Pedaços
+10:4E89+4 Barriga Cheia
+10:5135+5 Disfarce
+10:5252+5 Descontar
+10:52C4+3 Autodestruir
+10:5738+5 Gentileza
+
+# batalha: pedido de nova compra (o texto e uma figura; montado com pedacos da ROM)
+16:7DEE+5,02:4032+1,35:6221+4,34:6789+3,01:407A+1|55:599E+5,15:64D6+8 Só uma vez, dá pra comprar/a mão de novo
+15:51B9+4 Manter
+55:599E+5 Refazer
+
+# batalha: menu de pausa, contagem de cartas e computador de treino
+02:553B+6 Situação
+02:5542+5 Desistir
+02:40C3+5 Parar
+02:402E+3 Mão
+35:61D7+4 Monte
+02:79AC+3 Rival
+02:49C8+3 Você
+02:4034+2 un.
+1A:5C86+3 Restam
+6F:4E3F+8|6F:4E48+10 Fim da batalha contra/o PC.

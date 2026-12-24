@@ -1,0 +1,122 @@
+# Lote W1, parte 4: Kumi (banco 16) e Kurama (banco 17)
+16:6FD1 Quando o "Bomzo", já no/nível 2,/derrota um monstro...
+16:6FEF derrota um monstro...
+16:7000 se você tiver esta Super Carta na mão, ele sobe de nível e vira "Bomnosuke"!
+16:7038 Aliás, {P}, você tem o Bomzo? E está usando direitinho?
+16:706D E aí, como é?//     Talvez       Não
+16:708B Então, num caso assim, o que acha que se deve fazer?
+16:70A8 Não é nada disso!
+16:70B7 Quando o Bomzo "Explode", ele leva dano também. Por isso, olho no HP.
+16:70F2 Só pra garantir, faz mais uma vez!
+16:710A [Kumi] Ding-dong! Acertou!
+16:713C ...{P}.//A pergunta de antes, você/acertou no chute, né...
+16:7169 Faz tudo de novo!
+16:7179 Assim ele não passa do nível 2...
+16:7190 ...Sem derrotar, não vai. Preste atenção no poder do "Lançar Bomba"...
+16:71C2 Se você mirar num monstro que já subiu de nível...
+16:71E8 ele sobe de uma vez até a Super Carta! Esse é o segredo!
+16:7218 No próximo turno,/"Grande Explosão" do/Bomnosuke: 4 de dano/no Mestre inimigo!
+16:7221 "Grande Explosão" do/Bomnosuke: 4 de dano/no Mestre inimigo!
+16:724F O Bomnosuke some depois, mas aí o duelo já está no papo!
+16:7286 Mas o Bomzo perde 1 de HP cada vez que sobe de nível, viu.
+16:72B4 O Bomnosuke fica só com 4 de HP, então ponha "Escudo Duro" no deck sem falta!
+16:72F5 Bom, sendo assim...
+16:7306 {P}, um duelo comigo!/Numa batalha usando/o Bomnosuke...
+16:7333 se você ganhar, te dou de presente o Bomzo e o Bomnosuke!
+16:735E Pra ser uma batalha limpa, nós dois vamos usar o mesmo deck!
+16:7391 Toma, use este deck. Dentro tem isto aqui, olhe bem!
+16:73C1 Vou usar o mesmo, então ganha quem for melhor! Bora começar!
+16:73F6 A Kumi treinada na fazenda é osso duro!
+16:7414 Que pena, {P}! A Kumi treinada na fazenda tem outra garra!
+16:744B Hum, com empate não dá pra te entregar o Bomnosuke.
+16:746A Vamos, levanta a cabeça e mais uma vez, {P}.
+16:7488 Vamos começar.//     Sim!         Não...
+16:74A8 Vamos começar. Antes, quer ver de novo o deck que está usando?
+16:74E1 Vai ver ou não?//     Ver          Não
+16:7501 É assim que se fala, {P}! Vai lá e conquiste o Bomnosuke!
+16:752A [Kumi] Não vá esquecer de pôr o Bomnosuke e o Bomzo no deck.
+16:754F Se não quiser desmontar o deck de agora...
+16:7568 compre um "memo de deck" na Maruhigeya e monte um só pra eles.
+16:7599 ? {P}, não conhece o memo de deck? Então é claro que não tem, né...
+16:75CD Olha, {P}. Toma o dinheiro e vai comprar!
+16:75F0 A Kumi me deu 100 ienes!/A Kumi até parece/a minha mãe!
+16:761C Ando bem rica ultimamente, então pode ficar.
+16:7643 Quando estiver pronta, vou pro Clube Kurama. Vou estrear com glória e beleza!
+16:7681 {P}, passa no clube depois. Talvez você possa ser meu par de estreia!
+16:76B6 [Kumi] ...Hã, Kurama, na estreia eu queria enfrentar o {P}...
+16:76E8 Tipo, alguém que vai derrubando duelistas fortes um atrás do outro...
+16:770C Enfrentando um {P} assim, a minha estreia vai bombar mais.
+16:7740 [Kumi] Oba ♡ Não custa pedir!/Se vier/um duelista bem forte...
+16:775F um duelista bem forte...
+16:776F E que isso acenda o meu/instinto de luta,/Kurama!!
+16:7775 instinto de luta,/Kurama!!
+16:779A [Kumi] Força, {P}!/Komai e Sugiyama,/força também!
+16:77C7 Aliás, {P}, você pôs no deck o Bomnosuke e o Bomzo que eu te dei?
+16:7800 E então, {P}?//     Sim          Esqueci
+16:7822 Muito bem, então tá OK.
+16:7831 Ai! Te dei pra nada... Ponha direito no deck!
+16:7851 O ideal é tirar 1 Carta de Magia e pôr o "Bomnosuke". E tem mais...
+16:788B Confira se o "Bomzo" está no deck! Eu acho melhor colocar 2 deles.
+16:78C9 [Kumi] {P}!/Tem que ganhar!!
+16:78E4 [Kumi] {P}!/Não vai perder, hein!!
+16:78EF Não vai perder, hein!!
+16:78FF [Kumi] Vai, {P}, o próximo duelista está esperando!
+16:7922 [Kumi] Mandou bem, {P}!/Que beleza!
+16:793F Ohohoho! Finalmente chegou a hora da minha estreia!
+16:795F Vai, {P}, agora é um duelo pra valer comigo!
+16:7986 [Kumi] Ih! Me distraí um pouquinho!
+16:79A3 [Kumi] Oba!/Obrigada, Kurama ♡
+16:79BB Vamos já inverter quem começa e jogar!
+16:79DD Anda logo, bora batalhar!/Vai ver o deck?//     Sim          Não
+16:7A0A [Kumi] Beleza, lá vou eu!
+16:7A1B [Kumi] Aff! Se prepara logo de uma vez!
+16:7A35 [Kumi] Ai, não consegui estrear com uma vitória...
+16:7A57 [Kumi] Ah, nem é pra tanto ♡
+16:7A6A Fazer o quê, {P}. Você pegou um adversário osso...
+16:7A95 [Kumi] Hã? Campeão? De quem vocês estão falando??
+16:7AB7 [Kumi] ....Quêêê!/O {P} aqui/é campeão!
+16:7ADB E ainda por cima ganhou um prêmio?!
+16:7B00 Kurama, Kurama! Eu também quero um torneio!
+16:7B2A Vamos fazer, agora mesmo!
+16:7B3A [Kumi] ! É só arranjar mais um, né?!
+16:7B55 [Kumi] Hu, hu, hu.../então logo vai ter torneio.
+16:7B60 então logo vai ter torneio.
+16:7B7B [Kumi] Ah, {P}! O Shiro é forte pra caramba!
+16:7B7E Ah, {P}! O Shiro é forte pra caramba!
+16:7B9F Desse jeito, o meu título no torneio corre perigo!
+16:7BC8 {P}! Derrote o Shiro e abale a cabeça dele!
+16:7BF8 Eu vou afinar o meu deck. Tem que ganhar!!
+16:7C21 [Kumi] Opa, {P}, você chegou até aqui, hein!
+16:7C3E Agora enfrente a favorita, euzinha, de igual pra igual!
+16:7C68 [Kumi] Aaargh! Perdi... Como é que você me faz isso!
+16:7C8F Bom, é duelo, fazer o quê... {P}! Trate de ser campeão!
+16:7CBF Se você me venceu e não for campeão, o povo vai estranhar!
+16:7CEC Força, {P}! Não vai perder! N-não que eu esteja torcendo...
+16:7D20 [Kumi] Ohohoho! O {P} não é páreo pra mim!
+16:7D49 [Kumi] ...Olha aqui, cochilar antes da partida? Que atrevimento!
+16:7D78 [Kumi] Ei, {P}! Como é que me perde?!
+16:7D96 Assim a minha estreia/não empolga!/Joga até ganhar!
+16:7DA2 não empolga!/Joga até ganhar!
+16:7DC0 [Kumi] Ohohohoho. É, o esperado.
+16:7DD9 {P}, se quiser, te dou só mais uma chance.
+16:7E03 Mais uma batalha?//     Claro        Chega
+16:7E23 [Kumi] {P}, é isso aí! Ganhe a próxima batalha também!
+16:7E50 [Kumi] Para de zanzar e começa logo de uma vez!
+16:7E70 Vai, vamos começar, {P}!
+16:7E84 O seu deck é o "{B}"?//     Sim          Trocar
+16:7EB1 Joquempô...
+16:7EB9 [Kumi] Foi empate, então começa/de novo, com você/ainda de {A}!
+16:7EE3 Vamos começar, {P}!
+17:5350 Não há um deck pronto!/Assim não dá pra batalhar./Monte o seu deck.
+17:537D [Velhinho] Hô, hô, hô, vocês estavam jogando Card Hero, não é?
+17:53AA [Velhinho] Virar uma batalha perdida com o Foco! Hum, valeu a pena assistir.
+17:53E0 [Velhinho] Hô, hô, pois é... Card Hero é um jogo divertido, meus jovens.
+17:5411 E vai ficar ainda melhor. Logo, logo vocês vão saber todas as regras...
+17:544B E então nos veremos de novo. Hô, hô, hô... cof, cof
+17:5475 [Kurama] Oh, vocês vieram!
+17:548E Se não me engano... são o {P} e a Kumi, não é?
+17:54AD [Kurama] Hô, hô, hô! A Kumi continua cheia de energia.
+17:54D7 Adoro crianças animadas e sinceras como vocês! E adoro jogos também!
+17:5512 Por isso, um lugar onde as crianças se reúnam e curtam Card Hero à vontade...
+17:5540 foi um lugar assim que eu quis criar, e é este aqui...
+17:555D o círculo só para sócios, o "Clube Kurama"!

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste do renderizador</title>
+<style>
+  body { margin: 0; padding: 8px; background: #16161e; color: #eee; font: 13px system-ui, sans-serif; }
+  canvas { display: block; max-width: 100%; }
+  img { max-width: 100%; display: block; margin: 8px 0; }
+  select, button, label { margin: 0 8px 8px 0; }
+  pre { white-space: pre-wrap; }
+</style>
+<div>
+  <select id="scene"></select>
+  <select id="filter"><option>hd</option><option>suave</option><option>nitido</option></select>
+  <label><input type="checkbox" id="correction"> correção de cor</label>
+  <label><input type="checkbox" id="pack"> pacote de exemplo</label>
+  <label><input type="checkbox" id="dialog"> diálogo</label>
+  <button id="run">rodar testes e gerar imagens</button>
+</div>
+<div id="view"></div>
+<pre id="log"></pre>
+<div id="images"></div>
+<script type="module" src="render_test.js"></script>
+</html>

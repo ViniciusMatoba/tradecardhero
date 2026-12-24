@@ -1,0 +1,150 @@
+18:6B93 [Toshio] Ha, ha, ha! Queima, queima! São só cartas, essa coleçãozinha de vocês...
+18:6BC9 Que queime tudo!! Ha, ha, ha! Haaa, ha, ha!
+18:6BE7 [Toshio] Você apareceu, {P}! Que olhar é esse... Quer me enfrentar?
+18:6C17 Querem me encarar com esses deckzinhos fracos... Rá! Que bando de otários!
+18:6C4A ... Se não conseguir me vencer... já sabe, né? Hu, hu, hu, a sua coleção também...
+18:6C68 Hu, hu, hu, a sua coleção também...
+18:6C80 Vou queimar tudinho! Anda, pode vir!
+18:6CE0 [Toshio] Ha, ha, ha, ha! Lá vou eu, pirralho!!
+18:6CE4 Ha, ha, ha, ha! Lá vou eu, pirralho!!
+18:6CFC [Toshio] Ha, ha, ha, ha! Seu idiota! A sua coleção virou cinza.
+18:6D2E Agora não dá mais pra batalhar... Você já era!!
+18:6D4B [Toshio] ?!...
+18:6D57 [Toshio] V-vocês... Podem vir! Vou queimar todas as cartas!!
+18:6D84 [Toshio] Você é só papo. Por que não desiste de uma vez? Ha, ha, ha!
+18:6DB2 ? Ainda quer continuar, é? Que sujeito teimoso!
+18:6DD7 [Toshio] Não pode ser?! Eu perdi?!
+18:6DEF [Toshio] ...
+18:6DF9 [Toshio] Hu, hu, hu, hu, hu... Devolver as cartas? Ha, ha, ha, tudo bem...
+18:6E24 Cartas eu te dou quantas quiser... Leve o tanto que quiser!
+18:6E48 [Toshio] ? C-como é que é...
+18:6E58 [Toshio] !...
+18:6E63 [Toshio] E-ei... Espera um pouco, são só cartas, né?!
+18:6E8D [Toshio] ! Vovô...
+18:6E9C [Toshio] ?! E-eu... Não era isso que eu queria...
+18:6EB7 [Toshio] ... E-eu também sou um coitado! Porque...
+18:6EDB Porque o vovô só vive paparicando essas crianças dos outros...
+18:6F03 E até hoje o senhor nunca me deu bola, não é?!
+18:6F22 [Toshio] ! I-isso é...
+18:6F33 A minha carteirinha?! Vovô, o senhor me pôs no Clube Kurama...?!
+18:6F5D [Toshio] ! Vovô, o senhor me chamou de Toshinho agora? Há quantos anos eu não ouvia...
+18:6F90 [Toshinho] V-vovôôô!
+18:6FA2 [Toshinho] Vovô, a culpa foi minha... Eu fiz muita coisa errada com todo mundo!
+18:6FD1 [Toshinho] ! V-vovô?!
+18:6FE5 [Toshinho] Desculpa, vovô...
+18:6FF8 [Toshinho] Sim! Prometi trabalhar pra pagar o prejuízo, e aí me perdoaram!
+18:702B Força eu tenho de sobra, muito mais que o normal, então agora, lá na obra do...
+18:7053 ...Centro de Batalha, tô trabalhando! A obra vai bem, o pagamento tá ótimo...
+18:70B1 Já, já termino de pagar tudo!
+18:70C8 [Toshinho] Puxa, com a Kumi não tem quem possa...
+18:70E5 [Toshio] Empate?! Começar tudo de novo, é? Tsc!
+18:7840 [Jan Keso] O meu nome é Jan Keso. É um apelido, claro.
+18:786B Tenho um ótimo negócio pra ganhar dinheiro. Se tiver interesse, venha comigo.
+18:789B E aí, vem comigo?//     Sim          Não
+18:78BD Certo, venha comigo...
+18:78CA Ficou com medinho?
+18:78D8 Vamos fazer aquela disputa?//     Sim          Não
+18:78FA [Jan Keso] Você só tem 1 medalha, não é? Meu faro de profissional não falha...
+18:792A Que tal apostar essa sua única medalha numa disputa de joquempô comigo?
+18:7956 E então?//     Topo         Passo
+18:7973 OK, vamos começar.
+18:7985 Não precisa forçar, né.
+18:7995 Ooh! Você venceu.
+18:79A6 Você é bom, hein! Então agora...
+18:79C3 Que tal apostar essas {A} medalhas?//     Sim          Não
+18:79ED Que pena, a medalha é minha.
+18:7A02 Onde há alguém com uma só medalha, por algum motivo, sempre aparece...
+18:7A30 ...o homem misterioso, Jan Keso, às ordens! Até a próxima disputa. Adeus!
+18:7A5F Um dia a gente disputa de novo. Adiós, amigo!
+18:7A85 É a disputa final. Vai apostar essas {A} medalhas?//     Sim          Não
+18:7AB6 Você me pegou. Por hoje, acabou.
+18:7ACE Jan... Keso...
+18:7ADC Empate. Mais uma vez.
+18:7AEC [Jan Keso] Bom, vamos sumir antes que chegue alguém.
+18:7B0E ... Ei, você. Tem um minutinho?
+18:7B1F ... É que tenho um assunto muito importante pra você... Não posso falar aqui, então...
+18:7B50 ...você viria comigo?//     Sim          Não
+18:7B5C Você viria comigo?//     Sim          Não
+18:7B67      Sim          Não
+18:7B78 Resolveu me ouvir?//     Sim          Não
+18:7BA0 E aí? Deu vontade de ter?//     Sim          Não
+18:7BC3 Então vou entregar a mercadoria... Venha atrás de mim, de longe, pra ninguém ver.
+18:7BF2 É mesmo... Que pena.
+18:7C01 Na verdade, tem uma coisa que quero te vender. Não se acha em nenhum outro lugar...
+18:7C38 É uma carta ultrarrara que teve a venda cancelada. Por que eu tenho? Nem pergunte.
+18:7C49 Uma carta ultrarrara. Por que eu tenho uma? Nem pergunte.
+18:7C72 São 10000 ienes. O quê? Falta um pouco... Tá bom, faço um desconto.
+18:7CA3 E aí, vai comprar?//    Compro      Não compro
+18:7CC3 Certo, fechado. É sua.
+18:7CDB É mesmo... Se der vontade, é só me chamar...
+18:7CF7 Você conseguiu "Papatot", uma Super Carta meio suspeita?!
+18:7D1A Não conte pra ninguém que comprou de mim, entendeu?
+18:7D3A Agora vá, antes que chegue alguém.
+18:7D52 [Jan Keso] ... É que consegui aquela carta de novo... Ei! Não grite.
+18:7D85 Não quer mais uma?//    Quero       Não quero
+18:7DA9 [Jan Keso] Você tem 2 medalhas ou mais, né... Olho de profissional não se engana.
+18:7DDD [Misterioso] ...
+19:4936 ...
+19:4939     {A}/    {B}/    {C}
+19:4964     {A}/    {B}/    {C}
+19:5156 ...de nível, não esqueçam que "precisa de Pedras"! E por falar nisso...
+19:548F ...que fica "resistente" e que fica "mais forte"!
+19:554E Por mais batalhas que se façam, o resultado vai ser sempre parecido...
+19:5800 ...parece que chegou.
+19:5850 Vocês, onde foi que arranjaram este Takokke?
+19:5CC4 [Vovô] Hi, {P}! Ora, o que houve? Está tão desanimado. Conte, conte...
+19:5CF5 Hooo... Então, por causa disso, você completou um deck de 15 cartas, mas...
+19:5D22 ...acabou deixando a Kumi triste... É isso, não é?
+19:5D47 Hmm...
+19:5D4E Nesses casos, nos EUA, a gente manda um good presente junto com um "I'm sorry" de coração.
+19:5D5E A gente manda um good presente junto com um "I'm sorry" de coração.
+19:5D88 E que cartas você tem aí agora? Deixe ver, mostre.
+19:5D90 Que cartas você tem aí agora? Deixe ver, mostre.
+19:5DB3 Hooo, quantas cartas diferentes... Oh!
+19:5DD2 {P}! Veja esta carta chamada Rouge. Não é que ela lembra um pouco a Kumi?
+19:5E0E O quê? Foi tirar um prêmio com essa carta que começou tudo?
+19:5E3B ... É isso! Junte uma mensagem apaixonada a esta carta...
+19:5E64 ...e dê de presente pra Kumi, que tal?!
+19:5E82 "♡Nesta Rouge, tão cute e pretty como você, eu coloco os meus sentimentos..."
+19:5EB2 Entregue à Kumi com uma mensagem chique assim. É uma nice idea!!
+19:5EF0 [Vovô] Bom, {P}, não adianta só ficar afundado nesse clima lonely.
+19:5F1F Já que começou, trate de treinar suas batalhas de cartas!
+19:5F40 Se você conseguir brilhar nas batalhas como o herói do anime...
+19:5F78 ...a Kumi vai ficar caidinha e, num instante, fall in love!
+19:5FA4 E aí vocês fazem as pazes direitinho. Esse é o plano.
+19:5FC2 Então vá, {P}! Treine o quanto quiser!
+19:5FE7 Se não conseguir vencer ou tiver alguma dúvida, venha me perguntar!
+19:6013 Quer que eu ensine alguma coisa?//     Sim          Não
+19:603D E o que você quer saber?
+19:604E Ah, que ótimo. Quer dizer que você está em grande forma!
+19:607A Se tiver alguma dúvida sobre as batalhas, volte aqui.
+19:60A3 [Vovô] Ei, pessoal, tenho news!
+19:60BD Finalmente vão lançar a "Carta de Mestre Mágico"!
+19:60EA [Todos] !...
+19:60F5 [Vovô] O quê! Um torneio?
+19:6113 Ah, então é por isso que você está num treino secreto com o Takumi? Força, {P}!
+19:614C Finalmente vai começar o torneio, hein? Vá lá e arrase, {P}!!
+19:6165 Vá lá e arrase, {P}!!
+19:617F Quando a Kumi der de cara com o {P} campeão, na certa vai dizer "sou todinha sua♡"!
+19:61B5 ... Mas quando será que a Kumi volta da fazenda? Que saudade, hein, {P}...
+19:61EF Ai, não, não. Sem querer, caí num clima melancholy.
+19:6216 Agora, pense só em ganhar o torneio!
+19:623B Vai, {P}! Volte campeão, sem falta!
+19:6264 Ah, um aviso. Dizem que, durante o torneio, "não se pode sair"...
+19:629B Se precisar ir à Maruhigeya ou ao Takumi, vá agora, entendeu?
+19:62D0 [Vovô] Uau! Ah, você conseguiu. Você foi campeão!!
+19:62FA Esse é o meu neto! Great, {P}, congratulations!!
+19:6327 Mas não pode ficar só comemorando. Tem que ficar ainda mais forte!
+19:634C Tem que ficar mais forte!
+19:6356 [Vovô] Bom dia, {P}. Você gemeu tanto enquanto dormia...
+19:6381 Teve um pesadelo? Será que é nervosismo por causa do torneio?
+19:63B3 ! A partida já vai começar! Vamos, vá lá!
+19:63D4 Vovô
+19:63FB Pra começar, tente falar comigo uma vez, só pra testar.
+19:6403 Tente falar comigo uma vez, só pra testar.
+19:641D [Vovô] A verdadeira luta começa agora! Talvez...
+19:6446 [Misterioso] Welcome, {P}. Sou eu, o seu vovô!
+19:6466 O seu vovô!
+19:6471 Treinei no computador do Takumi e fui escolhido o duelista oficial das batalhas de teste!
+19:64B0 Se você me derrotar numa batalha com o "deck de teste" que eu preparei...
+19:64E8 ...a Carta de Mestre Mágico será sua. Venha com tudo!

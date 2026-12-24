@@ -1,0 +1,131 @@
+# Lote W1, parte 1: gerente da Maruhigeya (banco 15)
+15:5145 Volte sempre!
+15:514C Hum... o dinheiro não dá...
+15:515B [Gerente] Uau! Saiu!/"{A}" é uma/carta bem rara!
+15:518A Vai dar pra se gabar pros amigos! Boa, {P}!!
+15:51B2 Não dá! Desse jeito não vai caber no fichário!
+15:51D4 "{A}"/"{B}"/"{C}"/são suas!
+15:51FA Você ganhou "{A}"!
+15:520F Ué? Você já tem tanto dinheiro que nem dá pra carregar. Foi mal, mas não vou comprar.
+15:5247 Não dá!/Não cabe tanto dinheiro!
+15:524C Não cabe tanto dinheiro!
+15:525D ...
+15:5260 Hum... fazer o quê./Peguei o dinheiro que dava/e desisti da carta.
+15:527C e desisti da carta.
+15:5288 [Gerente] Logo, logo vou vender a sua carta aqui na loja como "avulsa".
+15:52BA Mas o fichário está cheio,/e "{A}"/não cabe.
+15:52DC Mas o fichário está cheio:/"{A}" e/"{B}"/não cabem.
+15:5308 Fichário cheio:/"{A}", "{B}"/e "{C}"/não cabem.
+15:533E [Gerente] Então eu compro as cartas que não cabem por {B} ienes no total.
+15:536F [Gerente] Então eu compro essa carta por {B} ienes.
+15:5375 Então eu compro essa carta por {B} ienes.
+15:5397 Não dá, você não pode ter mais memos de deck!
+15:53B3 Você já tem {A} dessa./Vai comprar mesmo assim?//     Sim          Não
+15:5DCD Quê? Não cabe tudo na carteira? Então o que sobrar vamos doar pra caridade, tá?
+15:5E08 [Gerente] Ufa, até que enfim vocês entenderam.
+15:5E2B E o rapazinho aí, sem monstros que brilhem lá atrás...
+15:5E59 não vai ter nem graça contra a mocinha da Valtel...
+15:5E83 Junte a mesada e volte pra comprar, viu? Tem carta boa!
+15:5EAD Hã? Achou que ia ganhar a carta de graça? Foi mal...
+15:5ECF [Kumi] Tudo bem, tio. O que a gente quer, a gente paga. É o certo!
+15:5EFD Na Retaguarda tem um que também ataca pulando um, mais barato que o Yanbaru...
+15:5F32 Tem também o "Beyond". Queria mostrar, mas esgotou agorinha. Vou repor.
+15:5F6F Ah, o velhinho que levou o Beyond perguntou de vocês. Será que se conhecem?
+15:5FAF [Gerente] Opa, bem-vindo!/Ué, hoje veio sozinho?
+15:5FD1 Já sei! Veio comprar cartas de olho no Clube Kurama!
+15:5FFC Pra você, eu recomendo o "pacote de reforço" de Card Hero!
+15:6025 Cada pacote vem com 3 cartas. O que tem dentro é surpresa!
+15:605B Só 150 ienes o pacote!/Uma pechincha! E aí?//     Comprar      Não
+15:6089 Então escolha um destes 10 pacotes. Tomara que saia coisa boa!
+15:60B1 Bom, sem comprar não dá nem pra começar.
+15:60C9 ...Gastou os suados 150 ienes e vieram 3 cartas iguais... que pena...
+15:60F0 vieram 3 cartas iguais... que pena...
+15:6101 Que pena, nada! Muito pelo contrário! 3 cartas iguais é sorte GRANDE!!
+15:612E Agora você ganhou o direito de tirar mais 2 pacotes!
+15:6152 Opa! Que carta boa!/Falta 1 pacote./Escolha com cuidado!
+15:6158 Que carta boa!/Falta 1 pacote./Escolha com cuidado!
+15:6186 N-não acredito! Logo de cara um Trovão... Mas que garoto sortudo você é!!
+15:61BF Só que agora são 16 cartas e o Trovão não entra. Tem que trocar.
+15:61F3 (Como trocar cartas)
+15:6232 Escolha no deck (em cima) a carta que vai tirar...
+15:624B mova o cursor com o direcional, escolha e aperte o botão A.
+15:626C Depois, aperte o direcional pra baixo, leve o cursor
+15:628B até o Trovão e aperte o A. Pronto, a troca está feita!
+15:62AE Aperte o botão B pra voltar à tela anterior.
+15:62C7 [Gerente] Seu deck da regra Júnior finalmente está pronto. Parabéns!
+15:62F3 Se não andar ganhando com ele, experimente trocar umas cartas!
+15:6326 Compre bastante carta e capriche pra montar um deck forte!
+15:6351 E lembre da regra: no máximo 3 cartas iguais no deck, tá?
+15:638C Mais uma dica: quando conseguir uma carta nova...
+15:63B5 olhe bem e confira. Se tiver um símbolo que você não conhece...
+15:63E6 perder a batalha por não saber o que é não tem graça, né?
+15:6413 (Como examinar uma carta)/Na tela do deck etc., com/o cursor sobre a carta...
+15:6443 o cursor sobre a carta...
+15:644F aperte SELECT para ver os detalhes da carta.
+15:6474 Se tiver um símbolo desconhecido, aperte SELECT de novo pra ver a explicação.
+15:64B1 Essa função pode ser usada quase sempre, até na batalha.
+15:64E1 Quer ouvir de novo?//     Sim          Não
+15:6504 Se quiser, experimente quando for trocar cartas.
+15:652A [Gerente] Opa, bem-vindo.
+15:653D Ué? E aquela menina animada que anda sempre com você, não veio?
+15:656D [Gerente] Tem gente que/ganha carta nova, esquece/de pôr no deck...
+15:657F ganha carta nova, esquece/de pôr no deck...
+15:659B e depois se enrola porque não pode usar na batalha. Acontece muito.
+15:65C6 A carta que se quer usar,/a gente mesmo/tem que pôr no deck, né?
+15:65E9 tem que pôr no deck, né?
+15:65F3 É melhor trocar logo, antes que você esqueça, não acha?
+15:661D [Gerente] Hm, memo de deck? Escolha de entendido, {P}!
+15:6648 O "memo de deck" é uma mão na roda pra anotar as suas combinações de cartas.
+15:6682 Pra deixar vários decks prontos, é uma maravilha indispensável!
+15:66AD Quando quer testar umas cartas sem mexer no deck de sempre...
+15:66D8 ou montar um deck diferente, experimental, vem bem a calhar!
+15:670F Um só já dá, né? Aqui está, são {A}0 ienes.
+15:6732 Pra fazer um deck novo,/o bom é primeiro "copiar"/um dos que já tem.
+15:674E o bom é primeiro "copiar"/um dos que já tem.
+15:676C Pode pedir pro Takumi/montar também./Vocês são amigos, não são?
+15:6787 Vocês são amigos, não são?
+15:6796 [Gerente] E então?/    Vim comprar/    Já vou indo
+15:67BD Os pacotes de reforço esgotaram. Passe mais tarde, foi mal.
+15:67F0 [Gerente] Opa, os dois! Juntos assim, vocês combinam muito bem.
+15:6822 Hoje tenho uma notícia e tanto! Nos pacotes de reforço...
+15:6848 A série nova/"Magical World"/chegou!!/Nessa série...
+15:685E chegou!!/Nessa série...
+15:686B Nessa série...
+15:6878 tem um monte de Cartas de Magia poderosas e monstros com golpes misteriosos!
+15:68B4 Nos monstros, por exemplo, Telepo e Ginji são tentadores...
+15:68E0 Nas magias, "Selo", "Bye-Bye" e "Fúria da Terra" são obrigatórias!
+15:691E Mas você deve querer completar a anterior, "Monster & Magic"... Dureza...
+15:6957 Assim a coleção de vocês fica mais bonita e o tio fatura. Perfeito!
+15:6990 Vai fazer compras?//     Sim          Não
+15:69D5 Ah, é! {P}, novidade./Acabou de chegar/o "Super Pack"!
+15:6A0B O Super Pack vem com 1 Super Carta só. Qual vai sair é surpresa.
+15:6A43 Mas custa 300 ienes, bem carinho. Pra quem já tem Super Carta...
+15:6A82 não recomendo muito. Logo sai pacote de reforço novo. E olha só...
+15:6ABD Esquentam a turma com o anime e já lançam produto novo... Que estratégia esperta...
+15:6AFD Isso é o bom gosto da/NANTENDO, sem dúvida.../Hm? Por que está rindo?
+15:6B18 NANTENDO, sem dúvida.../Hm? Por que está rindo?
+15:6B35 Super Carta/"{A}":/você ganhou!
+15:6B4A você ganhou!
+15:6B53 [Gerente] Uau, que demais!/"{A}" é uma Super/Carta que quase não sai!
+15:6B8B Já está pensando em se exibir pros amigos, hein, {P}?
+15:6BBF [Gerente] Opa?/Não é que saiu "{A}"?
+15:6BE1 Essa é uma Super Carta bem rara. Mandou bem, {P}!
+15:6C0C [Gerente] Hm! Não me diga que de novo... Ooh! Você é campeão outra vez?!
+15:6C3D Rapaz, que façanha!/Então vamos logo/entregar o prêmio!
+15:6C4B Então vamos logo/entregar o prêmio!
+15:6C73 ...é o que eu queria dizer, mas não tenho prêmio nem nada pra vender...
+15:6CA2 Uns desconhecidos chegam e compram tudo, sei lá por quê...
+15:6CCA Quando o Kurama me avisou, já tinha esgotado tudo.
+15:6CF8 Ele me pediu pra dar um jeito, mas o que não tem, não tem...
+15:6D2C O Kurama pediu desculpas a vocês e foi procurar cartas em outra cidade.
+15:6D64 [Gerente] Que situação...
+15:6D75 [Gerente] Dá um tempo, por favor! Tem outros clientes aqui...
+15:6DA2 [Gerente] ...Ah, {P}!/Fala alguma coisa pra eles/você também!
+15:6DCD [Gerente] Por que será que compram tudo assim...?
+15:6DED [Gerente] Opa, bem-vindo! Aquela turma que comprava tudo sumiu. Que bom!!
+15:6E43 [Gerente] O quê? Primeira vitória no Clube Kurama? Parabéns!!
+15:6E75 E veio comprar pacotes de reforço, é? Tomara que saiam boas cartas!
+15:6EA1 Falando em carta boa, a loja tem as tais "cartas avulsas".
+15:6ED4 São cartas a dedo, vendidas uma a uma. Como são raras e valiosas...
+15:6F13 o preço é bem salgado, mas você leva na certa a carta que quer.
+15:6F4E Também dá pra pagar com medalhas, hein! Falando nisso, desculpe, mas...

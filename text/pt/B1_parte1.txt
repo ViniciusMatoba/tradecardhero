@@ -1,0 +1,145 @@
+# Lote B1, parte 1: falas de batalha (banco 6B)
+6B:4F81 Batalhar com cartas é muito divertido, né, {P}?! ♡
+6B:4F9E Como será que se ganha...? Bom, primeiro tenho que subir de nível!
+6B:4FC6 Por enquanto, eu tô na frente.
+6B:4FDD O {P} tá na frente, é...
+6B:4FF0 Tô num apuro daqueles...
+6B:5000 Sua chama tá por um fio, hein, {P}!
+6B:5016 Aaah! Uma Super Carta!! O que você tá fazendo, {P}?!
+6B:505D Oba! Ganhei!
+6B:5068 Ganhei de novo! Será que eu sou um gênio?!
+6B:5085 Hmm... {P}, até que você manda bem, hein...
+6B:50A3 Você não tá roubando, não?/Perdi de novo, poxa!
+6B:50C5 Êêê! Ganhei!
+6B:50DA Ei, {P}, você também acha, né? Que eu sou um gênio!
+6B:50FF Ai, fiquei com raiva mesmo...
+6B:5113 Ai, que raiva... Dá até vontade de te dar uns tapas!
+6B:513B Nossa, que medalha linda ♡ O-bri-ga-da!!
+6B:5156 Empate? Ah, que sem graça...
+6B:5188 Dê um jeito de fazer o Bomnosuke aparecer, {P}!
+6B:51AB Se der, ganhe usando o Bomnosuke, {P}!
+6B:51CD Vou batalhar sem pegar leve, viu? É pro seu próprio bem!
+6B:51F4 Eu tô na frente! Desse jeito eu ganho, hein!
+6B:51F7 Eu tô na frente! Desse jeito eu ganho, hein!
+6B:5210 Não relaxa só porque tá na frente, hein!
+6B:522E Vai, vai! Falta pouquinho pro Bomnosuke ser seu!
+6B:5253 Hmm, perder é chato mesmo... Vou insistir até o fim, viu!
+6B:527D Você tá num apuro! Assim o Bomnosuke não vai ser seu!
+6B:52A9 Não leve a mal se eu der o golpe final. É parte do treino!
+6B:52D3 Olha só, conseguiu! O Bomnosuke apareceu!/Ué, por que eu tô comemorando?!
+6B:5309 Acabou o monte. Quem tem mais HP vence, então é melhor parar a batalha aqui.
+6B:5341 Então, vamos parar?//     Sim          Não
+6B:535E Agora quer parar?//     Sim          Não
+6B:537A Ai, como você é teimoso! E olha que é tão caladão...
+6B:53A7 Pois é, que pena.
+6B:53B8 Pois é, que pena de novo.
+6B:53CE Mandou bem, parabéns!! ...é o que eu, péssima perdedora, não consigo dizer...
+6B:53FC ...
+6B:53FF Faltou só um tiquinho pra você ganhar. Que pena, {P}!
+6B:5444 Tiro o chapéu pra sua teimosia. Vou te dar o Bomnosuke com gosto.
+6B:5472 Você continua desistindo rápido, hein...
+6B:548D Xiii... Deu empate.
+6B:54BD O Poder da Fazenda é um deck com ajuste especial, ótimo pra quem começa!
+6B:54E8 O Poder da Fazenda é o deck especial que mostra sua força quando sou a segunda!
+6B:54EB O Poder da Fazenda é o deck especial que mostra sua força quando sou a segunda!
+6B:551A Posso fazer isso e aquilo! Com um deck forte demais, fico até em dúvida ♡ Ho, ho, ho!
+6B:554B Essa é boa demais, vou guardar pra usar depois ♡
+6B:5568 He, he, he... Quem tá na frente sou eu...
+6B:557D Ficar um pouco atrás até dá mais gosto de jogar, viu.
+6B:55A5 Minha virada a partir daqui vai ser demais!
+6B:55C0 Dou o golpe final agora ou não dou...?
+6B:569E Na verdade eu podia ter ganhado bem antes! Ho, ho, ho!
+6B:56C0 Ho, ho, ho! Duas vitórias seguidas!!
+6B:56D9 Hã?! Parece que tô tendo um pesadelo!
+6B:56F2 Tá pensando "quase ganhei!", né, {P}? Que ilusão!
+6B:56F5 Tá pensando "quase ganhei!", né, {P}? Que ilusão!
+6B:5722 Fui boazinha demais e me dei mal...
+6B:578A Lá vou eu! O campeonato vai ser meu!
+6B:57A7 Faço assim, depois assado... Isso, igualzinho imaginei!
+6B:57C5 Que estratégia você tá bolando, {P}?!
+6B:5802 Vamos pra 2ª partida. Essa eu vou ganhar!
+6B:581D Desta vez, imaginei a batalha direitinho!
+6B:583D Tá dando tão certo que até dá medo!
+6B:5875 Você não deixou a grande Kumi ganhar de 2 a 0. Mandou bem, {P}!
+6B:589F Bom... como é que eu vou te cozinhar, hein?
+6B:58B9 Hmm, se eu usar isso, acho que tá resolvido.
+6B:58D7 Ho, ho, ho! Tô na frente. Óbvio!
+6B:58F5 Isso aí não conta nem como estar na frente!
+6B:58F8 Isso aí não conta nem como estar na frente!
+6B:5912 {P}! Você melhorou bastante, hein?!
+6B:5931 ......! Ah, é que tá tão fácil que me distraí!/Não tô apurada, não!
+6B:5962 He, he, he, acho que já vou liquidar!
+6B:597A He, he, he, tá quase no fim... talvez!
+6B:5A5A Oba!/Que pe-ni-nha!
+6B:5A6B É isso aí! Nesse ritmo, viro campeã rapidinho!!
+6B:5A8D Não pode ser... Perdi uma?!
+6B:5AA2 Hã? Eu já perdi duas...? Mentira! Então acabou!
+6B:5AC5 Vitória com folga!
+6B:5AF7 É, se ao menos eu tivesse usado aquilo naquela hora...
+6B:5AFA É, se ao menos eu tivesse usado aquilo naquela hora...
+6B:5B11 N-não pode ser, eu perdendo?/O mundo tá de cabeça pra baixo!
+6B:5B8D Começar primeiro ou depois não faz diferença pro meu estilo de batalha!
+6B:5BB5 Isso! Era essa carta que eu tava esperando!
+6B:5BCE Agora sim, a batalha chegou no clímax!
+6B:5C11 Vamos pra 2ª partida. Não vá pensando que sou fraca!
+6B:5C2E Essa batalha eu não entrego!
+6B:5C43 Agora a coisa tá vindo pro meu lado!
+6B:5C87 Tá se esforçando, {P}! É digno de ser meu rival!
+6B:5CAB Vou te mostrar o verdadeiro terror do meu deck, {P}!
+6B:5CD8 {P}, percebeu que você já caiu no meu ritmo?
+6B:5CFF Com essa vantagem pequena, não fico tranquila./Não é porque você é forte, não!
+6B:5D32 Se tá feliz com essa vantagenzinha, ainda tem muito o que aprender!
+6B:5D5A Uau, que apuro! ...Brincadeira. É estratégia, mesmo que você não acredite!
+6B:5D8F Seu estilo é grudar que nem chiclete daqui pra frente, né?/Mas eu tenho esta carta...
+6B:5DC6 S-Super Carta?!/Mas chamar isso pode ser o seu fim, viu!
+6B:5E80 Agora é que vou mostrar do que sou capaz!
+6B:5E9F Tá na hora de dar os retoques finais. {P}, se prepare!
+6B:5EC0 Com essa vantagem toda, acho que vou disparar até o fim!
+6B:5EE3 Tá feliz porque abriu uma boa vantagem?/Essa moleza vai ser o seu fim!
+6B:5F2F Primeira vitória. Bom, era de se esperar.
+6B:5F42 Uhuuu! Hoje também tô com tudo!!
+6B:5F60 Ai! Lá se foram os 2 pontos que eu ia ganhar nesta batalha...
+6B:5F87 Peraí! Por que foi você que ganhou? Não faça o que não tava nos planos!
+6B:5FB0 Ufa... Essa foi por pouco. Só um pouquinho...
+6B:5FD1 Tá pensando "foi por pouco", né? Bom, até que se esforçou./Pronto, tchauzinho!
+6B:6002 Mas o que é isso? Por que é que você ganhou?!
+6B:6023 Você é duro de roer... Rival que merece respeito.../Ai, não vou subir meus pontos...
+6B:6051 Que esta seja a última vez que você desiste de uma batalha comigo, {P}!!
+6B:6084 Empate, é... Teve sorte, hein, {P}!
+6B:60C9 Vamos lá! As 50 medalhas vão ser minhas!
+6B:60E9 O que será que eu compro com as medalhas que ganhar?
+6B:60EC O que será que eu compro com as medalhas que ganhar?
+6B:6104 Tá na hora dos retoques finais, {P}!
+6B:612F É, foi como o planejado. Até mais, {P}!
+6B:6149 ... Você me paga, {P}...
+6B:615E Foi moleza! Até mais, {P}!
+6B:618D Não aguentou a pressão, né? A medalha é minha!
+6B:61B4 Empate?/Ah, não! Tem que jogar de novo.
+6B:61D3 Comigo de rival, dá até vontade de desistir, né? Se quer tanto, então...
+6B:61D8 Comigo de rival, dá até vontade de desistir, né? Se quer tanto, então...
+6B:6207 Vai, entregue 1 medalha pra grande Kumi!//     Sim          Não
+6B:622F Desistir sem ter nem uma medalha? Como assim?
+6B:6251 Melhor assim. Você aprende mais se ficar pra ver como eu luto.
+6B:627F Acha que eu vou deixar você desistir?//Nada disso.
+6B:62CB Não deixe de chamar o "Water", que é Frente. Primeiro tem que testar!/Ah, e depois...
+6B:62F9 Chame todos os monstros que puder! Cuidado com o lugar de Frente e Retaguarda!
+6B:632C (Dica)/Ponha o cursor na mão etc. e aperte "Select". Mesmo no meio da batalha...
+6B:6360 ...dá pra ver bem as cartas. Também dá pra ver os monstros do rival no campo.
+6B:6392 É uma disputa, afinal, então não vou pegar leve!
+6B:63BC Chame monstros nos 4 lugares. "Beyond" e "Rouge" são monstros de Retaguarda!
+6B:63ED O "Ataque do Coração" da Rouge alcança qualquer lugar, então...
+6B:6411 ...é a melhor ajuda pros outros monstros subirem de nível!
+6B:6438 Ah, a Rouge pode subir "até o nível 3". Só aí o "poder dela vira 3".
+6B:646E É bom você se acostumar também com o jeito de usar a "Rouge".
+6B:6496 Primeiro, vou atacar o seu monstro que tá com "Foco". O poder dele subiu 1, então...
+6B:64C8 ...meu Mestre pode acabar levando dano! Por isso chamo todos os monstros que der.
+6B:64F8 Hã? Você não concentrou o Foco... Por quê? Não esperava...
+6B:64FB Hã? Você não concentrou o Foco... Por quê? Não esperava...
+6B:652A Se puder subir de nível, suba sempre! O ataque aumenta e o "HP se recupera".
+6B:6560 Conseguir ou não subir de nível muda muito quem leva vantagem na batalha!
+6B:658E Subir de nível só os seus, sem deixar o rival subir! Essa é a base da batalha.
+6B:65B8 Suba o nível do "monstro de Frente que tá fraco"! Sabe por quê? É que...
+6B:65E7 ...se um de Retaguarda subir primeiro e o monstro da frente for derrubado...
+6B:6619 ...o de trás vai parar na frente e você vai ter que levar ele de volta, né?
+6B:6644 Antes de atacar, "pense no resultado". Isso é muito importante!
+6B:6674 Se achar que dá pra decidir a partida, decida sem hesitar!

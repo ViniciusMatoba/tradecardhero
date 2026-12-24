@@ -1,0 +1,10 @@
+rom/
+saves/
+out/
+*.gbc
+*.ram
+*.rtc
+*.state
+__pycache__/
+# texto original extraido da ROM (nao publicar)
+text/ja*.json

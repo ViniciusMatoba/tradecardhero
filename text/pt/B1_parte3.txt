@@ -1,0 +1,150 @@
+# Lote B1, parte 3: falas de batalha (banco 6C)
+6C:4097 Vou começar, é? Bom sinal. Cá, cá, cá!
+6C:40B9 É a minha vez, lá vou eu com tudo!
+6C:40CE Mesmo um pouco na frente, eu não me empolgo, não.
+6C:40EC Virar uma batalha em que se está atrás é que mostra o talento!
+6C:4115 Argh! Que apuro! Minha pressão até subiu!
+6C:413B Acho que é hora do golpe final!
+6C:4154 OH! It's SUPER CARD!!/Lascou-se!
+6C:4174 O monte acabou. Quem tem mais HP vence, então é melhor parar esta batalha.
+6C:41AD {P}, podemos parar, né?//     Sim          Não
+6C:41D1 Então, vamos encerrar?//     Sim          Não
+6C:41F0 Puxou a mim, é teimoso que só...
+6C:4219 I'm sorry, a vitória é minha!
+6C:422F Ainda não perco pra essa juventude!
+6C:4241 Oh, my God! Acabei perdendo!
+6C:425A Ganhou com os dois Mestres Mágicos. É my neto mesmo!
+6C:4284 Ufa, ganhei, mas perdi uns anos de vida.
+6C:42A2 Pelo jeito, falta um empurrãozinho pro {P}...
+6C:42C0 Vacilar no final é o meu weak point, né...
+6C:42E4 Venceu os dois Mestres Mágicos. É my neto mesmo!
+6C:4311 E olha que "never give up" é o espírito básico das batalhas de cartas...
+6C:4333 Ora, empate...
+6C:434A Vai pagar 1 medalha e perder de propósito?//     Sim          Não
+6C:4375 NO! You have no medal!/(Não dá! Sem medalha)
+6C:4399 YES! Good choice!
+6C:43CA Vou fazer você se arrepender de ter me peitado, pô!
+6C:43E9 Vou até o fim com isso, pô!
+6C:43EC Vou até o fim com isso, pô!
+6C:43F9 Parece que vai ser moleza! Se bem que é óbvio, né, pô!
+6C:43FC Parece que vai ser moleza! Se bem que é óbvio, né, pô!
+6C:4415 Não fica se achando só porque tá na frente!/Seu otário!!
+6C:443B Tá pensando que vai ganhar desse jeito?/Nem vem, pô!
+6C:4463 Talvez a brincadeira acabe aqui!
+6C:4475 Q-que folga é essa?!
+6C:4487 Acabou o monte, pô... Pelo jeito eu venci, desiste logo!
+6C:44AD Desiste, {P}!//     Sim          Não
+6C:44C9 Já se conformou?//     Sim          Não
+6C:44E8 Tsc! Cara esquisito... Faz o que quiser, pô!
+6C:44EB Tsc! Cara esquisito... Faz o que quiser, pô!
+6C:4519 Achei que você fosse um pouco mais cascudo... Mas foi fácil demais!!
+6C:4543 S-seu desgraçado!!
+6C:4550 Toma essa!!
+6C:455F S-seu cretino!!
+6C:456E Essa eu vou levar, pô!!
+6C:457C Quê? Empate...? Ou seja, você não conseguiu me vencer. He, he...
+6C:45C6 Vou te mostrar direitinho que não adianta tentar nem mil vezes, pô!
+6C:45E8 Vou te fazer passar a maior vergonha na frente dos amigos!
+6C:45EB Vou te fazer passar a maior vergonha na frente dos amigos!
+6C:4607 Tô na frente, pô... Esse vai ser o seu fim, {P}!
+6C:4627 Não fica se achando com essa vantagenzinha, {P}!
+6C:464B Então a sua turma acha que você vai ganhar?/Que bando de tontos, pô!
+6C:467B Já arruma e deixa pronto o próximo deck, que eu vou queimar tudo junto!
+6C:46A7 Super Carta?!/Tudo que você faz me dá nos nervos, pô!
+6C:4732 Tsc! Cara esquisito, faz o que quiser, pô!
+6C:4766 Ganhei de novo. Contra você não tem como eu perder! Gya, ha, ha, ha!
+6C:478F Que seja a última vez... Vencer a mim é impossível pra um tipinho como você!!
+6C:47D5 Até que se esforçou... Mas sua força só vai até aí. Gya, ha, ha, ha!
+6C:4806 Que seja a última vez. Vencer a mim é impossível pra um tipinho como você!!
+6C:483F S-seu cretino?!
+6C:48AD Eu começo, hein!
+6C:48BF Beleza, vou caprichar!
+6C:48CA Todo mundo brincando junto numa boa até que é bem legal, né!
+6C:48F1 Tá um duelão, hein, {P}!
+6C:494F Acho que o Mestre Negro combina mais comigo, mesmo.
+6C:4975 O ruim do Mestre Negro é que os golpes dele gastam um monte de Pedras...
+6C:49D5 Beleza, vamos decidir isso!
+6C:49FA Sabe que a Kumi também é da classe Pro, né? Outro dia ela acabou comigo.
+6C:49FD Sabe que a Kumi também é da classe Pro, né? Outro dia ela acabou comigo.
+6C:4A2F Tá na hora de botar garra pra valer.
+6C:4A4C Quer dizer que tô um passo na frente.
+6C:4A62 Fiquei atrás, mas não é pra se preocupar tanto...
+6C:4A83 Ai, ai, ai! Que droga, desse jeito vai dar ruim...
+6C:4A9D Opa! Agora fiquei animado!
+6C:4AB3 Apareceu a Super Carta... Será que dou um jeito com esta e aquela?
+6C:4AE3 Acabou o monte. Quem tem mais HP vence, então que tal parar a batalha?
+6C:4B17 E aí, vamos parar?//     Sim          Não
+6C:4B37 Acho melhor parar. Vamos encerrar aqui.//     Sim          Não
+6C:4B61 ... Se você quer assim, eu te acompanho.
+6C:4B76 Minha folga tá acabando... Bora! Vou botar garra.
+6C:4B9D Sinto que o {P} já vai soltar um golpe daqueles.
+6C:4BC4 Opa! Tô muito na frente?!/Mas se eu bobear, viro presa.
+6C:4BE8 Tô ficando muito pra trás... Tenho que me ligar.
+6C:4BEB Tô ficando muito pra trás... Tenho que me ligar.
+6C:4C20 Aê, consegui! Até que eu não sou de se jogar fora!
+6C:4C40 Aê! Ganhei!!/Subi de pontos!!
+6C:4C5B Que droga, perdi... Na próxima não posso perder.
+6C:4C7A Perder dá raiva mesmo... Mas se o rival é você... fazer o quê!
+6C:4CB0 Ô sorte! Essa vitória caiu no meu colo!!
+6C:4CCF Aê! Ganhei!! Subi de pontos!! Foi arriscado, por isso é mais gostoso!
+6C:4CFB Achei que desta vez ia dar... mas não é tão fácil, né!
+6C:4CFE Achei que desta vez ia dar... mas não é tão fácil, né!
+6C:4D25 Será que relaxei achando que ia ganhar? Ficar sem subir ponto é dose...
+6C:4D56 Melhor não desperdiçar assim./Tá com cara de "quem diria, ele falando isso"!
+6C:4D8D Empate... Tava indo tão bem, por isso é uma pena...
+6C:4DDA Bora lá! Eu curto essa de partida única, porque não tem enrolação!
+6C:4E05 50 medalhas é tentador demais, né!
+6C:4E24 Tá chegando no final. Essa aqui não dá pra relaxar.
+6C:4E53 Aê, consegui! Foi mal, hein, {P}!
+6C:4E6D Ih, me pegaram... Peguei um rival danado. Que pena!
+6C:4EAC Ih, me pegaram. Deixar escapar 50 medalhas é uma pena de verdade...
+6C:4F13 Empate, vai ter que repetir. No fim, vamos jogar duas vezes.
+6C:4F4A Desistir? Vai me pagar 1 medalha e se curvar pra mim, que você odeia...? Que covarde!
+6C:4F7D Vai desistir, é?//     Sim          Não
+6C:4F98 Nem medalha você tem, tonto! Se conforma e perde logo!
+6C:4FB8 Até que tem brio, hein? Beleza... Derrubar frouxo não tem graça, pô!
+6C:4FF8 Vai desistir? Sabe que tem que me dar 1 medalha, né? Que desperdício.
+6C:502A Vai desistir mesmo?//     Sim          Não
+6C:5045 Ei, ei, você não tem medalha... Desistir não pode!
+6C:5069 Fez bem em não parar. Mas, como era minha chance de ganhar fácil, fico dividido!
+6C:50C1 Ni, ha, ha, ha! É claro que o euzinho vai ganhar, djô!
+6C:50DD Com um deck bom, pode fazer de tudo, djô!
+6C:50F7 Ni, ha, ha, ha, tá sendo moleza, djô!
+6C:50FA Ni, ha, ha, ha, tá sendo moleza, djô!
+6C:510F Você, feliz só porque tá um pouquinho na frente, é um bobalhão, djô!
+6C:513C Tá achando que falta pouco, né, djô? Que ingênuo, djô!
+6C:5161 Sua cara de aflito é de dar risada, djô!
+6C:5182 É uma Super Carta, djô! E-eu nem tô com medo, djô!
+6C:51A6 O monte acabou, djô. Você já perdeu, djô. Vamos parar, djô.
+6C:51D7 Parar com vitória do euzinho, tá, djô?//     Sim          Não
+6C:5202 Já tá decidido, djô. Vamos parar, djô.//     Sim          Não
+6C:522B Que cara insistente, djô!/Não sabe perder, djô.
+6C:525D Ni, ha, ha, ha! Claro que ia dar nisso, djô!
+6C:5276 Ni, ha, ha, ha! O euzinho ganhou de novo, claro, djô!
+6C:529B Hã?! N-não dá pra acreditar, djô!
+6C:52AF Ni, ha, ha, ha! Que fácil, djô!
+6C:52C7 Ni, ha, ha, ha! Nem tem como eu perder, djô!
+6C:52DF ! Você aprontou alguma trapaça, né, djô!!
+6C:52FA Djô, essa medalha é minha, djô!
+6C:52FD Djô, essa medalha é minha, djô!
+6C:5312 Deu empate, djô!
+6C:5341 Ni, ha, ha, o euzinho começa primeiro, djô.
+6C:5356 Ni, ha, ha, o euzinho joga depois, djô.
+6C:536E Pensei numa estratégia incrível, djô.
+6C:53A7 Ni, ha, ha, ha! É a 2ª partida, djô.
+6C:53D0 Tenho um plano secreto, djô.
+6C:5405 Ni, ha, ha, ha! É a batalha final, djô.
+6C:5436 Guardei uma estratégia terrível pra esta hora, djô.
+6C:5458 Estou na frente, mas não vou bobear, djô.
+6C:5473 Mesmo na frente, não se pode bobear, djô.
+6C:5491 Agora é que começa a disputa, djô.
+6C:54A5 Falta pouco, mas não vou bobear, djô.
+6C:54C4 ! É a Super Carta, djô. Que medo, djô!!
+6C:54E5 O monte acabou, djô. Quem tem mais HP vence, então é melhor parar, djô.
+6C:551B Posso encerrar, djô?//     Sim          Não
+6C:553B Agora quer encerrar, djô?//     Sim          Não
+6C:555E ... Fazer o quê, djô. Eu acompanho, djô.
+6C:558D Ni, ha, ha, ha, uma bela vitória pra mim, djô!
+6C:55A6 Ni, ha, ha! O euzinho é forte mesmo, djô! Duas vitórias, djô!
+6C:55D0 A 1ª você levou com folga, djô. Na próxima não perco, djô.
+6C:55F8 Meus parabéns, djô. A partida é sua, djô.

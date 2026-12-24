@@ -1,0 +1,85 @@
+# W4 parte 5: Jenny, Daisuke, Lucky's, Idegawa (banco 59)
+59:6524 [Intérprete] Muito prazer. Sou o intérprete da Jenny, a macaca genial.
+59:6550 Kyahoo, kyahoo♡//"Nos vimos de novo♡",/diz a Jenny, contente.
+59:657C Kya! Kya!//"Então, vamos começar!",/é o que diz a Jenny.
+59:65B8 /    Usar        Trocar
+59:65CA Vai ajustar o deck?///    Sim          Não
+59:65EE [Intérprete] Faça o joquempô, por favor.
+59:660C Kya!
+59:6641 [Intérprete] Agora a batalha é com a ordem invertida.
+59:6668 Kya! Kyakya!//"Vamos começar!" A Jenny está com tudo.
+59:6695 [Intérprete] Ficou uma vitória para cada. Façam o desempate, por favor.
+59:66BE [Intérprete] Deu empate. Recomecem, com o seu {A} como estava.
+59:66EF Kyahoo, kya, hohoho!//"Você é forte, ho-ho!",/diz ela, admirada.
+59:6721 Kyahoo, kyakya, hokya!//"Que adversário difícil!",/é o que diz a Jenny.
+59:6754 A Jenny está pensando em trocar "{A}" dela/por "{B}".
+59:678F {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+59:67CA Quer ver melhor "{A}"?///    Sim          Não
+59:67F3 Vai trocar o seu "{B}"/pela "{A}" da Jenny?//    Sim          Não
+59:6855 Kyahii, hoo, kyahoo...//"Ah, que pena...",/diz ela, desapontada.
+59:6863 /"Ah, que pena...",/diz ela, desapontada.
+59:6883 Kikiki, kyakii, kya♡//"Você é o meu tipo♡",/é o que diz a Jenny.
+59:68B5 ?! Kyahoo! Kyakyaa, hohoo!/"Completou a coleção?/Que bom!", diz ela.
+59:6C76 [Daisuke] E aí! Sou o Daisuke! Esporte e Card Hero são a minha juventude!
+59:6C7B E aí! Sou o Daisuke! Esporte e Card Hero são a minha juventude!
+59:6CA6 [Daisuke] E aí, {P}! O que é, afinal, a juventude pra você?!
+59:6CB9 O que é, afinal, a juventude pra você?!
+59:6CC9 O que é, afinal?!
+59:6CD5 Beleza, let's begin!
+59:6CE6 Vai usar o deck "{B}"?///    Sim         Trocar
+59:6D10 Vai ajustar o deck?///    Sim          Não
+59:6D34 Então, joquempô!
+59:6D43 Jo-quem-pô!
+59:6D50 Opa, deu empate!
+59:6D9D Vamos, vamos começar!
+59:6DF7 Magnífico! Que duelo espetacular, {P}! Que cara legal você é!!
+59:6E2F Só pra avisar: minha mãe está vivinha e forte, não vá entender errado.
+59:6E62 Eu estou pensando em trocar "{A}"/por "{B}"!
+59:6E94 {P}, você tem:/"{A}": {A}/"{B}": {B}
+59:6EC8 Quer ver melhor "{A}"?///    Sim          Não
+59:6EF1 Vamos trocar o seu "{B}"/pela minha "{A}"!//    Sim          Não
+59:6F50 É uma pena, mas você me ensinou como o mundo é duro! Obrigado, amigo!
+59:6F85 Um dia você vai surgir na minha frente como um paredão ainda maior! Até lá, amigo do peito!
+59:6FC5 Uoooooh! Você completou a coleção! Que maravilha!! Fiquei muito emocionado!
+59:7389 [Lucky's] - Aqui é o Ichika!/- Aqui é o Bachika!/Juntos, somos os Lucky's!
+59:73B4 [Lucky's] - Ô chefia, nós de novo! Então tá, tchauzinho!/- Como assim?!
+59:73DE - Bora indo, devagar...//- Bora lá...
+59:73FA Vai usar o deck "{B}", hein?///    Sim         Trocar
+59:7425 Vai ajustar o deck, hein?///    Sim          Não
+59:744C Bora pro joquempô, ó!
+59:746A Ih, deu empate, ó!
+59:7493 Agora é batalha com a ordem trocada, ó!
+59:74B5 Então bora começar!
+59:74C3 - Deu uma pra cada, ó!/- Tem que desempatar, né não?
+59:74EF - Deu empate, ó!/- Chefia, vamo de novo, com o seu {A} como tava!
+59:7518 - Chefia, tu é bom! Faz dupla comigo, vai!/- E eu, como fico?!
+59:7546 - Ganhei, ó! Graças à trapaça do parceiro!/- Trapaceei coisa nenhuma!
+59:7563 /- Trapaceei coisa nenhuma!
+59:7575 Ó, a gente queria trocar "{A}"/por "{B}"!
+59:75A8 {P}, tu tem, né:/"{A}": {A}/"{B}": {B}
+59:75DE Quer ver melhor "{A}"?///    Sim          Não
+59:7608 Troca o seu "{B}"/pela nossa "{A}", hein?//    Sim          Não
+59:766A - Pra falar a verdade, eu nem queria trocar!/- Então não pedisse!
+59:7697 - Até mais! Da próxima eu venho com outro parceiro./- Para com isso!
+59:76C4 - Ó! Completou em concreto armado!/- É "completou", não "concreto", ô!
+59:7A75 [Idegawa] Boa tarde. Hã? Vou jogar com uma criança... Enfim, vamos nos divertir.
+59:7AA1 [Idegawa] Ah, de novo, garoto. Ficou um pouco mais forte?
+59:7AC6 Vamos começar, garoto.
+59:7AD4 Vai usar o deck "{B}"?///    Sim         Trocar
+59:7AFE Quer já ajustar o deck?///    Sim          Não
+59:7B27 Vamos ao joquempô, garoto.
+59:7B48 Empate, garoto.
+59:7B75 Bom, vamos inverter a ordem, garoto.
+59:7B7C Vou inverter a ordem, garoto.
+59:7B96 Vamos começar, garoto.
+59:7BA6 Uma vitória pra cada... Vamos desempatar, garoto.
+59:7BC6 Deu empate... Vamos de novo, garoto, com o seu {A} como estava.
+59:7BEB Você ganhou... Teve sorte, hein, garoto. O tio devia ter jogado a sério.
+59:7C1F Que pena! Mas você se esforçou. Não esquenta, você é só uma criança.
+59:7C57 Olha, o tio até pode trocar "{A}"/por "{B}".
+59:7C8A Garoto, você tem, né:/"{A}": {A}/"{B}": {B}
+59:7CBA Quer que eu mostre "{A}"?///    Sim          Não
+59:7CE3 Quer trocar o seu "{B}"/pela "{A}" do tio?//    Sim          Não
+59:7D45 Era uma ótima troca... Você não entendeu, garoto? Perdeu uma boa, hein.
+59:7D7D Fique forte, garoto. Na próxima, o tio também não vai pegar leve!
+59:7DB4 Hã, completou a coleção? Isso não deixa ninguém mais forte, mas... que bom, vá.

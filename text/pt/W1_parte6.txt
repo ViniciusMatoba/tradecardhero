@@ -1,0 +1,144 @@
+# Lote W1, parte 6: torneios e Kurama (banco 17)
+17:6900 Já é hora de enfrentar o número 2 do nosso ranking...
+17:6922 desafie o Sugiyama, o do Trovão!
+17:6941 Vou mandar chamar o Sugiyama. Volte mais tarde.
+17:6973 Ele é forte, talvez não seja tão fácil como até agora!
+17:699A {P}!
+17:69A5 Antes do grande duelo, é bom se preparar e conferir o equilíbrio do deck.
+17:69DC [Kurama] Uau! Você venceu até o Sugiyama?!
+17:6A00 Que duelista e tanto você é, {P}!
+17:6A22 Na verdade, para dar as boas-vindas a você e ao Tameo...
+17:6A4E É a marca do Clube Kurama:/decidi fazer/um torneio!
+17:6A5C decidi fazer/um torneio!
+17:6A7E Por isso, os membros devem estar a mil ajustando os decks.
+17:6AA8 Então, {P}. Você é novato, mas pelo jeito que vem lutando...
+17:6AD9 pode muito bem ser campeão!/Força, {P}!
+17:6AF0 Força, {P}!
+17:6B05 O campeão ganha um prêmio maravilhoso!
+17:6B2E ...Aliás, o Tomezo, seu avô,/vive me amolando:/quer ser membro também.
+17:6B5E quer ser membro também.
+17:6B70 Como é um clube só de/crianças,/eu recusei. Mas dá/um pouco de dó...
+17:6B7C crianças,/eu recusei. Mas dá/um pouco de dó...
+17:6BAA ! {P}, o seu avô é o adversário sob medida antes do torneio!
+17:6BE1 Seu avô vai ficar feliz e/você ainda treina./Vá pra casa batalhar!
+17:6BEF você ainda treina./Vá pra casa batalhar!
+17:6C14 [Kurama] Ansioso pelo torneio,/não é? Já vai começar!
+17:6C21 não é? Já vai começar!
+17:6C3D [Kurama] Chegou a hora!/O tão esperado torneio/vai começar!
+17:6C41 Chegou a hora!/O tão esperado torneio/vai começar!
+17:6C5E vai começar!
+17:6C67 Só avança quem decidir o duelo com 2 vitórias!
+17:6C99 Perdeu, acabou: tchau e bênção. É emoção do começo ao fim!
+17:6CC2 Aqui não há 3 medalhas por vitória. Em troca, há um belo prêmio!
+17:6CFF Você ganha 1 carta à sua escolha, selecionada pelo gerente da Maruhigeya.
+17:6D33 Com certeza ele separou só cartas raras e preciosas!
+17:6D66 Sendo assim, prontos? As chaves do torneio são estas!
+17:6D94 Vamos começar! {P}, tome o seu lugar.
+17:6DB9 [Kurama] Então, primeira rodada... comecem!!
+17:6DD2 [Kurama] Parabéns!/Força! (Toda a equipe)
+17:6DED [Kurama] {P}, você passou a primeira rodada com brilho!
+17:6E11 Os outros jogos também já acabaram. Hum, desta vez de novo...
+17:6E3E sobraram o Sugiyama e o Komai...
+17:6E59 Então, Sugiyama e {P}, comecem a partida da 2ª rodada!
+17:6E86 E quem vencer desafia o campeão anterior, o Komai!
+17:6EB3 Então, semifinal... comecem!!
+17:6ECA [Kurama] Ooh, {P}, você avançou! Bem como eu previa!!
+17:6EFA Chegou a grande final! Seu primeiro desafio ao campeão Komai!
+17:6F27 O Komai é forte! Mas quem chegou até aqui tem boas chances!
+17:6F56 Prontos? Final do torneio do Clube Kurama, comecem!!
+17:6F7F [Kurama] Magnífico, {P}!!/Você é o campeão!
+17:6FA2 [Kurama] Vá, campeão, pegar o seu prêmio na Maruhigeya!
+17:6FCD [Kurama] Já contou da vitória a quem te ajudou?
+17:6FFD [Kurama] Oh, {P}, você perdeu? Então, até mais.
+17:7027 [Kurama] ? O que houve, {P}, cochilando assim...
+17:704E Ficou nervoso ontem e não conseguiu dormir?
+17:7069 [Kurama] Olá, {P}. Gostou do programa especial?
+17:7093 Parece que as "Super Cartas" que apareceram na TV já foram lançadas!
+17:70CA Dizem que o poder delas é arrasador. Vão ser indispensáveis nas batalhas!
+17:7103 Os membros foram todos à Maruhigeya atrás delas. Corra você também!
+17:713C Venceu um! Agora desafie o próximo duelista.
+17:7164 Só falta um!/Força, {P}!
+17:7188 Hoje é a memorável estreia da Kumi! Podem começar.
+17:71B7 [Kurama] ?! S-sim, é, é uma ótima ideia.
+17:71D7 ...Pode ser uma boa chance de apresentar a Kumi aos membros. Vou chamá-los!
+17:7213 [Kurama] A Kumi já é puro instinto de luta, não é...
+17:723B Por isso chamei o Sugiyama e o Komai.
+17:7263 [Kurama] Ooh, primeira vitória da Kumi no clube!
+17:7283 Parabéns! Pela vitória e pela estreia, tome 6 medalhas.
+17:72B4 [Kurama] Ooh, Kumi,/você conseguiu!
+17:72D0 Parabéns! Aqui estão as medalhas. Você é boa, Kumi!
+17:72F1 [Kurama] Hum, eu bem que queria fazer, mas...
+17:7313 sem mais um membro, as chaves não fecham...
+17:733F [Kurama] ? Bem, é verdade...
+17:7343 ? Bem, é verdade...
+17:7352 [Kurama] Olá, {P}. O Shiro, que estreia hoje...
+17:7377 É colega de classe de vocês, não é? Um bom duelista!
+17:739C Desculpe pedir assim, mas faça a estreia dele. É que a Kumi...
+17:73D3 me pediu para segurar o torneio até você vencer o Shiro.
+17:7404 Parece ser um plano para deixar o Shiro abalado...
+17:742D mas com um duelista/calmo como ele/não deve adiantar muito.
+17:7435 calmo como ele/não deve adiantar muito.
+17:7458 Mas se a Kumi der chilique é pior, então não vou contrariar.
+17:7482 Bem, podem começar a batalha.
+17:749A [Kurama] ......
+17:74A6 [Kurama] Apareceu um rival e tanto, {P}!
+17:74C5 Vou preparar o torneio. Já, já começa!
+17:74EE ! Ah, sim, esqueci de lhe dizer uma coisa. Sabe...
+17:751B O deck da regra Júnior agora tem 20 cartas. Com Super Cartas e séries novas...
+17:7553 as cartas aumentaram muito, então mudei. O torneio também é com 20.
+17:758A Vá montar um deck de 20 cartas bem equilibrado! Quando estiver pronto...
+17:75B9 começamos o torneio! Então, {P}, venha bem preparado.
+17:75F3 Capriche desta vez também, {P}!
+17:7610 [Kurama] Você é bom, Shiro! Aqui estão as medalhas.
+17:762D [Kurama] Chegou o esperado torneio! Mas antes...
+17:764C Mas antes...
+17:765D ...sendo assim, o prêmio do torneio desta vez é...
+17:7685 Hum, o que seria bom.../Já sei! Desta vez...
+17:76A2 o "Kit Super Carta"! 1 Super Carta e mais 2 cartas do nível 1 dela!
+17:76E0 Vou avisar a Maruhigeya para separar algumas sugestões!
+17:770C [Kurama] ...Oh, {P},/você venceu...
+17:7729 Agora a adversária é a Kumi. Esforcem-se os dois...
+17:774E [Kurama] ....Ah, {P}, você avançou, como eu esperava.
+17:7774 É a grande final. O Shiro chegou lá! Como você da outra vez.
+17:77AA Comecem. Queria ver o resultado, mas surgiu um compromisso e tenho que sair...
+17:77E2 {P} e Shiro! Conto com um belo duelo... Final... comecem!
+17:7813 [Robô Kurama] Bip. Sou o Robô Kurama. Dou as medalhas no lugar do sr. Kurama. Bip
+17:7846 Robô Kurama
+17:784C Pa-ra-béns./São {A} me-da-lhas./Tlim, tlim. Bip
+17:78C4 O ad-ver-sá-rio...
+17:7923 Não há ad-ver-sá-rio./Vol-te mais tar-de. Bip
+17:796B [Kurama] ?...
+17:7976 [Kurama] Hein?
+17:7980 [Kurama] ...Bem, para se acostumar com as Super Cartas, pode ser bom.
+17:79AB [Kurama] Muito bem, se todos concordam, assim será! Podem começar.
+17:79D9 [Kurama] {P}, tome,/são 5 medalhas.
+17:79F7 [Kurama] {P}, tome,/são 10 medalhas!
+17:7A15 [Kurama] Aproveite o bom humor da Kumi e vença a próxima também!
+17:7A3D [Kurama] Ainda não entendeu, seu grande tolo!
+17:7A5A [Kurama] O que você queimou não eram simples cartas, de jeito nenhum!
+17:7A84 Você queimou os sentimentos destas crianças!
+17:7AAA Você queimou os sentimentos da Kumi!
+17:7AD0 [Kurama] Olhe para estas crianças sem as cartas queridas! Não sente pena delas?!
+17:7B05 [Kurama] Olhe para a Kumi sem as cartas queridas! Não sente pena dela?!
+17:7B3A [Kurama] !...
+17:7B45 [Kurama] ! Kumi, onde você achou isso!
+17:7B5D [Kurama] Eu... preparei a sua carteirinha...
+17:7B61 Eu... preparei a sua carteirinha...
+17:7B80 e esperei o dia em que você apareceria. Só que...
+17:7B9D quando veio ao clube pela primeira vez, já tinha virado um sujeito egoísta...
+17:7BD4 [Kurama] Que decepção.../A carteirinha,/eu ia jogar fora, mas...
+17:7BF0 eu ia jogar fora, mas...
+17:7C02 no fundo, talvez eu esperasse que você voltasse como alguém de bem.
+17:7C37 ...Parece que a Kumi achou a carteirinha que não tive coragem de jogar fora...
+17:7C6C [Kurama] Então, Toshinho, não quer se divertir junto com todos?
+17:7C8F Nós dois jogávamos baralho... Quando perdia, você logo chorava, Toshinho...
+17:7CC7 [Kurama] ...Tenha a idade que tiver, você é o meu netinho querido, Toshinho...
+17:7CF5 [Kurama] Toshinhooo!
+17:7D02 [Kurama] ...Toshinho... me entenda... por... fa... vor...
+17:7D24 [Kurama] Rapaz, teve uma hora que achei que ia morrer.
+17:7D40 Com essa força bruta, Toshinho, você me quebrou 3 costelas! Maneire um pouco!
+17:7D7C [Kurama] Aliás, Toshinho, e as cartas de todos, como ficam?
+17:7DA2 [Kurama] Aliás, Toshinho, e as cartas da Kumi, como ficam?
+17:7DCA [Kurama] Desta vez convidei o Takumi, especialista em Card Hero.
+17:7DF8 [Kurama] {P}, comece a batalha antes que a Kumi estoure...
+17:7E25 ? Ei, ei, {P}, aonde vai? Está dormindo acordado?

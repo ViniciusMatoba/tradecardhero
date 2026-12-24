@@ -1,0 +1,162 @@
+# W4 parte 6: Komai, Narcy, Shiro, Sugiyama, Ami, Kumi, loja, casa (banco 5A)
+5A:4385 [Komai] Ei, {P}. Hã? Você não está ainda na Classe Júnior, está?
+5A:438C [Komai] Ei, {P}. Hã? Você não está ainda na Classe Júnior, está?
+5A:43BC [Komai] Ei, {P}. Nos vimos de novo. Você também vem bastante à Júnior?
+5A:43E9 Vamos começar.
+5A:44D7 Deu empate. Vamos de novo, com o seu {A} como estava?
+5A:4501 Ih, perdi. Mas o choque é menor do que perder na Sênior.
+5A:452C Isso, ganhei! Queria vencer assim também na Sênior.
+5A:465E Até mais, {P}. Você já deve saber, mas eu...... ando numa má fase.
+5A:468F Quêêê! Você completou a coleção? Que demais!!
+5A:4A3A [Narcy] Ei, você. Desde aquele dia eu viciei de vez... Não trapaceio mais.
+5A:4A6D [Narcy] Ei, nos vimos de novo. Estou cada vez mais viciado; o trabalho ficou de lado.
+5A:4AA0 Vou começar. Pra ninguém desconfiar, jogo sem camisa. No inverno é meio duro.
+5A:4B2B Então, vamos ao joquempô.
+5A:4B4C Empate, hein.
+5A:4B75 Vamos inverter a ordem de quem começa?
+5A:4B92 Então, vamos começar.
+5A:4B9E Uma vitória pra cada. Vamos desempatar.
+5A:4BBD Deu empate. Vamos de novo, com o seu {A} como estava?
+5A:4BE2 Você é forte mesmo... Parece que ainda não viciei o bastante.
+5A:4C0D Ooh, venci! Valeu a pena viciar.
+5A:4C2E Eu queria trocar "{A}"/por "{B}".
+5A:4C5A Você tem, não é:/"{A}": {A}/"{B}": {B}
+5A:4C7F Você tem, né?
+5A:4C89 Quer ver melhor "{A}"?///    Sim          Não
+5A:4CB1 Não quer trocar o seu "{B}"/pela minha "{A}"?//    Sim          Não
+5A:4D11 Bem, tudo certo. Não se preocupe com isso.
+5A:4D28 Soube que o Shiro está sofrendo com sequelas da hipnose. Fiz uma coisa ruim...
+5A:4D63 Ora! Completou a coleção? Que ótimo!
+5A:5110 [Shiro] Estou na batalha Júnior também, pra me recuperar das sequelas da hipnose.
+5A:5142 [Shiro] Não passa de jeito nenhum... Na Pro eu fico bem, então é chato...
+5A:5174 Vamos começar. Talvez eu diga grosserias durante a batalha. Desculpa, {P}...
+5A:51DA Vai ajustar o deck?///    Sim          Não
+5A:51FD Então é joquempô.
+5A:521A Empate. De novo...
+5A:5249 ... Ah, a primeira batalha acabou? Vamos inverter a ordem de quem começa.
+5A:527D Uá, ha, ha, ha! Claro que eu, o maioral, vou ganhar!
+5A:5297 ... Hã? Ah, ficou uma vitória pra cada? Vamos desempatar!
+5A:52C4 ... O que houve? Ah, foi empate. De novo, com o seu {A} como estava.
+5A:52F9 Hã? Você venceu, {P}. Parabéns!
+5A:5316 Uá, ha, ha, ha... Hã? Já acabou?? Quê! Eu ganhei? Oba, que alegria!!
+5A:533E Oba, que alegria!!
+5A:534E {P}, eu queria trocar "{A}"/por "{B}".
+5A:5381 {P}, você tem, né:/"{A}": {A}/"{B}": {B}
+5A:53DB Não quer trocar o seu "{B}"/pelo meu "{A}"?//    Sim          Não
+5A:5438 Pensa no assunto, {P}.
+5A:5451 Ei... {P}, eu fiquei esquisito durante a batalha? Joga comigo de novo.
+5A:585C [Sugiyama] A regra Júnior também é divertida! A Classe Pro é bem pesada.
+5A:588A Bora começar logo!
+5A:5956 Uma vitória pra cada. Vamos decidir isso!
+5A:5992 Droga! Me pegou. Na Classe Pro, preciso dar um jeito de não cruzar contigo...
+5A:59C6 Aê! A vitória é minha!!
+5A:5A54     Sim          Não
+5A:5A73 Troca o teu "{B}"?//    Sim          Não
+5A:5AC3 Querer tirar o teu trunfo foi meio ingênuo, né? Enfim, pensa no assunto.
+5A:5AFF Vamos batalhar na Júnior de vez em quando. Dá saudade!
+5A:5EE4 [Ami] Ora, {P}! A Classe Sênior é boa, mas a regra Júnior também é legal♡
+5A:5F16 [Ami] Nos vimos de novo! Isso me faz lembrar do Clube Kurama♡
+5A:5F3F Então, vamos começar!
+5A:5FE5 Agora a batalha é com a ordem invertida.
+5A:6015 Uma vitória pra cada. Vamos desempatar?
+5A:6033 Deu empate. Vamos de novo, com o seu {A} como estava.
+5A:604C Vamos de novo.
+5A:6056 Você venceu, {P}♡ Ficou forte mesmo! Você me passou!
+5A:608B Oba♡ Ganhei! Será que é porque estou acostumada à regra Júnior?
+5A:61C9 Até, {P}. O Yuichi é desta classe; jogue com ele de vez em quando♡ Tchau!
+5A:6341 [Kumi] Então vou levar uns 10 pacotes dessa nova série...
+5A:6345 [Kumi] Então vou levar uns 10 pacotes dessa nova série...
+5A:6360 ...uns 10 pacotes...
+5A:636E Ah! Que droga, esqueci de trazer a carteira! Tenho que ir buscar.
+5A:639B {P}, o torneio já é logo, hein! Desta vez eu estou nele: você não vence!
+5A:63D1 [Kumi] Muito bem, pessoal, sobre a batalha que vai começar...
+5A:63F3 Basta vencer uma vez e OK! O prêmio especial são 5 medalhas!
+5A:6423 [Kumi] E mais! Quem der o golpe final com uma Super Carta...
+5A:644D ...vejam só! Ganha 10 medalhas de presente!
+5A:6474 Que tal essa regra, Sr. Kurama?
+5A:647B Que tal essa regra, Sr. Kurama?
+5A:6493 [Kumi] Muito obrigada pela colaboração.
+5A:64B9 [Kumi] Ei! Aonde você vai?! Bem no meio da minha batalha de estreia!
+5A:658A ... Quem será? Aquele velhinho de agora há pouco...
+5A:65A5 Ah! Falando em velhinho, não achamos o vovô do {P}. Onde será que ele foi?
+5A:65DF Ah, a gente ia à Maruhigeya, né. Vamos lá primeiro e depois voltamos.
+5A:65E9 Vamos primeiro e depois voltamos.
+5A:67A6 [Gerente] Opa, já achou, hein! Que olho bom, {P}.
+5A:67CC Isso aí é a máquina de misturar cartas: a "Blend-kun"!
+5A:67F6 Se você puser 3 cartas, dependendo da combinação...
+5A:6815 ...sai uma carta! É uma máquina muito divertida!
+5A:683E Parece que há cartas que só saem dela! E aí, não parece legal?
+5A:6871 Quer experimentar já?///    Sim          Não
+5A:6894 Usar a "Blend-kun"?///    Sim          Não
+5A:68B7 "{A}"/"{B}"/"{C}"/foram para a máquina.
+5A:68E8 /Saiu "{A}"!
+5A:68FE [Gerente] Opa! "Nyao" é uma carta que só sai da Blend-kun!
+5A:692C [Gerente] Ooh! "Morgan" é uma carta que só dá pra pegar na Blend-kun!
+5A:695C [Gerente] Nossa! "Trombeta do Anjo"! É uma carta que só sai da Blend-kun!
+5A:698F Boa, {P}! Que tal ensinar a combinação aos amigos?
+5A:69BE [Gerente] Saiu alguma carta rara?
+5A:69DA [Gerente] Opa, seja bem-vindo! Quer dizer que uma novata bonitinha estreou?
+5A:6A0A Ela está torcendo para você tirar boas cartas, é? Que sorte a sua!
+5A:6A42 Então compre logo umas. Volte sempre!
+5A:6A65 [Gerente] {P}, pode ser intromissão minha, mas...
+5A:6A88 ...é melhor fazer umas compras. Não só porque a menina está torcendo...
+5A:6AC3 ...mas porque pode surgir de novo gente que compra tudo. O tio tem um mau pressentimento.
+5A:6B02 E aí, como vai ser?///   Comprar     Não comprar
+5A:6CB9 Loja de brinquedos...... será?
+5A:6E47 [Fã de TV] Sabia que vai ter um especial de Card Hero?//    Sim          Não
+5A:6E7D [Fã de TV] O título é "Mestre Mágico Derodero". Vai ser demais!
+5A:6E83 O título é "Mestre Mágico Derodero". Vai ser demais!
+5A:6EA7 Tá mal informado, hein...
+5A:6EB5 [Fã de TV] Não achei que o Masaru ia perder no especial. Eu até chorei sem querer.
+5A:6EEE [Fã de TV] Vou decidir isso na batalha!
+5A:6F07 Essa é a frase de efeito que o Masaru sempre diz. Muito maneira!
+5A:6F29 [Menino do GB] Card Hero? Acabei de comprar!
+5A:6F4C Olha aqui! Hã, não é o jogo, são as cartas de verdade? Hum, então não sei...
+5A:6F85 Ah, foi mal, falei sozinho. Achou o velhinho?
+5A:6FA5 [Menino do GB] Acabei de começar, mas o jogo de Game Boy também parece bem legal!
+5A:6FDC [Menino do GB] Enfim juntei os 151! Que jogo será que jogo agora...
+5A:700B [Menino do GB] Não tem um jogo pra me indicar?
+5A:7023 [Menino do GB] Hã, quer me perguntar alguma coisa?
+5A:7042 Espera aí, preciso escolher "Suspender" no menu do Start antes de desligar...
+5A:7072 Pronto, OK! Qual é a pergunta? Hã, um velhinho? Não vi, não.
+5A:709C [Menino do GB] Pra voltar o cursor pro seu Mestre...
+5A:70A3 [Menino do GB] Pra voltar o cursor pro seu Mestre, o botão B é uma mão na roda!
+5A:70D4 [Menino do GB] Mesmo no meio da batalha, com o Select, as cartas...
+5A:70DB [Menino do GB] Mesmo no meio da batalha, dá pra ver bem as cartas com o Select!
+5A:710F [Menino do GB] Quer ouvir de novo sobre o jogo?//    Sim        Nem tanto
+5A:713F Eu vivo enfiado nesta loja, então fala comigo de vez em quando.
+5A:7165 Parece que saiu produto novo!
+5A:717F Você vem bastante, hein.
+5A:718B Se eu souber de uma dica boa, te conto. Fala comigo de vez em quando.
+5A:71BA Bem-vindo! Se bem que eu também sou cliente.
+5A:766B [Zadai] Boa tarde... Desculpe por ser eu o seu adversário......
+5A:768D [Zadai] Desculpe aparecer tantas vezes......
+5A:76A8 Precisamos começar...
+5A:76BF Vai usar o deck "{B}"...///    Usar        Trocar
+5A:76EA Vai ajustar o deck...///    Sim          Não
+5A:770F Posso fazer o joquempô...
+5A:7731 Desculpe pelo empate...
+5A:7781 Pode começar, por favor...
+5A:77B9 Deu empate... Vamos de novo, com o seu {A} como estava, desculpe...
+5A:77E1 Meus parabéns... Eu sou mesmo um inútil......
+5A:7808 Ganhei... Desculpe...... Vou guardar como uma das raras boas lembranças da vida......
+5A:7842 Na verdade, eu queria trocar "{A}"/por "{B}"...
+5A:78AF Gostaria de ver "{A}"...///    Sim          Não
+5A:78DB Poderia trocar o seu "{B}"/pela minha "{A}"...//    Sim          Não
+5A:793D Desculpe pela carta sem graça...
+5A:7951 Talvez a gente se veja de novo... Desculpe...
+5A:796E Completou a coleção... Meus parabéns... Desculpe ser tão deprê...
+5A:7B24 Não tem nada disso...
+5A:7B41 O que está olhando? É só um jogo de sofás.
+5A:7B52 É só isso.
+5A:7D57 [Takumi] Nessa mesa só tem "Rouge" enfileirada, viu? Deu trabalho pra juntar.
+5A:7D88 [Takumi] Isso aí não é um computador, é um micro-ondas.
+5A:7DA9 [Kumi] Você sabia que o nome daquele cachorro também é {P}?
+5A:7DD6 [Kumi] Que é isso? Que música esquisita... Para de tocar essa coisa estranha...
+5A:7E00 [Kumi] Hã? {P}, você sabe tocar piano?
+5A:7E1D Há um ursinho de pelúcia em cima da cama. Talvez seja o parceiro de luta da Kumi.
+5A:7E4E É uma penteadeira. Ver uma coisa assim, de menina, me deixa aliviado.
+5A:7E75 Há um papel colado com as regras do clube e tudo mais.
+5A:7E80 Há um papel com as regras.
+5A:7E97 Há menos produtos que na loja antiga, porque agora só vendem cartas NANTENDO.
+5A:7ED0 Está desligado. Parece que não dá pra usar.

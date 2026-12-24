@@ -1,0 +1,148 @@
+# W4 parte 2: Shiro, Tameo, Totoride, Mariko (banco 58)
+58:4ACE [Shiro] Ah, {P}... Você também está jogando Card Hero, né.
+58:4AF7 [Shiro] Hmm... Então você batalha num lugar chamado Clube Kurama...
+58:4B1F Hã? Se eu não quero virar membro também?
+58:4B39 ...É que eu tenho um pouco de dificuldade de falar com quem não conheço...
+58:4B67 [Shiro] Ih! Enquanto a gente falava, a fila andou! E se esgotar?!
+58:4B99 Bom, eu tenho aula de reforço... Até mais, {P}.
+58:4BBD Tá, até depois.
+58:4BCB Primeiro vem o joquempô, né!
+58:4BEA Ué? A gente pensa igual!
+58:4C18 Ah é, {P}, tenho uma notícia!
+58:4C31 Parece que a Kumi voltou! Ouvi um colega do reforço falando.
+58:4C39 Parece que voltou! Ouvi um colega do reforço falando.
+58:4C66 [Shiro] Ah, não... Eu estava tão ansioso...
+58:4C7F Por mim tudo bem, mas você vai ter um problemão, {P}, né? É que...
+58:4CAA Você batalha no Clube Kurama, né? Se todos os rivais comprarem Super Cartas...
+58:4CE2 ...vai ser bem ruim, né? Porque Super Carta parece ser muito poderosa...
+58:4D18 [Shiro] Não desanima, {P}...
+58:4D33 Vai ajustar o deck?///    Sim          Não
+58:4D55 Então, vamos começar!
+58:4D62 Uma vitória pra cada. Temos que desempatar!
+58:4D7F [Shiro] Oi, {P}. Eu também virei membro.
+58:4DA5 A Kumi me convidou. Eu até tentei recusar...
+58:4DC8 ...mas ela é tão mandona que acabei vindo atrás.
+58:4DE9 Mas, como a Kumi disse, achei que era bom eu brincar e conversar...
+58:4E13 ...com mais gente! A Kumi ficou preocupada comigo, que sou tão tímido, né!
+58:4E4E [Shiro] Bom, vamos batalhar?
+58:4E68 Já está pronto?///    Sim         Ainda
+58:4E85 Agora a batalha é com a ordem invertida, né.
+58:4E8C ...com a ordem invertida.
+58:4EA7 Vamos desempatar?///    Sim         Depois
+58:4EC9 [Shiro] {P}, você é forte! Um verdadeiro campeão!
+58:4EED O torneio vai ser divertido! Vamos dar o nosso melhor, {P}!
+58:4F16 Agora eu tenho aula de reforço. Até mais, {P}!
+58:4F3A [Shiro] {P}! Eu passei de fase! Que alegria!
+58:4F62 Vamos fazer uma boa batalha! Aliás, {P}, estou meio encucado: o Sr. Kurama...
+58:4F9D ...me parece um pouco estranho. Pode ser só impressão minha...
+58:4FC7 Não, não! Agora tenho que me concentrar na batalha. Vamos começar!
+58:4FF9 Tudo pronto?/{A}/{B}/      Assim está bom
+58:5032 [Shiro] {P}, parabéns! Você é forte mesmo! Que demais!!
+58:505F [Shiro] Oba, fui elogiado! Que alegria!
+58:507E Bom, meu professor particular vai chegar, então vou pra casa.
+58:5087 Ele vai chegar, vou indo.
+58:509E Você vai à Maruhigeya pegar o prêmio, né, {P}? Vamos juntos um pedaço!
+58:50D5 [Shiro] {P}, você ganhou mesmo o último torneio??
+58:50FD [Shiro] {P}, o que houve? Cochilando assim... Está cansado?
+58:512A Já podemos começar, né?
+58:5138 Seu deck é o "{B}", né, {P}?//    Sim         Trocar
+58:516A {P}, vamos continuar a batalha?//    Sim         Depois
+58:5193 [Shiro] Hmm... Então aconteceu isso. Que barra, hein.
+58:51B7 [Shiro] É, isso mesmo. Eu concordo!
+58:51D2 [Shiro] Hãã, eu?!
+58:51E2 [Shiro] Ai, que susto...
+58:51F3 [Shiro] Hã? É isso, sim...
+58:5202 [Shiro] Hã?! Ah, não, quem são vocês, hein?!
+58:5206 Hã?! Ah, não, quem são vocês, hein?!
+58:5223 [Shiro] Ha, ha, ha! {P}, bem-vindo!
+58:523F Eu sou Shiro, o duelista de reforço dos Jokers!
+58:525D [Shiro] A partir de agora, eu vou ganhar e ganhar no Clube Kurama!
+58:5287 O grande Toshio me deu um monte de cartas boas. Agora sou um duelista invencível!
+58:52BB Aí vocês ficam sem medalhas, acham tudo sem graça e todo mundo desiste!
+58:52F2 [Shiro] Anda logo, se prepara! {P}.
+58:5353 [Shiro] Lá vou eu!
+58:5361 [Shiro] ... Ué? Por que eu estou aqui?
+58:537A Quêêê?! Eu fui hipnotizado?? Ah! É mesmo, uns caras estranhos me pegaram!
+58:53B0 Foi você que me salvou, {P}. Obrigado!
+58:53D0 [Shiro] Uá, ha, ha! Desse jeito, as medalhas do clube vão ser todas minhas!
+58:53FA Ei, {P}, quer batalhar de novo? É só chamar. Eu sou invencível!
+58:5430 [Shiro] E aí, {P}, como vai ser?///    Sim         Depois
+58:5461 Vai querer me encarar?///    Sim          Não
+58:5481 [Shiro] Você teve a cara de pau de voltar, hein.
+58:5485 Teve a cara de pau de voltar, hein.
+58:5489 Teve a cara de voltar, hein.
+58:5499 [Shiro] {P}, eu volto já. Boa sorte!
+58:54BC [Shiro] {P}! Sem vencer essa pessoa, não dá pra seguir. Força!
+58:54E8 [Shiro] {P}, eu sei qual é o deck que essa pessoa usa.
+58:5513 Quando me fizeram entrar pro bando, ficou se exibindo com ele. Vou preparar aqui!
+58:554B [Shiro] Como deu empate, vamos de novo, com o seu {A} como estava.
+58:5574 [Shiro] Como deu empate, que saco, mas eu faço de novo com você.
+58:5598 E aí, {P}, como vai ser?///    Sim         Depois
+58:5990 [Tameo] E aí, {P}! Faz tempo que a gente não duela, pô!
+58:59B1 [Tameo] Olha nós de novo, pô! {P}.
+58:59CA Vem batalhar com o grande Tameo, que cresceu pra caramba, pô!
+58:59EB Vai usar o deck "{B}", pô?///    Sim         Trocar
+58:5A19 Vai ajustar o deck, pô?///    Sim          Não
+58:5A3F Jo-quem-pô, pô!
+58:5AA9 Bora começar, pô!
+58:5AB6 Ficou uma vitória pra cada, pô! Bora desempatar, pô!
+58:5ADA Deu empate, pô! Bora de novo, com o teu {A} como tava, pô, pô!
+58:5B02 Perdi, pô! Que choque, pô!
+58:5B19 Aê, pô! Meu esforço valeu a pena, pô!
+58:5B32 Na real, a gente quer trocar "{A}"/por "{B}",/pô!
+58:5B67 {P}, tu tem, né?/"{A}": {A}/"{B}": {B}/Né não, pô?
+58:5B9C Quer ver melhor "{A}", pô?///    Sim          Não
+58:5BC6 Bora trocar a minha "{A}"/pelo teu "{B}", pô?//   Trocar     Não trocar
+58:5C28 Pensa aí mais um pouco!
+58:5C3A Bora batalhar de novo, pô! A gente encara quando quiser, pô!
+58:5C58 Hã?! Tu completou a coleção, pô?! Que inveja, pô!
+58:5C67 Completou, pô?! Que inveja!
+58:6008 [Totoride] Há quanto tempo, djô! O euzinho largou a vida de vilão, djô!
+58:6037 [Totoride] Nos vimos de novo, djô! Tudo bem com você, djô?
+58:6049 Tudo bem com você, djô?
+58:6057 Vamos começar logo, djô!
+58:6069 Vai usar o deck "{B}", djô?///    Sim         Trocar
+58:6097 Vai ajustar o deck, djô?///    Sim          Não
+58:60BE Agora é joquempô, djô!
+58:60D4 Pô, djô!
+58:60DA Deu empate, djô!
+58:6106 Agora a batalha é com a ordem invertida, djô!
+58:612B Vamos começar, djô!
+58:613A Ficou uma vitória pra cada, djô! Vamos desempatar, djô!
+58:6155 Vamos desempatar, djô!
+58:6162 Deu empate, djô! Vamos de novo, com o teu {A} como estava, djô!
+58:618D {P}, você é forte mesmo, djô!
+58:61A6 Ni, ha, ha, ha! O euzinho ganhou, djô!
+58:61C0 O euzinho quer trocar "{A}"/por "{B}",/djô!
+58:61F5 {P}, você tem, djô:/"{A}": {A}/"{B}": {B}
+58:622B Quer ver melhor "{A}", djô?///    Sim          Não
+58:6258 Troca a minha "{A}"/pelo teu "{B}", djô?//   Trocar     Não trocar
+58:62BA Vamos trocar outro dia, djô!
+58:62D2 Conto com você daqui pra frente, djô!
+58:62ED Hã?! Completou a coleção, djô! Falando difícil: um feito grandioso, djô!
+58:66B2 [Mariko] Eu sou... uma pobre folha solitária... Você é... o solitário Vento do Norte...
+58:66E7 [Mariko] Vento do Norte, como vai? A Mariko está óóótima! Não se preocupe!
+58:6716 Vento do Norte, vamos começar!
+58:6729 Vai usar o deck "{B}"?///    Sim         Trocar
+58:6741     Sim         Trocar
+58:6751 Vai ajustar o deck?///    Sim          Não
+58:675C Vai ajustar?//    Sim          Não
+58:6775 Joquempô, Vento do Norte!
+58:6795 Empate, Vento do Norte!
+58:67A4 O Vento do Norte começa.
+58:67B5 O Vento do Norte joga depois.
+58:67C6 Vento do Norte, vamos inverter a ordem de quem começa!
+58:67E6 Vou começar, Vento do Norte!
+58:67F6 Uma vitória pra cada. Vento do Norte, vamos desempatar!
+58:681B Deu empate, Vento do Norte. Vamos de novo, com o seu {A} como estava!
+58:6846 O solitário Vento do Norte venceu... Mas a Mariko não chora... pois não está sozinha!
+58:6861 A Mariko não chora... pois não está sozinha!
+58:6883 Pobre Vento do Norte... tão sozinho... Talvez eu devesse ter deixado você ganhar...
+58:68B9 A Mariko quer trocar "{A}"/por "{B}"...
+58:68DC Quer trocar...
+58:68E4 O Vento do Norte parece ter:/"{A}": {A}/"{B}": {B}
+58:693F Troca a "{A}" da Mariko/pelo seu "{B}"?//    Sim          Não
+58:697B Na troca, o Vento do Norte/conseguiu "{A}"!
+58:699E Vento do Norte, você é mau de propósito... Eu já sei que você gosta da Mariko...
+58:69D7 Tudo bem, Vento do Norte. A Mariko é sua amiga... sua única amiga...  Adeus......
+58:6A14 O Vento do Norte parece ter completado a coleção... Olha só como está feliz...

@@ -1,0 +1,162 @@
+# Lote W3, parte 5: Sugiyama, Tame, conselhos de deck e Kumi
+56:7528 Pra falar a verdade, eu tive foi sorte!
+56:7541 Sabe, eu tava querendo trocar "{A}" por "{B}".
+56:7573 {P}, você tinha, de "{A}", {A}, e de "{B}", {B}, né.
+56:75D0 Não quer trocar o meu "{A}" pelo seu "{B}"?/     Sim          Não
+56:762E Tá, tá, eu ganho grana no bico de novo e tiro num pacote! Ah, esquenta, não.
+56:7665 Bora jogar de novo. Se bem que contigo meus pontos não sobem. Enfim, tchau!
+56:769C ?! Completou a coleção? Que bom pra ti, {P}!!
+
+56:7B53 [Tame] Boa tarde. Você é, se não me engano... amiguinho do meu neto, não é?
+56:7B54 [Tame] Boa tarde. Você é, se não me engano... amiguinho do meu neto, não é?
+56:7B79 [Tame] Ah, nos encontramos de novo, {P}.
+56:7B7C Ah, nos encontramos de novo, {P}.
+56:7B96 Então, vamos começando, não é?
+56:7BAA Vai usar o deck "{B}"?//     Sim          Trocar
+56:7BD6 Vai querer ajustar o deck?//     Sim          Não
+56:7BE1 Vai querer ajustar?//     Sim          Não
+56:7BFB Então, é joquempô.
+56:7C19 Ora, empatou.
+56:7C43 Agora é a batalha trocando quem começa, não é?
+56:7C65 Pois muito bem, comecemos!
+56:7C73 Ficou um a um, vamos desempatar, não é?
+56:7C96 Foi empate. Você continua como {A}, e vamos de novo.
+56:7CBF Que coisa admirável, o {P}!
+56:7CD8 Será que deixou o velho ganhar essa, por gentileza?
+56:7CF3 Na verdade, eu queria trocar "{A}" por "{B}".
+56:7D26 {P}, parece que você tem, de "{A}", {A}, e de "{B}", {B}.
+56:7D61 Quer ver "{A}" direitinho?//     Sim          Não
+56:7D8B Trocaria o seu "{B}" pelo meu "{A}"?/     Sim          Não
+56:7DED Preciso arranjar umas cartas melhores, hein.
+56:7E0D Vamos batalhar de novo. E cuide bem do meu neto, sim?
+56:7E35 Completou? Que bom! Mas o que é que é "completar", hein?
+
+76:4F77 Me mostrar um memo de deck incompleto não ajuda muito...
+76:4F9D Seria bom pôr mais um pouco de Cartas de Magia. O equilíbrio que eu recomendo é...
+76:4FD6 Não faltam um pouco de monstros de Retaguarda? O equilíbrio que eu recomendo é...
+76:4FF0 O equilíbrio de deck que eu recomendo é...
+76:504F Não faltam um pouco de monstros de Frente? O equilíbrio que eu recomendo é...
+76:5083 Mas o equilíbrio entre as Super Cartas e as cartas de origem tem um probleminha...
+76:50B6 O que recomendo é: para "1" Super Carta, "3" cartas de origem.
+76:50EA Talvez tenha Cartas de Magia demais. O equilíbrio que eu recomendo é...
+76:511C A quantidade de cartas do deck pode ficar assim.
+76:513B O equilíbrio está bom! Agora é batalhar e ver se a estratégia sai como você pensou.
+76:5177 Ora? Falta a carta de origem da Super Carta. Será que esqueceu de pôr?
+76:51A9 Ora? Você pôs uma Carta de Magia igual a um golpe do Mestre Mágico.
+76:520B As cartas "Fúria", "Kamaitachi" e "Fúria da Terra" são dispensáveis aqui.
+76:537E O número de monstros de Retaguarda está bom. Mas, se posso acrescentar algo...
+76:53AB Seria bom pôr mais Retaguardas básicos, como "Yanbaru", "Gunter" e "Beyond".
+76:5419 É melhor ter mais Retaguardas "pulando um", como o "Yanbaru" e o "Gunter".
+76:5451 Ora? Não usa o "Escudo Duro"? É uma carta que vale a pena ter ao menos 1.
+76:5487 Ora? Não usa Cartas de Magia do "tipo Escudo"?
+76:54AD É uma carta que vale a pena ter ao menos 1.
+76:54C8 No deck Negro Sênior, acho bom pôr umas 2 Cartas de Magia do "tipo Escudo".
+76:5506 Mas no deck Negro Pro, eu poria 3 Cartas de Magia do "tipo Escudo".
+76:553F Mas pode pôr mais algumas Cartas de Magia "de ataque". Por exemplo...
+76:5574 "Trovão", "Poder +", "Fúria" e outras são Cartas de Magia de ataque.
+
+76:5F7C [Kumi] ! {P}!
+76:5F89 Esse cara é horrível! Só porque perdeu a batalha, a minha coleção...
+76:5FB1 ...quer queimar tudo!! Comprei com o dinheiro que ganhei ajudando na fazenda!
+76:5FEA A Rouge também... A Rouge que o {P} me deu, e todas as outras... queimaram!
+76:6016 [Kumi] {P}! Você foi o máximo! Parecia até...
+76:603A Na hora eu vi o Masaru em você! Que lindo♡, {P}!
+76:6046 Eu vi o Masaru em você! Que lindo♡, {P}!
+76:6060 [Kumi] Muito bem...
+76:606C Ei, seu bobalhão! Você perdeu. Devolve já as nossas cartas!
+76:6080 Devolve já as nossas cartas!
+76:6099 Ei, seu bobalhão! Você perdeu. Devolve já as minhas cartas!
+76:60C4 [Kumi] ............ Não quero essa carta...
+76:60CE Não quero essa carta...
+76:60DE [Kumi] As cartas que você arrumou à custa dos pais e as nossas cartas...
+76:610C [Kumi] As cartas que você arrumou à custa dos pais e as minhas cartas...
+76:6138 ...não são a mesma coisa, ouviu?!
+76:6149 [Kumi] E agora, hein? Como é que você vai pagar pelas nossas...!
+76:6155 Como é que vai pagar pelas nossas...!
+76:616D [Kumi] E agora, hein? Como é que você vai pagar pelas minhas...!
+76:618F Devolve as nossas cartaaaaas!!
+76:61AC Devolve as minhas cartaaaaas!!
+76:61C7 [Kumi] ...... Escuta aqui, já chega dessa manha, viu!
+76:61F0 Olha! Vê só isto aqui!!
+76:6203 [Kumi] ?! Mas que reviravolta é essaaa!
+76:621E [Kumi] Ô, você está trabalhando a sério mesmo, né?
+76:6249 Se me disser que vivia era à custa dos pais, leva um chute de calcanhar da Kumi!
+76:6280 [Kumi] ?! Diz que estreou uma menina bonitinha? E, se bem que é impossível...
+76:62B4 ...ela era mais bonita que eu?//     Sim♡         Imagina
+76:62DC Hmm, você é bem corajoso, hein...
+76:62FA Hum, bem que eu sabia... A sua qualidade é ser sincero, né...
+76:631D De qualquer jeito, como mulher, fico um pouquinho encucada...
+76:633E ! Essa menina é novata de tudo, né? Então quer dizer que...
+76:6352 Então quer dizer que...
+76:635E É presa fácil! Vai dar pra pegar medalhas do Robô Kurama à vontade, {P}!
+76:638F Uhuuul! Vamos já! Será que ela ainda está lá?...
+76:63B3 [Kumi] ?......
+76:63BC [Kumi] ......///       (refletindo)
+76:63D5 [Kumi] ...... {P}.
+76:63E3 Eu acredito em você, viu. Porque...
+76:6401 ...não acho que um calado como você fale tão bem a ponto de magoar alguém...
+76:6431 E além disso, eu sei muito bem que você não é um menino malvado desses.
+76:6468 Já que é assim, vamos achar essa tal de Jun e arrancar o motivo da mentira!
+76:649B Isso está me cheirando mal... Vamos logo desfazer esse mal-entendido!
+76:64C3 [Kumi] Ô, garota! Você que é a Jun, né?
+76:64DA [Kumi] Por que você anda espalhando boato sem pé nem cabeça?!
+76:64FE Anda, responde, sua mentirosa!
+76:6518 [Kumi] ! Então você é duelista todo maquiado, e ainda com sotaque de Osaka?!
+76:6543 Que figura esquisita.
+76:654D [Kumi] Argh! Que raiva, mas acertou!
+76:6550 Argh! Que raiva, mas acertou!
+76:6566 [Kumi] Jokers? Que é isso??
+76:657C [Kumi] ? Toshio Kurama... Já ouvi esse nome em algum lugar...
+76:657F ? Toshio Kurama... Já ouvi esse nome em algum lugar...
+76:659C ! Lembrei! É aquele cara grosso, antipático, feioso e com cara de burro!
+76:65D1 [Kumi] {P}, acaba com ele!
+76:65DC Acaba com ele!
+76:65E8 [Kumi] Vai, {P}, pega 1 carta que você não tenha.
+76:660F [Kumi] Ué? Parece que você já tem todas essas. Olha, olha...
+76:6638 [Kumi] Eu fico com esta aqui.
+76:664A Ganhei "{A}" do Jun, que é menino! Depois vou pôr no deck.
+76:667B [Kumi] Cala a boca! Anda, vem com a gente.
+76:669D [Kumi] Ah, fugiu!
+76:66AB [Kumi] {P}, você pretende voltar depois, mais preparado, né?
+76:66C5 [Kumi] Por agora, vamos pra casa fazer uma reunião de estratégia.
+76:66E3 [Kumi] Que raiva não conseguir ganhar de um sujeito daqueles...
+76:6702 Vamos de novo, {P}! Com certeza você ganha. Você consegue!
+76:672B Antes de ir, quer passar na Maruhigeya? Vai que você arruma uma carta forte!
+76:675A E aí, {P}?///     Vamos        Não vamos
+76:677B [Kumi] Um chute meu e esse cara caía na hora... Mas não dá pra fazer isso, né...
+76:678E Caía na hora... Mas não dá pra fazer isso, né...
+76:67AE ...Não adianta nada ficar aqui. {P}, vamos!
+76:67D2 Quer passar na Maruhigeya?///     Vamos        Não vamos
+76:67F5 {P}, vamos atrás do Jun. Desta vez você tem que ganhar!
+76:681D Então vamos lá!
+76:682C [Kumi] Tameo, agora você falou bonito!
+76:6844 [Kumi] E olha, esse tal de Toshio só faz coisa ruim...
+76:686A Não é à toa que o Kurama lavou as mãos... O que será que ele vai aprontar agora?
+76:687E Não é à toa... O que será que ele vai aprontar agora?
+76:68A0 [Todos] ......
+76:68AB [Kumi] Bom, já que o tempo está tão bom hoje...
+76:68C9 Que tal ir brincar no parque? O Shiro também precisa se mexer um pouco.
+76:68FC [Kumi] OK! Então, let's go!
+76:6912 [Kumi] Diz que tem um show de mágica. Que raro. Ah, é na tenda do circo...
+76:6940 Hum... É o show de um mágico chamado Narcy Kappefield.
+76:6970 [Kumi] Que criança você é... Eu não tenho muito interesse, não...
+76:6995 [Kumi] Vamos lá, pessoal!!
+76:69A7 [Kumi] Uaaau! Que divertido! Iupiii!!
+76:69C2 [Kumi] Ah, não! Por que não sou eu?!
+76:69DB [Kumi] Uooooo! Que demais! Que mistério!!
+76:69F6 [Kumi] Olha, sumiu! Esse cara é bom.
+76:6A11 [Kumi] Também, você não parava quieto de tão empolgado.
+76:6A2D ? Falando nisso, o que houve com o Shiro? Ele não voltou...
+76:6A55 [Kumi] Que nada... Ele foi embora antes, com certeza.
+76:6A75 E o Tameo levou a sério... Como é bobinho.
+76:6A96 [Kumi] ...No fim das contas, ele sumiu no show de mágica e não voltou.
+76:6AC1 ! Vai ver o show de mágica era uma armadilha daquele tonto do Toshio!
+76:6AEF ...... Enfim, vamos nos dividir e procurar o Shiro!
+76:6B14 Tameo, vai de novo à casa do Shiro! Eu procuro nos lugares que me vêm à cabeça!
+76:6B4A {P}, você vai lá na tenda do circo, por favor!
+76:6B71 [Kumi] Conto com vocês, hein!
+76:6B83 [Kumi] Ai, esse Shiro, onde é que ele foi parar...
+76:6B92 Onde é que ele foi parar...
+76:6BA2 Ué? O que será aquilo...
+76:6BB3 ...É a carteirinha de alguém. De quem será...
+76:6BD6 ?! Ah...//Isto não é daquele??

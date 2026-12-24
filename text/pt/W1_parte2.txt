@@ -1,0 +1,118 @@
+# Lote W1, parte 2: gerente (banco 15) e Kumi (banco 16)
+15:6F89 as cartas avulsas estão esgotadas. Quando chegarem, eu aviso.
+15:6FB1 [Gerente] {P}, chegaram as cartas avulsas! E aí vai uma dica.
+15:6FE1 Por hoje, só dê uma olhadinha. Sabe por quê?
+15:700A As cartas avulsas mudam todo dia. Amanhã vão ser outras.
+15:703D [Gerente] Quêêê?! Você foi campeão?! Que incrível!
+15:7066 Você é caladão, mas o tio sabia que um dia ia aprontar uma. Parabéns, {P}!
+15:70A3 Agora, campeão, o seu prêmio. Separei só cartas espetaculares!
+15:70DF Leve uma, a que você quiser!
+15:70FC Vai ser essa mesmo?//     Sim          Não
+15:711C O campeão {P}/recebeu de prêmio/"{A}"!!!
+15:714F [Gerente] Continue se esforçando com essa carta!
+15:7173 Parabéns de verdade, {P}!
+15:718B E então?/    Comprar/    Vender/    Ir embora
+15:71BA [Gerente] Foi mal, mas é o que você pensou: esgotou tudinho...
+15:71E6 [Gerente] E pior, é o que você pensou: todos os membros...
+15:7214 conseguiram Super Cartas. Isso é mau, hein, {P}...
+15:7241 Logo chega mais! A NANTENDO não é empresa de ficar segurando produto!
+15:7277 [Gerente] Opa?/"{A}" é bem rara!
+15:729D Os amigos vão morrer de inveja, {P}!
+15:72F2 Essa "marca de estrela" indica a raridade da carta.
+15:731A Quanto mais estrelas tiver, mais rara é a carta!
+15:733F Dá uma vontade danada de colecionar, né?
+15:735C Opa, antes disso, o prêmio do campeão! Então, qual vai ser?!
+15:7393 Até que enfim recebi/o meu prêmio!
+15:73AB [Gerente] Que bom! Sabe, essa carta...
+15:73C8 foi o Kurama que achou e comprou. Parece que foi procurar bem longe...
+15:7400 Puxa, o Kurama é mesmo gente boa!
+15:741D [Gerente] Tem gente boa como o Kurama, e também tem gente ruim...
+15:7448 Essa é a realidade, {P}...
+15:7466 [Gerente] Opa, bem-vindo. Que bacana foi o Masaru Kado, hein!
+15:7490 Daqui a pouco sai um produto novo que vai surpreender todo mundo!
+15:74BC O que é... fica no suspense. Já, já chega!
+15:74E5 Como {A}, que/acaba derrubando/monstros aliados...
+15:750F é preciso cuidado ao usar Cartas de Magia.
+15:7531 Derrotar um monstro aliado de propósito dá "penalidade"...
+15:755C o Mestre perde 1 de HP. Você sabia dessa regra?
+15:7589 Lembra como se troca?//     Lembro       Esqueci
+15:75B4 Aqui, aperte o botão A de novo para abrir a tela de ajuste do deck.
+15:75DC [Gerente] Volte mais tarde, viu?
+15:75F3 É que eu tenho que entregar o seu prêmio!
+15:761B [Gerente] Rapaz, que show foi aquele Mestre Mágico!
+15:7621 Rapaz, que show foi aquele Mestre Mágico!
+15:763B Sabe, a Carta do Mestre Mágico que apareceu naquela história...
+15:7664 ainda não se sabe se vai ser vendida ou não.
+15:7683 Corre o boato de que a NANTENDO está pensando em lançar, sim!
+15:76BC E tem boato de que é coisa só do anime e nem vai virar produto.
+15:76EC Na verdade, o que será que vai ser, hein...
+15:7702 Opa, antes disso, o prêmio do campeão! Então, qual vai ser?!
+15:773A [Gerente] Bem-vindos! Kumi e {P}. Vocês não se desgrudam, hein.
+15:7769 Ué? Kumi, que cara mais cheia de garra! Já o {P} está normal...
+15:779F [Gerente] E aí, vocês dois.
+15:77B2 Mais alguma coisa?//     Sim          Não
+15:77D7 Vai pôr no deck aqui?//     Sim          Não
+15:77FD Ooh! 3 cartas iguais!/Outra vez você tirou/um pacote premiado!
+15:7811 Outra vez você tirou/um pacote premiado!
+15:7829 Tire mais 2 pacotes.
+15:783C Vai, mais 1 pacote. O que será que vem?
+15:7858 As avulsas são todas sensacionais. Dá vontade de ter a qualquer custo, mas...
+15:7895 se gastar com avulsa e faltar pro pacote, o deck não fica tão forte.
+15:78D8 Compre só com dinheiro e medalhas de sobra, depois de pensar bem, tá?
+15:7913 [Gerente] ...Nossa, que/maravilha o Card Hero/desta vez...
+15:793E Quando eu era moço, tinha um filme de ficção em que o rival era o pai...
+15:7978 Era um filme bom, mas o do Masaru me emocionou mais...
+15:79A9 Por sinal, aquela tal de "Criar Pedra" que o Derodero deixou no ar...
+15:79D8 deve ser uma palavra-chave importante nas batalhas com o Mestre Mágico.
+15:7A09 ?! Opa, hoje abre o Centro de Batalha! Pois saiba que a Maruhigeya...
+15:7A44 vai se mudar pra lá! Conto com você na nova Maruhigeya, {P}!
+15:7A79 Agora vai lá no Centro de Batalha. E volte depois, hein!
+15:7AA3 [Gerente] Veio rapidinho, hein, {P}!
+15:7AC2 Vão sair 2 séries novas de pacote de reforço ao mesmo tempo!
+15:7AF1 Uma é a série "Super Include". Nesses pacotes...
+15:7B1C pode vir Super Carta!/E, claro, as outras cartas/são todas novas.
+15:7B4A são todas novas.
+15:7B5B A outra é a série "Strange Kind"...
+15:7B7D É uma série pra fanáticos, com monstros e magias de tipos diferentes.
+15:7BB8 Muitas são meio difíceis ou dependem de sorte. Vai ser questão de gosto.
+15:7BF3 Mas tem monstros irmãos que, em dupla, soltam o poderoso "Ataque Duplo"...
+15:7C2A Vêm as tentadoras cartas "Reon" e "Raon". Não dá pra ignorar essa série, né?
+15:7C69 E tem mais uma novidade.
+15:7C7D Na nova Maruhigeya, vou começar a comprar cartas.
+15:7CA7 O preço depende da carta, claro. Pelas raras eu pago mais.
+15:7CDD Quando tiver carta sobrando, aproveite bastante, viu?
+15:7D04 [Gerente] Olá, {P},/bem-vindo.
+15:7D21 Soube que você finalmente conseguiu a Carta do Mestre Mágico! Mandou bem!!
+15:7D57 Mas você, {P}, deve querer ter os dois Mestres Mágicos, né?
+15:7D89 Pois estou aceitando reservas da Carta do Mestre Mágico.
+15:7DB1 É só pagar 800 ienes e pronto. Mas vai demorar um pouco pra chegar.
+15:7DEC Reservar o Mestre Mágico?//     Sim          Não
+15:7E14 OK, anotado. Como você tem o Branco, vou encomendar o Negro.
+15:7E4E OK, anotado. Como você tem o Negro, vou encomendar o Branco.
+15:7E88 Na sua vez, o fabricante manda direto pra sua casa. Já pode ficar ansioso!
+15:7EC4 Fica pra próxima, então. Pra reservar, é só falar com a moça atendente.
+15:7EFD Xi, o dinheiro não dá.
+15:7F12 [Gerente] Opa? Um vale-presente! Feliz aniversário!
+16:5664 [Kumi] Ei, quer tentar mais uma vez?
+16:5C4C [Kumi] Ué? Ninguém perguntou e ele começou a se apresentar. Cara estranho...
+16:5D17 Tenta só pra treinar,/{P}.
+16:5D3C [Kumi] E aí, {P}?//     Sim          Não
+16:5D5E [Kumi] Ei, Tameo! Não decida as coisas sozinho!!
+16:5D61 Ei, Tameo! Não decida as coisas sozinho!!
+16:5D7B [Kumi] ...Espera aí, me dá isso aqui!
+16:5D9C [Kumi] Para de falar o que bem entende!
+16:5D9F Para de falar o que bem entende!
+16:5DB6 A gente ganhou, então as suas cartas agora são nossas!
+16:5DDC Foi você que desafiou, e agora se faz de bobo?
+16:5DF7 Você disse que, se ganhasse, levava o Tapete. Então é justo!
+16:5E26 A Kumi arrancou do Tameo/o monstro "Takokke":/4 cartas!
+16:5E41 4 cartas!
+16:5E4E [Kumi] Aqui, {P},/vou dividir:/leva 2 Takokke.
+16:5E5D vou dividir:/leva 2 Takokke.
+16:5E78 [Kumi] ...Ei, {P},/essa batalha de agora...
+16:5E7B ...Ei, {P},
+16:5E87 essa batalha de agora...
+16:5E94 Como o outro era um bobo, até que a gente se deu bem...
+16:5EBB Mas chamar monstros em 4 lugares... será que é assim mesmo que se joga...?
+16:5EE8 Não deve ter algum monstro que é chamado atrás e brilha lá de trás...?
+16:5F1D Não acha? Vamos perguntar pro tio da Maruhigeya.

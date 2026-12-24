@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <title>Card Hero</title>
+  <meta name="description" content="Port para navegador de Trade &amp; Battle Card Hero. Use a ROM do seu próprio aparelho.">
+  <meta name="theme-color" content="#14122b">
+  <meta name="color-scheme" content="dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Card Hero">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="ui/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="ui/icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="ui/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="ui/style.css">
+</head>
+<body>
+
+  <!-- Tela inicial -->
+  <main id="home">
+    <div class="home-card">
+      <img class="logo" src="ui/icons/icon.svg" alt="" width="84" height="84">
+      <h1>Card Hero</h1>
+      <p class="subtitle">Trade &amp; Battle Card Hero no navegador, em português</p>
+
+      <section id="home-norom" hidden>
+        <label class="drop" id="drop" for="rom-input">
+          <strong>Escolher a ROM do aparelho</strong>
+          <span>arquivo .gbc (ou arraste para cá)</span>
+        </label>
+        <p class="hint">A ROM fica guardada <b>somente neste aparelho</b>. Ela não é enviada para lugar nenhum.</p>
+      </section>
+
+      <section id="home-rom" hidden>
+        <div class="buttons-col">
+          <button type="button" class="btn primary big" id="btn-resume" hidden>Continuar de onde parei</button>
+          <button type="button" class="btn primary big" id="btn-boot">Jogar</button>
+        </div>
+        <p class="rom-info" id="rom-info"></p>
+        <div class="buttons-row">
+          <button type="button" class="btn ghost" id="btn-change-rom">Trocar ROM</button>
+          <button type="button" class="btn ghost" id="btn-home-import">Importar save</button>
+          <button type="button" class="btn ghost" id="btn-home-settings">Ajustes</button>
+        </div>
+      </section>
+
+      <p class="error" id="home-error" role="alert" hidden></p>
+
+      <div id="home-extra">
+        <button type="button" class="btn ghost" id="btn-dev-rom" hidden>Usar ROM de desenvolvimento</button>
+        <button type="button" class="btn ghost" id="btn-install" hidden>Instalar como aplicativo</button>
+        <p class="hint" id="ios-hint" hidden>No iPhone/iPad: toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>. O app instalado tem armazenamento próprio: escolha a ROM nele (e importe o save, se quiser).</p>
+      </div>
+    </div>
+    <p class="footnote">Projeto de fã, sem relação com os detentores dos direitos do jogo. Nenhum arquivo do jogo é distribuído.</p>
+  </main>
+
+  <!-- Jogo -->
+  <div id="play" hidden>
+    <canvas id="ambient" width="20" height="18" aria-hidden="true"></canvas>
+    <header id="bar">
+      <button type="button" class="icon-btn" id="btn-menu" aria-label="Menu" title="Menu (Esc)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <span class="bar-title">Card Hero</span>
+      <span class="bar-actions">
+        <button type="button" class="chip" id="btn-speed" title="Velocidade">1×</button>
+        <button type="button" class="icon-btn" id="btn-pause" aria-label="Pausar" title="Pausar (P)">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+        </button>
+      </span>
+    </header>
+
+    <aside id="panel-left" class="panel">
+      <h2>Conversa</h2>
+      <p id="history-empty">As falas traduzidas aparecem aqui, para reler quando quiser.</p>
+      <ol id="history" tabindex="0" aria-label="Falas anteriores"></ol>
+      <details>
+        <summary>Teclado e controle</summary>
+        <dl id="key-help"></dl>
+        <p>Conecte um gamepad e aperte qualquer botão. <kbd>Start</kbd>+<kbd>Select</kbd> abre o menu.</p>
+      </details>
+    </aside>
+
+    <section id="stage">
+      <div id="screen-frame">
+        <div id="screen-box"></div>
+        <button type="button" id="pause-veil" hidden><span>Pausado</span><small>toque para continuar</small></button>
+      </div>
+    </section>
+
+    <aside id="panel-right" class="panel">
+      <h2>Atalhos</h2>
+      <div class="buttons-col">
+        <button type="button" class="btn" data-act="quick-save">Salvar estado rápido <kbd>F2</kbd></button>
+        <button type="button" class="btn" data-act="quick-load">Carregar estado rápido <kbd>F4</kbd></button>
+        <button type="button" class="btn" data-act="translation">Tradução: <span data-bind="translation">ligada</span></button>
+        <button type="button" class="btn" data-act="filter">Filtro: <span data-bind="filter">HD</span></button>
+        <button type="button" class="btn" data-act="mute">Som: <span data-bind="mute">ligado</span></button>
+        <button type="button" class="btn" data-act="fullscreen">Tela cheia <kbd>F</kbd></button>
+      </div>
+      <p class="status" data-bind="status"></p>
+    </aside>
+
+    <div id="pad-left" class="pad">
+      <div id="dpad" role="group" aria-label="Direcional">
+        <span class="arm up" data-dir="up"></span>
+        <span class="arm right" data-dir="right"></span>
+        <span class="arm down" data-dir="down"></span>
+        <span class="arm left" data-dir="left"></span>
+        <span class="hub"></span>
+      </div>
+    </div>
+    <div id="pad-right" class="pad">
+      <div id="ab" role="group" aria-label="Botões A e B">
+        <span class="round" id="key-b" data-btn="b">B</span>
+        <span class="round" id="key-a" data-btn="a">A</span>
+      </div>
+    </div>
+    <div id="pad-select" class="pad"><span class="pill" id="key-select" data-btn="select">Select</span></div>
+    <div id="pad-start" class="pad"><span class="pill" id="key-start" data-btn="start">Start</span></div>
+  </div>
+
+  <!-- Menu -->
+  <dialog id="menu" aria-label="Menu">
+    <div class="menu-head">
+      <h2>Menu</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Fechar menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="game" aria-selected="true">Jogo</button>
+      <button type="button" role="tab" data-tab="states" aria-selected="false">Estados</button>
+      <button type="button" role="tab" data-tab="video" aria-selected="false">Imagem e som</button>
+      <button type="button" role="tab" data-tab="controls" aria-selected="false">Controles</button>
+    </nav>
+
+    <div class="menu-body">
+      <section data-panel="game">
+        <button type="button" class="btn primary big in-game" data-close>Voltar ao jogo</button>
+
+        <div class="field in-game">
+          <span class="label">Velocidade</span>
+          <div class="seg" data-setting="speed">
+            <button type="button" data-value="1">1×</button>
+            <button type="button" data-value="1.5">1,5×</button>
+            <button type="button" data-value="2">2×</button>
+            <button type="button" data-value="3">3×</button>
+            <button type="button" data-value="4">4×</button>
+          </div>
+        </div>
+
+        <h3>Save do cartucho</h3>
+        <p class="hint" id="save-info">O progresso é salvo automaticamente neste aparelho.</p>
+        <div class="buttons-row">
+          <button type="button" class="btn" data-act="export-save">Exportar save</button>
+          <button type="button" class="btn" data-act="import-save">Importar save</button>
+          <button type="button" class="btn" data-act="restore-backup" id="btn-restore">Restaurar anterior</button>
+        </div>
+
+        <div class="in-game">
+          <h3>Sessão</h3>
+          <div class="buttons-row">
+            <button type="button" class="btn" data-act="reset">Reiniciar o jogo</button>
+            <button type="button" class="btn" data-act="fullscreen">Tela cheia</button>
+            <button type="button" class="btn" data-act="quit">Voltar ao início</button>
+          </div>
+        </div>
+        <p class="status" data-bind="modules"></p>
+      </section>
+
+      <section data-panel="states" hidden>
+        <p class="hint">Estados salvos guardam o instante exato do jogo (separados do save do cartucho).</p>
+        <ul id="slots"></ul>
+      </section>
+
+      <section data-panel="video" hidden>
+        <div class="field">
+          <span class="label">Filtro</span>
+          <div class="seg" data-setting="filter">
+            <button type="button" data-value="nitido">Nítido</button>
+            <button type="button" data-value="suave">Suave</button>
+            <button type="button" data-value="hd">HD</button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="label">Renderizador<small>“Clássico” mostra os pixels do emulador</small></span>
+          <div class="seg" data-setting="renderer">
+            <button type="button" data-value="hd">Aprimorado</button>
+            <button type="button" data-value="classic">Clássico</button>
+          </div>
+        </div>
+        <label class="switch"><span>Ícones redesenhados<small>vida, pedras e números da batalha em alta resolução</small></span><input type="checkbox" data-setting="icons"></label>
+        <label class="switch"><span>Fundo ambiente<small>as cores do jogo se espalham pelas bordas da tela</small></span><input type="checkbox" data-setting="ambient"></label>
+        <label class="switch"><span>Cores como na tela do Game Boy Color</span><input type="checkbox" data-setting="colorCorrection"></label>
+        <label class="switch"><span>Pixels inteiros<small>tela um pouco menor, sem distorção</small></span><input type="checkbox" data-setting="integerScale"></label>
+        <label class="switch"><span>Tradução dos diálogos<small id="translation-note"></small></span><input type="checkbox" data-setting="translation"></label>
+        <h3>Som</h3>
+        <label class="switch"><span>Ligado</span><input type="checkbox" data-setting="sound"></label>
+        <label class="range"><span>Volume</span><input type="range" min="0" max="100" step="5" data-setting="volume"><output data-bind="volume"></output></label>
+      </section>
+
+      <section data-panel="controls" hidden>
+        <div class="field">
+          <span class="label">Botões na tela</span>
+          <div class="seg" data-setting="touch">
+            <button type="button" data-value="auto">Auto</button>
+            <button type="button" data-value="on">Sempre</button>
+            <button type="button" data-value="off">Nunca</button>
+          </div>
+        </div>
+        <label class="range"><span>Tamanho</span><input type="range" min="70" max="130" step="5" data-setting="padScale"><output data-bind="padScale"></output></label>
+        <label class="range"><span>Opacidade</span><input type="range" min="30" max="100" step="5" data-setting="padOpacity"><output data-bind="padOpacity"></output></label>
+        <label class="switch"><span>Vibrar ao tocar<small>quando o aparelho permitir</small></span><input type="checkbox" data-setting="haptics"></label>
+        <label class="switch"><span>Inverter A e B no gamepad</span><input type="checkbox" data-setting="swapPad"></label>
+        <h3>Teclado</h3>
+        <ul id="keymap"></ul>
+        <button type="button" class="btn ghost" data-act="reset-keys">Restaurar teclas padrão</button>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog id="confirm">
+    <p id="confirm-text"></p>
+    <div class="buttons-row end">
+      <button type="button" class="btn ghost" id="confirm-no">Cancelar</button>
+      <button type="button" class="btn primary" id="confirm-yes">Confirmar</button>
+    </div>
+  </dialog>
+
+  <input type="file" id="rom-input" hidden>
+  <input type="file" id="save-input" hidden>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <div id="safe-probe" aria-hidden="true"></div>
+  <noscript><p class="noscript">Este jogo precisa de JavaScript.</p></noscript>
+  <script type="module" src="ui/app.js"></script>
+</body>
+</html>

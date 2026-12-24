@@ -1,0 +1,132 @@
+# Lote B1, parte 5: falas de batalha (bancos 6C e 6D)
+6C:69B3 Isso, aguentei! Vou continuar batalhando desse jeito.
+6C:69DB Consegui! Acho que tô começando a pegar o ritmo!
+6C:69FD Ahh, não consegui fechar o jogo, né... Que mania ruim...
+6C:69FF Ahh, não consegui fechar o jogo, né... Que mania ruim...
+6C:6A1E Hmm, acabei perdendo.
+6C:6A2F Vou aceitar. Na verdade eu queria batalhar até o fim, mas... tudo bem.
+6C:6A59 Empate... E dava pra ter ganhado...
+6C:6B56 É a batalha final, não posso perder...
+6C:6B5B É a batalha final, não posso perder...
+6C:6B90 Perder esta batalha seria muito ruim...
+6C:6C27 Super Carta, é... Deve dar pra resolver... Hm, peraí...
+6C:6CF6 Isso! Venci o {P}!
+6C:6DBE Cheguei tão perto... Essas duas derrotas doem...
+6C:6E24 Desistir? Acho que é jogar 1 medalha fora...
+6C:6E29 Desistir? Acho que é jogar 1 medalha fora...
+6C:6E49 Vai mesmo fazer isso??//     Sim          Não
+6C:6E64 Você não tem medalha. Não dá pra desistir.
+6C:6E81 Fez bem. É um desperdício de medalha, e desistindo você não fica forte.
+6C:6ECD He, he, he, veio a mão que eu mentalizei...
+6C:6EE5 O garotinho acredita em poder mental e paranormalidade? Ku, ku, ku!
+6C:6F10 Vou brincar com você bem devagarzinho... Ku, ku, ku!
+6C:6F2D Está na frente, que bom pra você... Ku, ku, ku!
+6C:6F47 Ugh, até que você resiste!
+6C:6F59 Derrubar fácil seria um desperdício. Vou me divertir mais... Ku, ku, ku!
+6C:6F89 ?! Que truquezinho atrevido...
+6C:6F9C O monte acabou... Você não tem mais chance. É a minha premonição... Vamos parar...
+6C:6FD6 É perda de tempo, entendeu?//     Sim          Não
+6C:6FF1 Que tal largar essa teimosia esquisita?//     Sim          Não
+6C:6FF4 Que tal largar essa teimosia esquisita?//     Sim          Não
+6C:7019 Mas que sujeito tolo você é...
+6C:7045 Eu já sabia deste resultado desde o começo... Sou um paranormal, ku, ku, ku!
+6C:707B Vou lhe contar também o próximo resultado... Você vai perder!
+6C:70A0 C-como assim?!
+6C:70AB Você se esforçou, vou até elogiar... Ku, ku, ku, ku!
+6C:70CB Achou que ia ganhar, é? Ku, ku, ku... Pura ilusão!
+6C:70F8 I-impossível?!
+6C:70FB I-impossível?!
+6C:7104 Muito obrigado por essa bugiganga, vou jogar no lixo, ku, ku, ku!
+6C:7132 O quê? Empate...
+6C:7160 Vou esmagar você sem nem usar o poder mental... Ku, ku, ku!
+6C:7182 Hum, com um rival como você, usando ou não o poder mental, dá no mesmo.
+6C:71B7 Não há como eu perder... Basta pensar um pouco, não é, meu caro?
+6C:71E2 Parece tão feliz com essa vantagenzinha...
+6C:71FD Hum, com essa cara de quem já ganhou...
+6C:7221 E agora, o que vai fazer? Sua força não é grande coisa!
+6C:7246 ! Que atrevimento o seu!
+6C:730C Nesta batalha não usei poder mental... Nem precisava!
+6C:7333 Que tal desistir de vez? Ficar se debatendo é feio!
+6C:7355 S-seu pirralho!
+6C:73E2 .... Devia ter usado o poder mental... Ter que repetir essa batalha chata!
+6C:742E Bem, eu começo.
+6C:743C É a minha vez.
+6C:744A Este jogo é interessante. Quando eu trapaceava, nem percebia.
+6C:74AE Não acho que poder mental seja todo falso... Mas o mundo é cético, né.
+6C:74FD Bem, vamos decidir isto.
+6C:7524 Trapaceando eu ganharia quantas quisesse... mas não quero mais saber disso.
+6C:7558 Ora, não é que eu estou na frente?
+6C:7572 Ho ho... você está na frente.
+6C:7585 Com aquele truque, eu viraria o jogo. Mas jamais farei isso.
+6C:75B8 Se eu der o golpe final assim, não desconfie de mim, viu?
+6C:75DE Ooh?! Uma Super Carta... Isto é um problema...
+6C:7601 O monte acabou. Quem tem mais HP vence, então parece melhor parar.
+6C:763A Podemos encerrar, não?//     Sim          Não
+6C:765A Podemos parar, não?//     Sim          Não
+6C:767A Hmm, fazer o quê...
+6C:769D He, he, uma vitória para mim.
+6C:76B0 OK! A vitória é minha, assunto encerrado.
+6C:76C7 Hum, essa foi uma jogada ruim.
+6C:76E1 OH! Você me pegou. A vitória é sua.
+6C:76FF Ufa... Essa foi perigosa. Aguentei bem, não?
+6C:771D Que tal? Até que não sou de se jogar fora, né? E sem trapaça.
+6C:774A Aprendo muito com a sua persistência. Tomara que eu saiba usar isso...
+6C:7779 Hum... Ainda tenho muito que aprender. Você está acima de mim.
+6C:779F Então, vou aceitar.
+6C:77AD Ora, um empate.
+6C:77C6 Desistir diante de mim? Parece que ainda não lhe ensinaram o que é orgulho, ku, ku...
+6C:77F7 Vou aceitar até essa medalhinha mixuruca...//     Sim          Não
+6C:781D Parece que não tem medalha... Conforme-se: só resta ser derrotado por mim...
+6C:7850 Você é um sujeito cansativo... Faça como quiser.
+6C:7877 Desistir? Ora, está brincando? Pagar medalha pra perder, não precisa...
+6C:78A5 Vai mesmo desistir?//     Sim          Não
+6C:78C5 Você não tem medalha. Por mim tudo bem, mas a regra proíbe, então não dá.
+6C:78FB Não precisa se conformar. Desistir não combina com você!
+6D:4029 Iiih... que alvoroço! Quem começa é este velho, tchê!
+6D:404A Iiih... que alvoroço! Vou te mostrar uma coisa, tchê!
+6D:4070 Vou te mostrar o poder da velhice, tchê!
+6D:4086 Iii... o alvoroço tá ficando forte, tchê!
+6D:410C Vou mostrar a garra que treinei no gateball, tchê!
+6D:412A Tô ficando meio cansado, tchê...
+6D:4166 O a-alvoroço tá no máximo, tchê!
+6D:4198 Me alvorocei tanto que a vista até embaçou, tchê!
+6D:41B2 Uf, uf... Tô sem fôlego, tchê...
+6D:41C7 A santa Kannon tá sorrindo pra mim, tchê!
+6D:41DE Ficar um pouco atrás não me abala, tchê!
+6D:41F9 Os antepassados vão me proteger, tchê!
+6D:41FC Os antepassados vão me proteger, tchê!
+6D:4215 A palpitação e a falta de ar tão piorando, tchê!
+6D:422E Acho que vieram me buscar pro além, tchê!
+6D:424B Acabou o monte, tchê. Quem tem mais HP vence, então bora parar, tchê?
+6D:4283 E aí, o que vai ser, tchê?//     Sim          Não
+6D:429D Vamos parar, tchê?//     Sim          Não
+6D:42BA Que sujeito turrão, tchê!
+6D:42D0 Cansei de tanto alvoroço, tchê! Vou me segurar um pouco, tchê...
+6D:42F6 A juventude não sabe o que é cansaço, tchê!
+6D:42F9 A juventude não sabe o que é cansaço, tchê!
+6D:430C Tô com uma baita vantagem, tchê!
+6D:4323 Tô numa baita desvantagem, tchê! A coisa tá feia, tchê!!
+6D:4350 É a experiência de vida que conta, tchê!
+6D:436B Consegui, tchê! Vitória do poder da velhice, tchê-tchê-tchê!
+6D:438F O quê? Perdi, tchê!
+6D:43A3 O quê? Perdi duas vezes, tchê!
+6D:43BD Essa partida foi ruim pro coração, tchê!
+6D:43D7 Foi ruim pro coração, mas eu ganhei, tchê! Subi de pontos, tchê!
+6D:4406 Foi por pouco, tchê! Tava pra ganhar e acabei perdendo, tchê!
+6D:442E Que jovem persistente, tchê! Não quer casar com minha neta, tchê?
+6D:4454 Graças aos céus, graças aos céus, tchê!
+6D:4468 Deu empate, tchê!
+6D:449F Não, não, não consigo segurar o alvoroço, tchê!
+6D:44B8 Como é partida única, acho que o fôlego aguenta, tchê!
+6D:44DC Tô mesmo ficando cansado, tchê...
+6D:4500 Ganhei, mas esqueci que ainda tem outra e gastei toda a força, tchê...
+6D:4530 Perdi, tchê! Que raiva, tchê! Vou pra casa dormir, tchê...
+6D:4555 Ganhei, mas esqueci que ainda tem outra e gastei toda a força, tchê...
+6D:45D8 Se desistir, tem que me dar 1 medalha, tchê!
+6D:45FC Vai desistir, tchê?//     Sim          Não
+6D:4615 Sem medalha não dá pra desistir, tchê!
+6D:4637 Jovem não devia largar uma partida assim tão fácil, tchê!
+6D:4677 Então eu começo, hein!
+6D:4683 Lá vou eu sem cerimônia!
+6D:4692 Será que eu uso aquilo...?
+6D:46A6 Acho que vou na estratégia de disparar na frente...

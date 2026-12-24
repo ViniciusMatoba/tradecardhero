@@ -1,0 +1,157 @@
+# Lote W3, parte 3: Jun, Narcy, Mimi, Tameo
+55:4EFC Quer que eu te enfrente de novo?//     Sim          Depois
+55:4F1E Beleza, vamos nessa. Não vou perder mesmo!
+55:4F3C Muito bem, muito bem. Nem tente, não adianta nada!
+55:4F53 [Jun] Ué, ficou com vontade?//     Sim          Não
+55:4F79 [Jun] Tu de novo... Que criatura que não desiste!
+55:4F9D E aí, vai jogar ou não?///     Sim          Não
+55:4FBD Ah, essa é a famosa Medalha Kurama... Tenho que me esforçar pra ganhar várias!
+55:4FF7 Olha, veterano, vai fazer umas compras na Maruhigeya♡
+55:501E Com certeza você vai tirar uma carta boa♡ É que eu...
+55:5044 ...vou pedir a Deus pelo meu veterano lindo, que eu tanto admiro♡
+55:506B Eu vou pedir♡
+55:5075 Ai! Credo... Olha só o que eu tô falando♡
+55:5096 [Jun] Deu empate, né? Vai ser de novo, né?
+55:50B3 [Jun] Empate, é? Que sem graça, vai ter que repetir!
+55:50D5 Então vamos lá, veterano♡
+
+55:550F [Narcy] E agora... vou apresentar uma mágica muito especial!
+55:5537 Vejamos... Você aí, rapazinho! Pode vir até aqui um instante?
+55:5561 [Narcy] Isso, você mesmo. Por aqui, por favor...
+55:5566 Isso, você mesmo. Por aqui, por favor...
+55:557C [Narcy] Atenção, respeitável público... Vou deixar todos de queixo caído!
+55:55A8 [Narcy] Pronto, o seu amigo desapareceu.
+55:55C6 Na verdade, senhoras e senhores, eu sou um feiticeiro de verdade! Ha, ha, ha!
+55:55F6 [Narcy] Olá, crianças, nos vemos de novo. Ora...
+55:5615 A hipnose do garotinho já passou, é? E eu que me dei ao trabalho. Ku, ku, ku...
+55:564B [Narcy] Não é bem assim... Mas, se me derrotar, eu deixo passar...
+55:5675 Isso se conseguir, claro... Ku, ku...
+55:568D [Narcy] Ho, o campeão? Quanta valentia... Me concede uma partida?
+55:56BC Vou logo avisando: tenho poder mental. Posso comprar a carta que eu desejar...
+55:56F1 Ku, ku, ku... Vamos começar!
+55:570D Vamos, prepare-se...
+55:5766 [Narcy] Vamos, garotinho, a diversão começa agora... It's show time!
+55:5791 Você não tem a menor chance. Ku, ku...
+55:57A8 [Narcy] Contra você, nem preciso de poder mental...
+55:57C8 Vamos, comecemos logo!
+55:57DC [Narcy] Kh, achei que era só uma criança e baixei a guarda...
+55:5800 [Narcy] Vá, campeão, pode entrar. Vai ver uma coisa interessante...
+55:582B [Narcy] Ku, ku, ku... Que pena...
+55:5848 Se quiser, jogo quantas vezes for. Mas você não tem chance... Ku, ku...
+55:587C [Narcy] ?! Ei, ei! Para com isso!!
+55:5896 [Narcy] Grr... Só de cueca... Assim não dá pra trapacear... digo, usar o poder mental!
+55:58C8 Tudo bem. É só uma criança, fica como uma vantagem pra ele...
+55:58EE Está bem, vamos começar. Prepare-se!
+55:5907 [Narcy] Ku, ku, ku... O que foi, campeão?
+55:5926 Para derrotar você, parece que nem vou precisar gastar poder mental...
+55:5956 [Narcy] Que seja... Vamos, prepare-se!
+55:5970 [Narcy] Muito bem, obrigado a todos pela presença!
+55:598F [Narcy] Empate? Vamos repetir... Você escapou por pouco.
+
+55:5B30 [Coelhinha] Boa tarde. Sou a anfitriã, meu nome é Mimi Usami.
+55:5B5E Então, vou acompanhar você. Por aqui, por favor...
+55:5B7B [Mimi] Então, vou acompanhar você. Por aqui, por favor...
+55:5B9B [Mimi] Bem, senhor {P}, é nesta sala, por favor.
+55:5BC1 Boa sorte! Estou torcendo por você.
+55:5BE1 [Mimi] Senhor {P}, finalmente vai desafiar o Mestre X!!
+55:5C07 Então, vou acompanhar você. Por aqui, por favor...
+55:5C25 [Mimi] Para usar a sala de batalha, faça antes o registro na recepção, por favor.
+55:5C48 Por favor.
+
+55:6812 [Tameo] Não sei quem foi que chamou, mas o grande Tameo sou eu, pô! Aham!!
+55:6844 [Tameo] ! Isso é um Tapete de Batalha... O meu sonho, que não posso comprar, pô!
+55:6848 ! Isso é um Tapete de Batalha... O meu sonho, que não posso comprar, pô!
+55:6875 [Tameo] Peraí! Tô vendo que vocês jogam Card Hero, pô!
+55:68A1 O grande Tameo vai ver que cartas vocês têm! Passem pra cá, os dois!
+55:68D3 [Tameo] ......! Caramba, olha a carta que esses aí têm, pô!
+55:68DC Caramba, olha a carta que esses aí têm, pô!
+55:68F7 [Tameo] Opa, que garota brava, pô. Mas ainda não vou devolver, pô!
+55:6922 Ei, vocês! O papai aqui sonha em jogar com um Tapete de Batalha, pô!
+55:6955 [Tameo] Me deixem batalhar com esse Tapete de Batalha!
+55:6974 [Tameo] O grande Tameo vai ensinar o jeito certo. Sou craque nas regras, pô!
+55:69A7 [Tameo] Você vai usar estas 4! O HP do Mestre é 2, pô!
+55:69D5 [Tameo] Sem discussão, pô!
+55:69E8 Se eu ganhar, levo o tapete e a Valtel, pô!
+55:6A0F [Tameo] Não achei que ia perder, pô... Então vou nessa, pô...
+55:6A38 [Tameo] Ei! O que vai fazer, pô?!
+55:6A41 O que vai fazer, pô?!
+55:6A50 Devolve logo as minhas cartas!
+55:6A5C Devolve logo!
+55:6A68 [Tameo] Ugh, fazer o quê... Dessa eu desisto, pô!
+55:6A89 [Tameo] ...Perder dá raiva, mas fiquei feliz de usar o Tapete de Batalha, pô!
+55:6AB8 Adeus, moleque calado e garota assustadora, pô! Até qualquer dia, pô!
+55:6AE7 [Tameo] Consegui o Tapete de Batalha dos meus sonhos, pô!
+55:6B06 [Tameo] Desiste do tapete e vai logo embora, pô!
+55:6B29 [Tameo] Não aprende mesmo, voltou de novo, pô!
+55:6B45 [Tameo] Se me vencer, eu devolvo, pô!
+55:6B61 Vai ser com as mesmas cartas de antes, pô! O HP do Mestre é 2, pô!
+55:6B8A Não achei que ia perder, pô! Devolvo o tapete e a carta, pô...
+55:6BB5 {P} recuperou o Tapete de Batalha e a Valtel da Kumi!
+55:6BD7 [Tameo] Então o papai aqui vai nessa, pô...
+55:6BEE Ah, o deck não está completo.
+55:6BFC Vamos decidir quem começa no joquempô. Quem ganhar joga primeiro.
+55:6C13 Quem ganhar joga primeiro.
+55:6C4F Empatou, pô!
+55:6C59 [Tameo] Bora batalhar, pô!//     Sim          Depois
+55:6C66 /     Sim          Depois
+55:6C77 Depois a gente joga, pô!
+55:6C87 Bora decidir quem começa, pô! No joquempô, pô!
+55:6CB1 ...Pô, pô!
+55:6CD8 Na próxima eu não perco, pô!
+55:6CE8 Agora é batalha trocando quem começa, pô!
+55:6D0A Tá pronto, pô?///     Sim          Ainda não
+55:6D2A Bora decidir isso, pô!///     Sim          Depois
+55:6D4D Bora decidir quem começa, pô.
+55:6D63 [Tameo] Acabou dando empate, pô! (vitórias: {A}, derrotas: {B})
+55:6D94 [Tameo] Como deu empate, {P} vai de {A} outra vez, pô!
+55:6DBD [Tameo] Puxa, assim eu fico sem graça, pô!
+55:6DCE [Tameo] Deu ruim, pô! A Kumi foi sozinha atrás do Toshio, pô!
+55:6DFE [Tameo] Nada disso, pô!
+55:6E10 [Tameo] O pessoal do clube veio dar uma força, pô!
+55:6E2E Raspamos a mesada de todo mundo e trouxemos as cartas que deu pra comprar. É um monte, pô!
+55:6E69 [Tameo] Conseguiu, {P}!! Você é demais, pô! Só podia ser meu discípulo, pô!
+55:6E9A [Tameo] Kumi, não chora! Até eu tô ficando triste, pô...
+55:6EC6 Agora é batalha trocando quem começa, pô!
+55:6EEA Vai mais uma batalha, pô?///     Sim          Depois
+55:6F0C [Tameo] Opa! Tu não é o moleque que tava com aquela garota assustadora?!
+55:6F3A Desde aquele dia tu ralou, juntou cartas e até virou membro daqui, é...
+55:6F6B Vem encarar o grande Tameo!//     Sim          Depois
+55:6F94 Vou esperar até você querer jogar, pô!
+55:6FAE Se o papai aqui ganhar, tu me devolve o Takokke, pô!
+55:6FD0 [Tameo] Ganhei, pô! Devolve o meu Takokke!!
+55:6FF0 Mas eu virei um cara um tiquinho bonzinho, então te dou mais uma chance, pô!
+55:7025 [Tameo] Aceito desafio quando for! Vai encarar, pô?/     Sim          Depois
+55:7055 Não vou perder, não, pô!
+55:7063 [Tameo] Tô chocado, pô!
+55:7072 [Tameo] Uooo! Muito obrigado, pô!
+55:708D Ei, {P}! Vem fazer compras comigo! Bora pra Maruhigeya, pô!
+55:70C4 Eu tô é de olho no Takokke, mais que tudo, pô!
+55:70E1 [Tameo] Consegui! Peguei 2 Takokke e 1 Kekko, pô!
+55:710A {P}, vou nessa, pô! Vou fazer uns mandados pra ganhar uns trocados, pô!
+55:7139 Força pra nós dois! E fala praquela garota assustadora que foi mal aquele dia, pô!
+55:7176 [Tameo] Aí, {P}, agora quem te enfrenta é o papai aqui, pô!
+55:719B Desta vez eu tenho uma tal de "Cura", que recupera o HP de monstro...
+55:71CA É uma Carta de Magia que vou tentar usar, se der! Olha bem e aprende!
+55:71FE [Tameo] Coisa rara: hoje tô na melhor forma, pô! Por isso, {P}...
+55:722D Me deixa descansar um pouco... Quase nunca uso a cabeça, o cérebro tá moído, pô!
+55:7262 [Tameo] {P}, tá na hora da 2ª partida, pô!
+55:7285 Tá pronto, pô?///     Sim          Ainda não
+55:72A5 Ajustando o deck, pô?///     Sim          Não
+55:72C8 Beleza, bora começar, pô!
+55:72D8 [Tameo] Uma vitória pra cada, pô! Bora decidir isso, pô!
+55:72FC [Tameo] Se tivesse caído comigo, tu não ia ser campeão, não, pô!
+55:732A [Tameo] Se quer jogar, para de zanzar e senta logo, pô!
+55:7352 [Tameo] Relaxa, pô! Um dia o Sugiyama e os outros vão entender, pô!
+55:737D Afinal, a gente é parceiro, pô!
+55:7393 [Tameo] Quero ver, pô! Vamos todo mundo, pô!
+55:73AD [Tameo] Q-quê? Que mistério, pô! Não dá pra acreditar, pô!!
+55:73D0 [Tameo] S-sumiu, pô! O Shiro sumiu, pô!!
+55:73F0 [Tameo] Puxa, foi divertido, pô!
+55:7405 [Tameo] S-será que ele sumiu de verdade, pô?!
+55:7429 Aquele mágico pode ser um feiticeiro de verdade, pô! Ele mesmo disse, pô!!
+55:745D [Tameo] Beleza, {P}, bora, pô!
+55:7476 [Tameo] Ei! Deixa a gente passar, pô!
+55:748E [Tameo] Melhor ainda, pô! Este {P} aqui é o campeão, pô!
+55:74B8 [Tameo] Para de fazer pose e sai da frente, pô!
+55:74D6 [Tameo] {P}, eu e o Shiro vamos chamar o pessoal do clube, pô!
+55:7501 Até lá, aguenta firme! A Kumi pode estar em apuros, pô!

@@ -1,0 +1,165 @@
+{
+ "version": 1,
+ "tiles": {
+  "23ba40a9": {
+   "src": "icones.png",
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "e56e8407": {
+   "src": "icones.png",
+   "x": 64,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "4b532645": {
+   "src": "icones.png",
+   "x": 128,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "360a9665": {
+   "src": "icones.png",
+   "x": 192,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "582dd405": {
+   "src": "icones.png",
+   "x": 256,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "1da4e7c7": {
+   "src": "icones.png",
+   "x": 320,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "ffd0dea5": {
+   "src": "icones.png",
+   "x": 384,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "b4c6ce47": {
+   "src": "icones.png",
+   "x": 448,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "f649ad01": {
+   "src": "icones.png",
+   "x": 0,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "2c0dc361": {
+   "src": "icones.png",
+   "x": 64,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "dfec7f57": {
+   "src": "icones.png",
+   "x": 128,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "b9d53dc5": {
+   "src": "icones.png",
+   "x": 192,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "da6974f5": {
+   "src": "icones.png",
+   "x": 256,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "ef19fc9f": {
+   "src": "icones.png",
+   "x": 320,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "8c73617f": {
+   "src": "icones.png",
+   "x": 384,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "3a889e51": {
+   "src": "icones.png",
+   "x": 448,
+   "y": 64,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "6e6be1e9": {
+   "src": "icones.png",
+   "x": 0,
+   "y": 128,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "20d69c09": {
+   "src": "icones.png",
+   "x": 64,
+   "y": 128,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "f2a648e5": {
+   "src": "icones.png",
+   "x": 128,
+   "y": 128,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  },
+  "028c1f4d": {
+   "src": "icones.png",
+   "x": 192,
+   "y": 128,
+   "w": 64,
+   "h": 64,
+   "recolor": "mix"
+  }
+ }
+}

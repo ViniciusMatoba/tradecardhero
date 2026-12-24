@@ -1,0 +1,128 @@
+2D:68A6 Preciso colocar no computador o deck que ele vai usar. Qual é o deck?
+2D:68D0 {P} colocou no computador um deck igual ao seu.
+2D:68F8 [Takumi] Agora dá pra ajustar a inteligência do computador.
+2D:6922 Escolha a inteligência do computador.
+2D:6938        Normal/       Esperto/       Muito esperto
+2D:695B Você diz "sim", mas... Como vai batalhar com um deck incompleto? Complete direito.
+2D:699A Quer que eu monte pra você?//     Por favor/     Faço sozinho
+2D:69C6 Então vou montar aqui.
+2D:69D6 [Takumi] Hooo, o seu deck agora tem 20 cartas! Que ótimo.
+2D:69FA Ou seja, é com esse deck que você vai lutar neste torneio, né?
+2D:6A22 Ah, então foi por isso que você veio contar comigo? Que honra!
+2D:6A52 Então, que tal eu montar um deck equilibrado de 20 cartas? E depois...
+2D:6A5C Que tal um deck equilibrado de 20 cartas? E depois...
+2D:6A81 ...você põe as cartas que quer usar no lugar de outras, sem estragar o equilíbrio?
+2D:6AB4 Também pode ser. Vou ensinar o equilíbrio de um deck de 20 cartas, ouça bem.
+2D:6ACF Vou ensinar o equilíbrio, ouça bem.
+2D:6AE9 "10" monstros de Frente e "5" de Retaguarda é o ideal. E...
+2D:6B19 ...Cartas de Magia e Super Cartas, umas "5" no total, é um bom equilíbrio.
+2D:6B48 Deck de qual regra?//     Regra Sênior/     Regra Júnior
+2D:6B66      Regra Júnior
+2D:6B75 Deck de qual regra?/     Regra Pro/     Regra Sênior/     Regra Júnior
+2D:6B90      Regra Sênior/     Regra Júnior
+2D:6BAC Onde quer montar?
+2D:6BBA É pra montar aqui, certo?
+2D:6BCC Se puser Super Cartas, é melhor que elas e as de Magia somem umas "4".
+2D:6BDC É melhor que elas e as de Magia somem umas "4".
+2D:6C09 Qual você quer ver?/     {A}//       Tá bom assim
+2D:6C32 Qual você vai usar?/     {A}//       Tá bom assim
+2D:6C5C Vou colocar esse deck no computador.
+2D:6C64 Vou colocar no computador.
+2D:6C75 Ora, não vai usar Super Carta? Bom, vou conferir assim mesmo.
+2D:6CA7 É um deck pra qual Mestre?
+2D:6CBE   Deck do Mestre Branco/  Deck do Mestre Negro
+2D:6CCF   Deck do Mestre Negro
+2D:6CE1   Deck do Mestre Branco/  Deck do Mestre Negro/  Deck do Mestre Maravilha
+2D:6D15 Então vou montar um deck pro Mestre Branco.
+2D:6D3A Então vou montar um deck pro Mestre Negro.
+2D:6D5F Então vou montar um deck pro Mestre Maravilha.
+2D:6D84 Do jeito que está, talvez você não consiga aproveitar bem as Super Cartas.
+2D:6DDA Primeiro, tire do deck as Cartas de Magia desnecessárias.
+2D:6DFE Você pode ter a sua estratégia, não vou forçar, mas talvez valha ajustar mais um pouco.
+2D:6E70 É questão de gosto, mas Cartas de Magia de dano são bem úteis, viu.
+2D:6E9D Depende da estratégia, mas as Cartas de Magia de escudo são importantes.
+2D:6F02 [Takumi] Nossa, que emoção, hein, Sr. Kurama!
+2D:6F1D [Takumi] {P}, campeão mais uma vez! A sua força é pra valer!!
+2D:6F4C Mas o Shiro também é um duelista incrível. Vocês são ótimos rivais!
+2D:6F78 [Takumi] Não entendi bem, mas parece que a coisa é séria.
+2D:6F9D [Takumi] E então, com qual deck você vai?
+2D:6FB3      Deck do Toshio/     Deck {B}/     Sugestão do Takumi
+2D:6FE3 [Takumi] Pode ser este deck?//     Sim          Não
+2D:7006   Deck do Mestre Branco//  Deck do Mestre Maravilha
+2D:702B /  Deck do Mestre Negro/  Deck do Mestre Maravilha
+2D:7050 Me deram o cargo de consultor aqui do Centro... Eu sou mesmo um cara de sorte...
+2D:7086 Opa, tenho que trabalhar. Primeiro, dê uma olhada neste folheto.
+2D:70B4 Então, você veio tentar a batalha de teste.
+2D:70D7 Já vou avisando: na batalha de teste basta ganhar uma vez, mas não dou medalhas.
+2D:7110 Então vou explicar os 2 Mestres Mágicos.
+2D:7134 Você vai escolher qual Mestre quer usar, então ouça bem.
+2D:715F Há 2 tipos de Mestre Mágico: o "Branco" e o "Negro". Deixe eu explicar.
+2D:7196 O "Mestre Branco" usa magias (habilidades) que protegem os monstros.
+2D:71CD O "Mestre Negro" usa magias (habilidades) ofensivas.
+2D:71FD [Dr. Takumi] Os dois Mestres têm um golpe chamado "Ataque"...
+2D:7228 ...que faz um ataque de "2P" por "3" Pedras. Porém...
+2D:7250 ...não convém usar à toa. Cuide bem pra sobrar Pedras pras outras coisas.
+2D:7290 Além disso, tem uma coisa que só o Mestre Mágico pode usar nos monstros aliados...
+2D:72B7 É preciso cuidado ao usar o comando "Banir".
+2D:72E0 Não esqueça que usar isso tem uma "penalidade": o Mestre perde 1 de HP.
+2D:7318 E aí, qual vai ser? A minha sugestão? É o Branco, claro.
+2D:7342   Mestre Branco/  Mestre Negro/  Quero ver de novo
+2D:735C   Quero ver de novo
+2D:736D Ah, vai desafiar com o Mestre Branco.
+2D:738D Ah, vai desafiar com o Mestre Negro.
+2D:73AD Vamos começar. Na sala dos fundos, um duelista que você conhece bem está esperando.
+2D:73E0 Quanto ao deck, vocês vão usar o que nós preparamos pra cada Mestre.
+2D:7413 Então, boa sorte! Siga até a sala dos fundos.
+2D:7430 [Takumi] Que pena... Primeiro você precisa se acostumar com o Mestre Mágico.
+2D:745E E aí, vai tentar de novo?//     Sim          Não
+2D:7485 Então vai deixar pra depois.
+2D:749A Qual Mestre vai usar?//     Mestre Branco/     Mestre Negro
+2D:74C7 [Dr. Takumi] Conseguiu, {P}! Parabéns!
+2D:74E4 Agora você pode receber a Carta de Mestre {A}, mas...
+2D:750F Já que está aqui, que tal desafiar também o Mestre {B}?
+2D:7536 Nesta batalha de teste, a regra é que só podemos presentear um dos dois, mas...
+2D:756B ...pode vencer com os dois e depois escolher o Mestre que mais gostar.
+2D:759A E então? Pense bem e responda. Sem desafiar o Mestre {B}...
+2D:75CD Vai ficar com o "Mestre {A}"?//     Sim          Não
+2D:75F4 Certo, então agora é o desafio com o Mestre {A}. Boa sorte!
+2D:761C {P} conseguiu a "Carta de Mestre Branco"!
+2D:763A {P} conseguiu a "Carta de Mestre Negro"!
+2D:7658 Bom, {P}, você vai precisar de um deck pro Mestre Mágico.
+2D:7680 Fiquei de montar um deck Sênior de exemplo. Me mostre a sua coleção.
+2D:76B7 Hum, hum... Certo, vou começar.
+2D:76CA Pronto, acho que é isso. O deck Sênior está completo. Dê uma olhada.
+2D:76F8 Então, em que posso ajudar?
+2D:7736 [Dr. Takumi] Em que posso ajudar?
+2D:7749 [Dr. Takumi] Batalha de teste?//     Sim          Não
+2D:776D [Dr. Takumi] Finalmente conseguiu, hein. Parabéns, {P}!
+2D:7792 A regra Pro é divertida. Você vai curtir batalhas diferentes das de até agora!
+2D:77C2 Então, vou montar um deck de exemplo pra regra Pro.
+2D:77E6 Deck de qual Mestre?//     Mestre Branco/     Mestre Negro
+2D:7818 Pronto, acho que é isso. O deck Pro está completo. Dê uma olhada.
+2D:7828 O deck Pro está completo. Dê uma olhada.
+2D:7845 A propósito, {P}, a partir da regra Pro, o último golpe do Mestre Mágico...
+2D:7874 ...o "Criar Pedra", fica liberado. O que ele faz é o seguinte...
+2D:78A0 O "Criar Pedra" é perigoso: "tira 2 de HP do Mestre" e gera "1 Pedra".
+2D:78E0 É o último recurso, pra quando faltar Pedra e não tiver outro jeito.
+2D:7919 Entendeu? Quer que eu explique de novo?//     Sim          Não
+2D:7944 Agora vá. Chegou a hora de você dominar o Card Hero!
+2D:7970 [Takumi] Que pena... Primeiro você precisa se acostumar com o Mestre {A}.
+2D:799E Então vai ficar com o Mestre {A}?//     Sim          Não
+2D:79C7 Então o Mestre Mágico fica pra depois. Volte outra hora.
+2D:79F2 Mandou bem, {P}!
+2D:7A08 Bom, já está na hora de escolher qual Mestre vai ser. Pense bem.
+2D:7A2D Pense bem.
+2D:7A3C E aí, qual vai ser?//  Ficar com o Mestre Branco!/  Ficar com o Mestre Negro!
+2D:7A6D Bom, é só um exemplo, então ajuste do jeito que for melhor pra você.
+2D:7A9E Num deck de 30 cartas, são "15" de Frente, "8" de Retaguarda e...
+2D:7AC8 ...umas "7" de Magia e Super Cartas no total. Esse é um bom equilíbrio.
+2D:7AFB Mas o Mestre Negro também é atraente. O melhor é escolher pelo seu estilo de batalha.
+2D:7B33 Então, vamos escolher o Mestre Mágico que você vai desafiar.
+2D:7B4A Vamos escolher.
+2D:7B5A [Takumi] Ora, deu empate. Vamos de novo, com você ainda {A}.
+2D:7B84 Ora? {P}, faltam cartas. Assim não dá pra montar um deck...
+2D:7BB5 ... Acho que em algum lugar tinha umas cartas minhas sobrando...
+2D:7BDC Revira daqui, revira dali...
+2D:7BE4 Opa, achei! Vamos completar o que falta com estas. Então, lá vou eu...
+2D:7BF0 Vamos completar o que falta com estas. Lá vou eu...
+2D:7C17 [Takumi] Ora, ora, deu empate.

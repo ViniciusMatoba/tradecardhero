@@ -1,0 +1,145 @@
+# Lote B1, parte 2: falas de batalha (bancos 6B e 6C)
+6B:667F Se achar que dá pra decidir a partida, decida sem hesitar!
+6B:66A3 Se pensar "é a chance de usar uma Carta de Magia!", use e pronto!
+6B:66D7 Resolva a partida cedo! Se deixar passar a chance de ganhar...
+6B:66FE ...é comum perder de virada logo no turno seguinte do rival!
+6B:6726 Até o último instante, tudo pode acontecer... Essa é a graça deste jogo!
+6B:675F Num apuro, primeiro pense em derrubar o monstro rival com "3 de poder"...
+6B:6793 É muito importante dar um jeito de sobreviver até o próximo turno!
+6B:67C3 Olhe bem as "Cartas de Magia". Se alguma parecer útil, experimente!
+6B:67F1 Ainda não! Nada de desistir! Escape do apuro e me vença!
+6B:6818 Hmm, será que quem vai ganhar sou eu...?
+6B:6837 Preste atenção no que eu faço. E pense por que eu fiz assim, tá?
+6B:6863 Quando começarem a sobrar Pedras, tente usar uma "Carta de Magia".
+6B:686A Quando começarem a sobrar Pedras, tente usar uma "Carta de Magia".
+6B:688D É bom pensar bem antes de usar, mas se não tentar, nunca vai saber!
+6B:68B8 Primeiro você tem que se acostumar! Não ligue pros erros, teste de tudo ♡, {P}!
+6B:68ED Capriche também na "ordem dos ataques". Uma pequena diferença muda muito o resultado!
+6B:6928 Acabou o monte. Quem tem mais HP vence, então talvez seja melhor parar aqui.
+6B:6962 Vamos terminar, {P}?//     Sim          Não
+6B:6981 Não acha melhor a gente parar?//     Sim          Não
+6B:69A7 Eu acho que é melhor parar...
+6B:69D4 Hmm, será que o meu jeito de ensinar não foi bom...?
+6B:69F5 Ora, ora, ganhei de novo...
+6B:69F8 Ora, ora, ganhei de novo...
+6B:6A0E Conseguiu, a vitória é sua!!
+6B:6A25 Que pena, faltou só um pouquinho pra você ganhar...
+6B:6A45 Falta pouco, {P}. Na próxima você ganha, com certeza!
+6B:6A68 Você não desistiu e se esforçou! Incrível ♡
+6B:6A85 ...
+6B:6A89 Xiii, deu empate...
+6B:6AB7 Vamos fazer uma boa batalha!
+6B:6AC7 Agora é a minha vez!
+6B:6AD6 Hmm, o que eu faço...
+6B:6B05 Muito bem, tenho que caprichar!
+6B:6B15 Muito bem, é a minha vez.
+6B:6B24 Uso isto agora ou não...? Que dúvida.
+6B:6B5C Essa batalha eu não entrego!
+6B:6B7D Batalha final sempre dá um nervoso...
+6B:6B9B Eu tô na frente!
+6B:6BA9 Você tá na frente.
+6B:6BB7 Uau, que apuro!
+6B:6BC4 Isso, falta só um pouquinho!
+6B:6BDA O monte acabou. Quem tem mais HP vence, então talvez seja melhor parar aqui.
+6B:6C86 Primeira vitória.
+6B:6C95 Eba, ganhei!
+6B:6CA5 Aii, perdi!
+6B:6CB4 Ahh... perdi.
+6B:6CC4 Que sorte! Essa foi por pouco!
+6B:6CDB Ai, que nervoso! Ainda bem que ganhei!
+6B:6CF3 Perdi por pouquinho.
+6B:6CF6 Perdi por pouquinho.
+6B:6D07 Você se esforçou. Muito bem, {P}, a vitória é sua!
+6B:6D2D Oba, lucrei 1 medalha!
+6B:6D44 Ué? Deu empate...
+6B:6D79 Primeiro tenho que buscar uma vitória!
+6B:6DA3 Desta vez, tô meio que de olho no título ♡
+6B:6DBF Vamos tomar cuidado com erros bobos, nós dois ♡
+6B:6DFF Vamos pra 2ª partida. Tenho que ir com calma!
+6B:6E37 Torneio é bem diferente do dia a dia, né?
+6B:6E5D Hmm... Será que ainda é cedo pra usar isto...?
+6B:6E99 É a batalha final. Preciso aguentar a pressão ♡
+6B:6ED2 Essa batalha decide tudo... Vou dar o meu melhor!
+6B:6EF2 Agora vou mostrar o brio de uma veterana!
+6B:6EF5 Agora vou mostrar o brio de uma veterana!
+6B:6F1E Oba! Uma vitória pra começar.
+6B:6F31 Que alegria! Passei da 1ª rodada!!
+6B:6F48 Hmm, perdi...
+6B:6F57 Ahh, acabou logo na 1ª rodada... Que pena...
+6B:6F75 Ufa, essa foi por pouco. A primeira vitória é minha!
+6B:6F92 Cheguei tão perto... Na próxima vou tomar cuidado.
+6B:6F95 Cheguei tão perto... Na próxima vou tomar cuidado.
+6B:6FD3 Fico até sem jeito... Bom, vou aceitar ♡
+6B:6FED Empate... Tava indo tão bem, que peninha. Vamos de novo.
+6B:7034 Então, com licença, já vou!
+6B:703F Lá vou eu!
+6B:704E Esse clima da regra Júnior dá uma saudade, né? ♡
+6B:708E Vamos pra 2ª partida. Não vou perder!
+6B:70B7 Se eu jogo achando que tô com o Mestre Mágico, acabo errando.
+6B:7104 Batalha final sempre me deixa nervosa... Você nem tanto, né?
+6B:7157 Qual será a melhor hora de usar isto...?
+6B:7175 Tenho que manter essa vantagem ♡
+6B:7189 Deixar essa vantagem assim é meio perigoso...
+6B:71AB Ai, a coisa tá feia... Será que dá um jeito com isto e isto...?
+6B:71CC Aqui não posso bobear, principalmente com você, {P}.
+6B:71FB Sem o Ataque do Mestre, será que não dá pra derrubar? Uma Super Carta...
+6B:72CE Oba! Eu ganhei ♡
+6B:72E4 Que alegria! Ganhar de você, {P}, me dá tanta confiança ♡
+6B:7308 Ah, que pena... Mas na próxima eu capricho!
+6B:7322 Perdi... Você continua afiado, hein, {P} ♡
+6B:7344 Foi arriscado, mas ganhei!
+6B:7359 Ufa, essa foi por pouco... Que bom que consegui ganhar!
+6B:7375 Criei um pouco de esperança, mas fui ingênua...
+6B:738E Tava tão bom... Faltou só um passo. Que raiva...
+6B:73B5 Então vou aceitar, muito obrigada.
+6B:73D0 Empate... É melhor que perder, né ♡
+6B:741D Fiquei na dúvida sobre qual Mestre usar, mas acabei indo de Negro ♡
+6B:7494 Tenho esta e aquela... Acho que tá ficando bom ♡
+6B:74D0 Ai, não! Se eu perder agora, acabou.
+6B:75AB Uma Super Carta, é... Você criou ela direitinho...
+6B:7675 ! Derrotei você, {P}! Esse ponto vale ouro!
+6B:769B Que alegria! Ganhar de você, {P}, me dá tanta confiança ♡
+6B:76BE Ahh, não deu... Que pena...
+6B:76D2 Ah, que pena... Não consegui ganhar ponto...
+6B:76EC Foi arriscado, mas ganhei! Esse ponto foi pura sorte!
+6B:7712 Que emoção! Ainda ganhei ponto, tô muito feliz ♡
+6B:777A Então vou aceitar, muito obrigada.
+6B:77B4 Hein? Vai desistir? Então tem que me pagar 1 medalha!
+6B:77B9 Hein? Vai desistir? Então tem que me pagar 1 medalha!
+6B:77E2 A regra é essa... Vai desistir mesmo assim?//     Sim          Não
+6B:7809 Ué? Você não tem nenhuma medalha. Não dá pra desistir.
+6B:7831 Isso, nada de desistir, ainda pode rolar uma baita virada!
+6B:7859 Não pode desistir assim fácil! Tem que ir até o fim ♡
+6B:78A0 Com licença, já vou indo.
+6B:78B1 Muito prazer em jogar.
+6B:78C2 Card Hero é um jogo muito divertido, não acha?
+6B:78FA Conto com você na 2ª partida também.
+6B:7928 Meu irmão é meio brutamontes às vezes, mas comigo ele é gentil.
+6B:797A Uma batalha final com você, {P}... Eu sou demais, né?!
+6B:79C9 Quero muito vencer esta batalha... É assim que me sinto, sinceramente.
+6B:79F9 Por enquanto, eu estou na frente.
+6B:79FC Por enquanto, eu estou na frente.
+6B:7A10 Você está na frente, {P}.
+6B:7A2A Hmm, que complicado...
+6B:7A3D Meu irmão disse: "o {P} num apuro é que é perigoso, pô!"
+6B:7A6D Ai, uma Super Carta! E agora...?
+6B:7A89 O monte acabou. Quem tem mais HP vence, então é melhor parar a batalha aqui.
+6B:7AC3 Que tal encerrar?//     Sim          Não
+6B:7ADD Não é melhor pararmos?//     Sim          Não
+6B:7AFE Meu irmão falou que você é um pouquinho teimoso, {P}.
+6B:7B45 Oba! Ganhei, que alegria ♡
+6B:7B5B Mentira?! Eu ganhei...? Não acredito, mas... estou muito feliz!
+6B:7B8A Você é forte mesmo, {P}! Igual falam por aí.
+6B:7BAA Fazer o quê... Mas é uma peninha.
+6B:7BC3 Oba, ganhei! Ainda bem que não desisti até o fim.
+6B:7BEB Eu já tinha quase desistido, por isso... fico ainda mais feliz!
+6B:7C0F Meu irmão disse que você, {P}, nunca desiste no meio do caminho!
+6B:7C43 Você é forte porque não perde a esperança, {P}. Vou seguir o exemplo!
+6B:7C72 Muito obrigada! Será que eu guardo sem usar? De lembrança...
+6B:7C9C Ora, ora, deu empate.
+6B:7CBE Hã? Desistir...? Isso nem combina com você, {P}... E custa 1 medalha...
+6B:7CF1 Vai desistir mesmo?//     Sim          Não
+6B:7D12 Ah, {P}, você não tem medalha. Não dá pra desistir.
+6B:7D3D Que bom que mudou de ideia! Vamos continuar!
+6C:401F Aprenda as manhas comigo, que domino o Mestre Branco como ninguém, {P}!
+6C:406B Veja como eu batalho e roube o jeito de usar o Mestre Negro, {P}!

@@ -1,0 +1,28 @@
+# Regras explicadas pelo vovo (banco 4F) e uma fala solta (61)
+4F:4879 Subir de nível, Foco,/mover, monstros,/Cartas de Magia/e dicas de batalha!
+4F:494F É bom você conferir antes.
+4F:4962 Ao subir de nível, o monstro recupera todo o HP! Ataque na ordem certa pra um quase caindo subir de nível!
+4F:49E9 Se um monstro que vai até o nível 3, como a Rouge, derrubar um nível 2, pula de 1 pra 3! Custa 2 Pedras!
+4F:4A70 Quem passa o turno sem agir concentra o Foco: fica alerta e resistente, levando 1P a menos de dano.
+4F:4AEF O efeito acaba ao levar um ataque e não reduz Ataque de Dano. O Foco também aumenta o poder de ataque!
+4F:4B62 A trombada do Manatot valeu 3P, lembra? Se o monstro tem 2 ataques, como o Beyond, só o de cima fica forte.
+4F:4BED O Foco vale só 1 vez, ao levar ou dar ataque. E quem se concentrou e se move perde o Foco.
+4F:4C77 Monstros podem se mover, sabe? Já notou que dá pra trocar de lugar dois que ainda não agiram?
+4F:4CD5 Mover bem importa muito. Tire da frente um aliado quase caindo pro inimigo não subir de nível.
+4F:4D61 Há monstros de Frente e de Retaguarda. Os de trás têm pouco HP: chamar na frente é perigoso.
+4F:4DB5 Os da Frente também variam de HP. Ponha no deck os de mais HP, senão viram presa pro inimigo subir de nível.
+4F:4E2B Você vai ganhar monstros com várias técnicas. Usar bem é a chave da vitória. Estude cada carta!
+4F:4EB5 Se o rival usar um monstro novo, observe bem! Vai servir quando ele for seu. Repare como o outro luta.
+4F:4F42 Em Magia, entenda quando o efeito age e quanto dura. Umas agem na hora; outras, no turno do rival.
+4F:4FCC Magia gasta Pedras. Erro de novato: fortalecer um monstro, ficar sem Pedra pra atacar e desperdiçar.
+4F:506A (Dica 1!) Antes de agir, imagine o resultado! Quem só olha o que está na frente acaba errando.
+4F:50F6 (Dica 2!) Lute pra subir de nível! Às vezes vale até gastar magia, como o Trovão, pra isso!
+4F:5158 Suba de nível, não deixe o rival subir e derrube quem subiu. Ele fará igual! Aí começa o jogo!
+4F:5251 seria um desperdício!
+4F:5261 (Dica 4!) O que aperta você aperta o outro! Lembre o que te complicou e faça igual. Perder ensina!
+4F:5362 se conseguir achar...
+4F:5372 Ainda dá pra vencer! Não desista: cada apuro vencido te fortalece. Mas o melhor é nem se apertar!
+4F:53F7        (Dica 6!)/Use bem o Foco! Pense nele como +1 de HP por um tempo. Pra um monstro sobreviver...
+4F:547C às vezes vale desistir do ataque e só concentrar. Agir só porque dá pra agir muitas vezes decide a partida!
+4F:5693 Acontece muito de perder.
+61:54B8 /...era isso, né......

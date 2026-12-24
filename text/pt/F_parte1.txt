@@ -1,0 +1,64 @@
+# Textos fixos: menus, confirmacoes, centro de batalha, troca, lugares, escolha de regra
+# (os registros colados de 02: sao detectados em pedacos por text/telas.txt)
+02:4062 Embaralhar?/     Sim        Não/Escolha 2 cartas
+02:4081 Confirma? Quantas Pedras?/Subir de nível? Parar?/Vai perder a batalha!/Fim de turno. Fim.
+02:4104 Fim da batalha/Decisão por HP
+10:6001 Ocorreu o erro 000.
+11:68D9 (As batalhas no Centro)//Nas batalhas normais,/quem vence 2 partidas
+11:6908 leva a vitória.
+11:696F (Sobre as medalhas...)//O Final Normal (vencer do/jeito comum) vale
+11:699A "3 medalhas".
+11:6A12 (Sobre o bônus de classe...)//Nas classes Sênior e Pro,/quem "vencer 2 partidas"
+11:6A43 ganha o "bônus de classe".
+11:6ABE (Informações...)//Neste Centro de Batalha, às/quartas e sextas, temos
+11:6AED "Batalhas-Evento" com a/"Regra Profissional".
+11:6B1E Duelistas da classe Pro,
+11:6B2D venham participar!
+13:4E35 Regra Júnior   520
+13:4E5C Qual você quer?
+13:4E6E Escolha a regra.
+13:4E91 Batalha com esta regra.
+13:4EB3 Vamos ao joquempô!
+13:4EE8 Deck "{B}"///     Batalhar     Trocar
+13:4F0B Quer ajustar/o deck?//    Sim          Não
+13:4F2F No joquempô, decidam
+13:4F40 quem começa e quem
+13:4F51 joga depois.
+13:4F87 Você começa.
+13:4F99 Você joga depois.
+13:4FBD Deu empate.
+13:4FCE Joguem joquempô
+13:4FDF mais uma vez.
+13:5002 Continuar batalhando?
+13:5025      Sim         Não
+13:5037 A carta a trocar:
+13:5099 A "aaaaaaa" do outro
+13:50DE A sua "aaaaaaa"
+13:5123 O outro: "aaaaaaa"
+13:5134 Fazer a troca?
+13:5168 Trocando...
+13:51AD Sua "aaaaaaa" e
+13:51BE a "bbbbbbb" do outro:
+13:51CF troca concluída!
+13:51EE A troca
+13:51FF não foi feita...
+13:5628 Casa da Kumi
+13:5631 Maruhigeya
+13:563A Casa do Takumi
+13:564C Centro de Batalha
+13:565E Casa do Shiro
+13:69AC ienes eu fico com elas.
+13:6A5B No deck elas são
+13:6A63 algumas, que estão
+14:42A6 Quer suspender o jogo?
+14:42B5      Sim          Não
+14:436C .../Regra Sênior/Regra Júnior
+14:4372 /Regra Sênior/Regra Júnior
+14:4386 Regra Pro/Regra Sênior/Regra Júnior
+14:4489 Deck
+14:4498 Coleção
+14:44A7 Informações
+30:60CB Agora, {P}, estes são os 3/duelistas que podem/enfrentar você.
+30:60F6 Escolha o seu adversário.
+30:6109 Deseja batalhar?///    Sim          Não
+7E:46F9 [Mimi] Boa sorte, viu?

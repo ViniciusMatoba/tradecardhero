@@ -1,0 +1,101 @@
+# W4 parte 4: Kinoshita, Tameko, Masuyo, Uzumasa, Ami (banco 59)
+59:4387 [Kinoshita] E aí, garotão! O tio aqui é o Kinoshita. Muito prazeeeer, ha, ha, ha!
+59:43B6 [Kinoshita] E aí, garotão. De novo por aqui? Caqui! Brincadeirinha!
+59:43E1 Já está com o deck decki-dido? Na, ha, ha! Vamos começar?
+59:4408 Vai usar o deck "{B}"?///    Sim         Trocar
+59:4433 Vai ajustar o deck?///    Sim          Não
+59:4457 É joquempôôô!
+59:446D PÔÔÔ!
+59:4474 Empaaaate!
+59:44C2 Vou começar, hein!
+59:4512 O tio ficou su-per cho-ca-do! Que bode! Hã, essa gíria é velha...? J-jura?!
+59:454E Iupiii! Vitória do tio! Tô me sentindo dez! Ou seis, num dado!
+59:4571 Sabe, o tio queria trocar "{A}"/por "{B}",/viu?
+59:45A4 {P}, você tem, né:/"{A}": {A}/"{B}": {B}
+59:45D7 Quer ver melhor "{A}"?///    Sim          Não
+59:4600 Troca o seu "{B}"/pela minha "{A}",/por fa-vor-ca?/    Sim          Não
+59:465F Não rolou a troca! Chocante, picante, elefaaante!
+59:4689 Então tchau! Valeu, Trovão! Ha, ha, ha!//Você não é de rir, né...?
+59:46BA Completou?! Um pudim completo é um com-PUDIM-to! Hum, essa piada foi forçada...
+59:4A7F [Tameko] Muito prazer, sou Tameko. Obrigada por cuidar do meu irmão.
+59:4AA9 [Tameko] Boa tarde! Nos encontramos de novo, {P}!
+59:4ACC Então, vamos começar?
+59:4AE2 Vai usar o deck "{B}"?///    Sim         Trocar
+59:4B0D Vai ajustar o deck?///    Sim          Não
+59:4B31 Começa pelo joquempô, né.
+59:4B4D Deu empate, hein.
+59:4B7C Agora a batalha é com a ordem invertida, né.
+59:4B9E Vamos, vamos começar!
+59:4BAC Ficou uma vitória pra cada. Vamos desempatar.
+59:4BCF Deu empate, né. Vamos de novo, com o seu {A} como estava.
+59:4BFA Você é o duelista que dizem, {P}! Eu também preciso me esforçar!
+59:4C27 Fiquei muito feliz de vencer você, {P}! Deu até um orgulhinho♡
+59:4C51 Sabe, estou pensando em trocar "{A}"/por "{B}".
+59:4C5C Penso em trocar "{A}"/por "{B}".
+59:4C79 Estou pensando em trocar.
+59:4C8A {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+59:4CC3 Quer ver melhor "{A}"?///    Sim          Não
+59:4CEB Troca o seu "{B}"/pela minha "{A}"?//    Sim          Não
+59:4D4A Se mudar de ideia, troque comigo da próxima vez, tá♡ {P}!
+59:4D79 Muito obrigada! Mesmo na Classe Pro, venha à Sênior às vezes, {P}♡
+59:4DB2 Uau! Completou a coleção?! Que incrível! Meu irmão vai morrer de inveja...
+59:516E [Masuyo] Boa tarde... Sou Noroi Masuyo... É meu nome de verdade... Hu, hu, hu...
+59:5197 [Masuyo] Nos vimos de novo... Hu, hu...
+59:51AE Vamos começar...
+59:51B9 Vai usar o deck "{B}"...///    Sim...     Trocar...
+59:51E5 Vai ajustar o deck...///    Sim...      Não...
+59:51F0 Vai ajustar...//    Sim...      Não...
+59:520B Joquempô, né...
+59:521F Pô...
+59:5224 Empate...
+59:524D Hu, hu, hu... Vamos inverter a ordem de quem começa...
+59:5277 Uma vitória pra cada... Hu, hu, hu, desempate...
+59:528F Empate... De novo, com o seu {A} como estava... Hu, hu...
+59:52B3 Você me venceu... Hu, hu, hu, meus parabéns...
+59:52D3 Vitória...  minha... Hu, hu...
+59:52E6 Eu quero... trocar "{A}"/por "{B}"...
+59:5314 {P}, eu sei que tem:/"{A}": {A}/"{B}": {B}
+59:5350 Vai ver melhor "{A}"...///    Sim...      Não...
+59:5378 Quero trocar... minha "{A}"/pelo seu "{B}"...//   Sim...     Não quero...
+59:53DA Você... não quis trocar... Nunca vou esquecer... Hu, hu, hu... hu...
+59:5405 {P}...//...Não, não é nada... Hu, hu, hu...
+59:5428 Coleção completa... Hu, hu... Completa com as minhas cartas... Hu, hu, hu, hu...
+59:57DD [Uzumasa] Por estar ensaiando um papel, perdoai-me por me apresentar nestes trajes.
+59:580C [Uzumasa] É uma honra encontrar-vos tantas vezes.
+59:582B Vamos, preparai-vos.
+59:583B Usareis o deck "{B}"?///    Sim         Trocar
+59:5865 Pretendeis ajustar o deck?///   Farei       Não farei
+59:587C /   Farei       Não farei
+59:588E Então vamos ao joquempô.
+59:58AF Ora essa! Um empate!
+59:58DC Agora duelaremos com a ordem invertida.
+59:5905 Então, vamos à luta.
+59:5911 Eis uma vitória para cada lado. Precisamos desempatar.
+59:5941 Empatamos. Recomecemos, com o vosso {A} como estava.
+59:595C Recomecemos.
+59:596A Esplêndido, nobre {P}! Vejo que sois um duelista de grande habilidade.
+59:5998 A vitória é deste samurai.
+59:59A8 Este samurai deseja trocar "{A}"/por "{B}".
+59:59D7 Nobre {P}, possuís:/"{A}": {A}/"{B}": {B}
+59:5A0D Quereis ver bem "{A}"?///    Sim          Não
+59:5A37 Trocaríeis o vosso "{B}"/por minha "{A}"?//   Aceito       Recuso
+59:5A99 Não vos preocupeis, nobre {P}.
+59:5AB0 Nobre {P}, rogo por um novo duelo. Agora, com vossa licença!
+59:5ADC O quê?! Completastes a coleção! Meus parabéns, nobre {P}!!
+59:5E8F [Ami] Ah! {P}, é a primeira vez que a gente se vê na Classe Sênior♡
+59:5EB4 [Ami] {P}, a gente se viu de novo♡
+59:5ECC Então, vamos começar?
+59:5EDD Vai usar o deck "{B}"?///    Sim         Trocar
+59:5F08 Não vai ajustar o deck?///   Ajustar       Não
+59:5F2D Então, joquempô♡
+59:5F49 Ué, deu empate.
+59:5F98 Então, vamos começar♡
+59:5FEA Você é forte mesmo, {P}!
+59:6003 Eba, ganhei do {P}! Que alegriiiia♡
+59:6022 {P}, eu estou pensando em trocar "{A}"/por "{B}".
+59:605D {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+59:60BA Não quer trocar o seu "{B}"/pela minha "{A}"?//   Trocar     Não trocar
+59:611B Não dá pra trocar... Bom, fazer o quê!
+59:6135 {P}, vamos batalhar de novo! Um dia quero te enfrentar na regra Pro♡
+59:616F Ah! {P}, você completou a coleção?! Que legal♡ Parabéns!!
+59:617B Completou?! Que legal♡ Parabéns!!

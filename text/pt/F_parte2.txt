@@ -1,0 +1,50 @@
+# Perfis dos duelistas (banco 30)
+30:6493 Chega a ser comovente.
+30:64E1 Um duelista sinistro e misterioso.
+30:653F Yuichi, um duelista Júnior talentoso apesar de ser o mais novo. Seu estilo é o assunto do momento.
+30:65CC Vou encantar os duelistas ♡
+30:65DD Komai brilha como duelista Branco na classe Sênior, e também disputa com sua experiência na regra Júnior.
+30:665A Por algum motivo, não fala.
+30:6668 Shiro, famoso duelista Pro Branco. Mudar de jeito na regra Júnior parece ser efeito colateral.
+30:66B1 Sugiyama também brilha como duelista Pro Negro. Seu estilo ousado vai arrasar aqui em qualquer classe.
+30:66FA Ami, também duelista Negra Sênior. Parece que se inscreveu na Júnior para cuidar do primo Yuichi.
+30:67D8 Tameko, irmã do excêntrico Tameo. Uma duelista Branca recatada, um tipo raro hoje em dia.
+30:68B4 Mas será que pode ficar brincando?
+30:68C5 Ami, duelista Negra que já ensinou {P} a batalhar. Por que alguém tão gentil usa o Mestre Negro?
+30:694F Foi até apresentado em congresso.
+30:6A43 Shiro, o duelista sério que já deu trabalho a {P}. A imprensa quer ver como ele usa o Mestre Branco.
+30:6A93 Erika, duelista Branca, dondoca que sempre atrapalha o mordomo Genzo. Quer se enrolar também?
+30:6B1F Batalho com o Mestre Branco.
+30:6BD2 Kumi, duelista Negra de esforço e raça. Seu jeito único vai nos divertir muito aqui também.
+30:6CA8 Não faz sentido numa batalha?
+30:6D05 Zadai, duelista Negro famoso pelo pessimismo. Ouviu "divirta-se mais" e ficou ainda mais pessimista...
+30:6D52 Este é "Tameo do Takokke", um duelista Júnior do tipo bem fácil de entender.
+30:6D88 Este é "Totoride Dajo", um duelista Júnior meio difícil de entender.
+30:6DBE Esta é "Mariko Poética", duelista Júnior que vive fora da realidade.
+30:6DF7 Este é "Yuichi Animado", um duelista Júnior bem novinho.
+30:6E2A Esta é "Noriko Charme", duelista Júnior do tipo irmã mais velha e linda.
+30:6E61 Este é "Komai Júnior", duelista Júnior que também atua em outra classe.
+30:6E9C Este é "Narcy Pelado", um duelista Júnior esquisito que dizem batalhar sem roupa.
+30:6EDB Este é "Shiro Júnior", um duelista Júnior com ar de dupla personalidade.
+30:6F13 Este é "Sugiyama Júnior", duelista Júnior que também atua em outra classe.
+30:6F4F Esta é "Ami Júnior♡", duelista Júnior que também atua em outra classe.
+30:6F8A Este é "Komai Fênix", um duelista Branco que busca a volta por cima.
+30:6FC4 Este é "Chefe Kinoshita", um duelista Branco da gerência média.
+30:6FFA Esta é "Senhorita Tameko", uma recatada duelista Branca.
+30:7031 Esta é "Masuyo Maldita", uma duelista Branca de ar sombrio.
+30:7063 Este é "Eiji Uzumasa", ator de novela de samurai e duelista Branco.
+30:7096 Esta é "Ami Estilosa", uma duelista Negra do tipo que cuida de todos.
+30:70CE Esta é "Macaca Jenny", um animal esperto e duelista Negra.
+30:7101 Este é "Daisuke Esportista", um duelista Negro estranhamente radiante.
+30:7135 Estes são "Lucky's Comédia", uma dupla de humoristas tagarelas e duelistas Negros.
+30:716C Este é "Idegawa Sabichão", um duelista Negro educado até demais.
+30:71A3 Este é "Shiro Lógico", um duelista Branco do tipo filhinho de papai.
+30:71D7 Esta é "Princesa Erika", uma dondoca metida e duelista Branca.
+30:720E Este é "Kenishiki Sumô", um lutador de sumô famoso e duelista Branco.
+30:7240 Este é "Bobokov Duelista", um russo fã do Japão e duelista Branco.
+30:7279 Esta é "Tia de Osaka", uma duelista Branca bem caseira.
+30:72B1 Esta é "Kumi da Fazenda", uma ativa duelista Negra.
+30:72E6 Este é "Sugiyama Trovão", um duelista Negro bem machão.
+30:731F Este é "Toshio Fortão", um duelista Negro que confia na própria força.
+30:7359 Este é "Tame Agressivo", um idoso cheio de saúde e duelista Negro.
+30:738F Este é "Zadai Negativo", um duelista Negro que pensa sempre no pior.

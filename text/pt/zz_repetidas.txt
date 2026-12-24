@@ -1,0 +1,1515 @@
+# Gerado por tools/lotes.py repetidas: mesmo japones de uma caixa ja traduzida. Nao editar.
+17:5BB5 [Kurama] ...
+17:7659 Kurama
+17:786D Robô Kurama
+17:78A4 Robô Kurama
+17:78BE Robô Kurama
+17:78DC Robô Kurama
+17:7901 Robô Kurama
+17:791D Robô Kurama
+17:7941 Robô Kurama
+18:4FB1 Vou decidir isso na batalha!
+18:5D58 Pô!
+18:5D5D {P} começa.
+18:5D6D {P} joga/em segundo.
+18:6C9A Deck "{B}"//     Usar         Trocar
+18:6CBD Quer ajustar o deck?//     Sim          Não
+18:7AD7 Pô!
+19:654D Pô!
+19:6552 {P} começa.
+19:6562 {P} joga/em segundo.
+19:742D Joquempô...
+19:7435 Pô!
+19:743A {P} começa.
+19:744A {P} joga/em segundo.
+1A:47B7 Joquempô...
+1A:47BF Pô!
+1A:47C4 {P} começa.
+1A:47D4 {P} joga/em segundo.
+1A:4DBA (Como trocar cartas)
+1A:50C8 [Ami] ? Será que quebrou?
+1A:5EB7 Joquempô...
+1A:5EBF Pô!
+1A:5EC4 {P} começa.
+1A:5ED4 {P} joga/em segundo.
+1A:5EEC Da próxima, eu não perco, viu!
+1A:5F68 Vamos decidir quem começa.
+1A:60AF Vai ajustar o deck?//     Sim          Não
+1A:6777 Então até depois.
+1A:679A Joquempô...
+1A:67A2 Pô!
+1A:67A7 {P} começa.
+1A:67B7 {P} joga/em segundo.
+1A:67D7 Da próxima, eu não perco, viu!
+1A:67E8 Até outra hora.
+1A:760D Joquempô...
+1A:7615 Pô!
+1A:7628 {P} começa.
+1A:7638 {P} joga/em segundo.
+1A:7A7A Pô!
+1A:7A7F {P} começa.
+1A:7A8F {P} joga/em segundo.
+1A:7CCD Bom, é só um exemplo, então ajuste do jeito que for melhor pra você.
+2D:673A Jooo-queeem...
+2D:6745 Pô!
+2D:6B9D      Regra Júnior
+2D:6DAF Do jeito que está, talvez você não consiga aproveitar bem as Super Cartas.
+2D:6E37 Você pode ter a sua estratégia, não vou forçar, mas talvez valha ajustar mais um pouco.
+2D:770A      Veja meu deck/     Monte um deck//     Nada, não
+2D:79FD {P}!
+54:62C2 [Mãe] Você anda indo à casa do Kurama, né? O vovô me contou.
+54:7748 Deck "{B}"//     Usar         Trocar
+54:776B Quer ajustar o deck?//     Sim          Não
+55:4874 {P} começa.
+55:4884 {P} joga/em segundo.
+55:4CBB Deck "{B}"//     Usar         Trocar
+55:4CDE Quer ajustar o deck?//     Sim          Não
+55:4CF0      Sim          Não
+55:5720 Deck "{B}"//     Usar         Trocar
+55:5743 Quer ajustar o deck?//     Sim          Não
+55:6C22 Joquempô...
+55:6C2F {P} começa.
+55:6C3F {P} joga/em segundo.
+55:6C68      Sim          Depois
+55:6CA9 Joquempô...
+55:6CB8 {P} começa.
+55:6CC8 {P} joga/em segundo.
+55:7C09 Joquempô...
+55:7C11 Pô!
+55:7C25 {P} começa.
+55:7C35 {P} joga/em segundo.
+56:455C Joquempô...
+56:4564 Pô!
+56:4593 {P} começa.
+56:45A3 {P} joga/em segundo.
+56:4D84 Joquempô...
+56:4D8C Pô!
+56:4D9B {P} começa.
+56:4DAB {P} joga/em segundo.
+56:4F5E {P} conseguiu "{A}" na troca!
+56:5581 Joquempô...
+56:5589 Pô!
+56:559D {P} começa.
+56:55AD {P} joga/em segundo.
+56:574D {P} conseguiu "{A}" na troca!
+56:5D47 {P} começa.
+56:5D57 {P} joga/em segundo.
+56:5EED {P} conseguiu "{A}" na troca!
+56:64F2 Joquempô...
+56:64FA Pô!
+56:6509 {P} começa.
+56:6519 {P} joga/em segundo.
+56:66A3 {P} conseguiu "{A}" na troca!
+56:6C8A Joquempô...
+56:6C92 Pô!
+56:6CA0 {P} começa.
+56:6CB0 {P} joga/em segundo.
+56:6E3E {P} conseguiu "{A}" na troca!
+56:745F Joquempô...
+56:7467 Pô!
+56:7475 {P} começa.
+56:7485 {P} joga/em segundo.
+56:75A8 Quer ver "{A}" direito?//     Sim          Não
+56:760C {P} conseguiu "{A}" na troca!
+56:7C0C Joquempô...
+56:7C14 Pô!
+56:7C23 {P} começa.
+56:7C33 {P} joga/em segundo.
+56:7DCB {P} conseguiu "{A}" na troca!
+58:4BDD Joquempô...
+58:4BE5 Pô!
+58:4BF8 {P} começa.
+58:4C08 {P} joga/em segundo.
+58:530D Deck "{B}"//     Usar         Trocar
+58:5330 Quer ajustar o deck?//     Sim          Não
+58:5443 /     Sim          Depois
+58:5A4E Joquempô...
+58:5A56 ...Pô, pô!
+58:5A5D Empatou, pô!
+58:5A67 {P} começa.
+58:5A77 {P} joga/em segundo.
+58:5A87 Agora é batalha trocando quem começa, pô!
+58:5C06 {P} conseguiu "{A}" na troca!
+58:6085 /     Sim          Trocar
+58:60CC Joquempô...
+58:60E6 {P} começa.
+58:60F6 {P} joga/em segundo.
+58:6298 {P} conseguiu "{A}" na troca!
+58:6788 Joquempô...
+58:6790 Pô!
+58:6919 Quer ver "{A}" melhor?//     Sim          Não
+58:6E1D Vai usar o deck "{B}"?///    Sim         Trocar
+58:6E45 Vai ajustar o deck?///    Sim          Não
+58:6E76 Joquempô...
+58:6E7E Pô!
+58:6E92 {P} começa.
+58:6EA2 {P} joga/em segundo.
+58:6FD0 Quer ver "{A}" melhor?//     Sim          Não
+58:7031 {P} conseguiu "{A}" na troca!
+58:750F Joquempô...
+58:7524 {P} começa.
+58:7534 {P} joga/em segundo.
+58:76C3 {P} conseguiu "{A}" na troca!
+58:7B2E Vai usar o deck "{B}"?///    Sim         Trocar
+58:7B85 Joquempô...
+58:7B8D Pô!
+58:7B9F {P} começa.
+58:7BAF {P} joga/em segundo.
+58:7BBF Agora é a batalha trocando quem começa, né.
+58:7CE4 Quer ver "{A}" direito?//     Sim          Não
+58:7D49 {P} conseguiu "{A}" na troca!
+59:4465 Joquempô...
+59:4490 {P} joga/em segundo.
+59:463D {P} conseguiu "{A}" na troca!
+59:4B40 Joquempô...
+59:4B48 Pô!
+59:4B5C {P} começa.
+59:4B6C {P} joga/em segundo.
+59:4D28 {P} conseguiu "{A}" na troca!
+59:5217 Joquempô...
+59:522D {P} começa.
+59:523D {P} joga/em segundo.
+59:526C Vamos começar...
+59:53B8 {P} conseguiu "{A}" na troca!
+59:58A2 Joquempô...
+59:58AA Pô!
+59:58BC {P} começa.
+59:58CC {P} joga/em segundo.
+59:5A77 {P} conseguiu "{A}" na troca!
+59:5F3C Joquempô...
+59:5F44 Pô!
+59:5F65 {P} joga/em segundo.
+59:6094 Quer ver "{A}" melhor?//     Sim          Não
+59:60F9 {P} conseguiu "{A}" na troca!
+59:65A7 Deck "{B}"//     Usar         Trocar
+59:6604 Joquempô...
+59:6612 Deu empate, hein.
+59:6621 {P} começa.
+59:6631 {P} joga/em segundo.
+59:6833 {P} conseguiu "{A}" na troca!
+59:6D4B Pô!
+59:6D6C {P} joga/em segundo.
+59:6F2E {P} conseguiu "{A}" na troca!
+59:745D Joquempô...
+59:7465 Pô!
+59:7473 {P} começa.
+59:7483 {P} joga/em segundo.
+59:7648 {P} conseguiu "{A}" na troca!
+59:7B3B Joquempô...
+59:7B43 Pô!
+59:7B55 {P} começa.
+59:7B65 {P} joga/em segundo.
+59:7D23 {P} conseguiu "{A}" na troca!
+5A:43F6 Vai usar o deck "{B}"?///    Sim         Trocar
+5A:441E Vai ajustar o deck?///    Sim          Não
+5A:443F Vamos lá, joquempô!
+5A:444D Joquempô...
+5A:4455 Pô!
+5A:445A Deu empate.
+5A:4467 {P} começa.
+5A:4477 {P} joga/em segundo.
+5A:4487 Agora é a batalha trocando quem começa, né.
+5A:44A8 Bora começar!
+5A:44B5 Ficou uma vitória pra cada. Temos que desempatar.
+5A:4557 Sabe, eu queria trocar "{A}"/por "{B}".
+5A:4587 {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+5A:45C0 Quer ver "{A}" direito?//     Sim          Não
+5A:45E8 Não quer trocar o seu "{B}"/pelo meu "{A}"?//   Trocar     Não trocar
+5A:4625 {P} conseguiu "{A}" na troca!
+5A:4647 Se tiver outra chance, conto com você.
+5A:4ADD Vai usar o deck "{B}"?///    Sim         Trocar
+5A:4B07 Vai ajustar o deck?//     Sim          Não
+5A:4B3F Joquempô...
+5A:4B47 Pô!
+5A:4B65 {P} joga/em segundo.
+5A:4CEF {P} conseguiu "{A}" na troca!
+5A:51B2 Vai usar o deck "{B}"?///    Sim         Trocar
+5A:520D Joquempô...
+5A:5215 Pô!
+5A:5229 {P} começa.
+5A:5239 {P} joga/em segundo.
+5A:53B5 Quer ver "{A}" melhor?//     Sim          Não
+5A:5416 {P} conseguiu "{A}" na troca!
+5A:5484 Quê! {P}, você completou a coleção?! Que demais!
+5A:589D Vai usar o deck "{B}"?//     Sim          Trocar
+5A:58C6 Vai ajustar o deck?//     Sim          Não
+5A:58EA É joquempô!
+5A:58F5 Joquempô...
+5A:58FD Pô!
+5A:5902 Empatou.
+5A:590B {P} começa.
+5A:591B {P} joga/em segundo.
+5A:592B Beleza, agora troca quem começa e a gente continua!
+5A:594C Vamos nessa!
+5A:596F Empate, é? Tu vai de {A} de novo.
+5A:59D9 Aliás, eu queria trocar "{A}" por "{B}".
+5A:5A09 {P}, tu tem, de "{A}", {A}, e de "{B}", {B}, né?
+5A:5A3B Quer ver "{A}" direito?//     Sim          Não
+5A:5A47 Quer ver melhor?//    Sim          Não
+5A:5A63 Não troca meu "{A}" pelo teu "{B}", não?/     Sim          Não
+5A:5AA1 {P} conseguiu "{A}" na troca!
+5A:5B21 Quêêê!! Tu completou?! Mas! Minha meta é conseguir 5 Trovões!
+5A:5F4D Vai usar o deck "{B}"?///    Sim         Trocar
+5A:5F78 Não vai ajustar o deck?///   Ajustar       Não
+5A:5F9D Então, joquempô♡
+5A:5FAC Joquempô...
+5A:5FB4 Pô!
+5A:5FB9 Ué, deu empate.
+5A:5FC5 {P} começa.
+5A:5FD5 {P} joga/em segundo.
+5A:6008 Então, vamos começar♡
+5A:60B6 {P}, eu estou pensando em trocar "{A}"/por "{B}".
+5A:60F1 {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+5A:6128 Quer ver "{A}" melhor?//     Sim          Não
+5A:613F     Sim          Não
+5A:614E Não quer trocar o seu "{B}"/pela minha "{A}"?//   Trocar     Não trocar
+5A:618D {P} conseguiu "{A}" na troca!
+5A:61AF Não dá pra trocar... Bom, fazer o quê!
+5A:6202 Ah! {P}, você completou a coleção?! Que legal♡ Parabéns!!
+5A:64B0 [Kumi] ...
+5A:7724 Joquempô...
+5A:772C Pô...
+5A:774F {P} joga/em segundo.
+5A:7874 {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+5A:791B {P} conseguiu "{A}" na troca!
+6B:4FA1 Como será que se ganha...? Bom, primeiro tenho que subir de nível!
+6B:4FC9 Por enquanto, eu tô na frente.
+6B:4FE0 O {P} tá na frente, é...
+6B:5003 Sua chama tá por um fio, hein, {P}!
+6B:5019 Aaah! Uma Super Carta!! O que você tá fazendo, {P}?!
+6B:506B Ganhei de novo! Será que eu sou um gênio?!
+6B:5088 Hmm... {P}, até que você manda bem, hein...
+6B:50A6 Você não tá roubando, não?/Perdi de novo, poxa!
+6B:50C8 Êêê! Ganhei!
+6B:50DD Ei, {P}, você também acha, né? Que eu sou um gênio!
+6B:5102 Ai, fiquei com raiva mesmo...
+6B:5116 Ai, que raiva... Dá até vontade de te dar uns tapas!
+6B:51AE Se der, ganhe usando o Bomnosuke, {P}!
+6B:51D0 Vou batalhar sem pegar leve, viu? É pro seu próprio bem!
+6B:5213 Não relaxa só porque tá na frente, hein!
+6B:5231 Vai, vai! Falta pouquinho pro Bomnosuke ser seu!
+6B:5256 Hmm, perder é chato mesmo... Vou insistir até o fim, viu!
+6B:5280 Você tá num apuro! Assim o Bomnosuke não vai ser seu!
+6B:52AC Não leve a mal se eu der o golpe final. É parte do treino!
+6B:52D6 Olha só, conseguiu! O Bomnosuke apareceu!/Ué, por que eu tô comemorando?!
+6B:53AA Pois é, que pena.
+6B:53BB Pois é, que pena de novo.
+6B:53D1 Mandou bem, parabéns!! ...é o que eu, péssima perdedora, não consigo dizer...
+6B:5420 Faltou só um tiquinho pra você ganhar. Que pena, {P}!
+6B:5423 Faltou só um tiquinho pra você ganhar. Que pena, {P}!
+6B:5447 Tiro o chapéu pra sua teimosia. Vou te dar o Bomnosuke com gosto.
+6B:5475 Você continua desistindo rápido, hein...
+6B:5490 Xiii... Deu empate.
+6B:551D Posso fazer isso e aquilo! Com um deck forte demais, fico até em dúvida ♡ Ho, ho, ho!
+6B:554E Essa é boa demais, vou guardar pra usar depois ♡
+6B:556B He, he, he... Quem tá na frente sou eu...
+6B:5580 Ficar um pouco atrás até dá mais gosto de jogar, viu.
+6B:55A8 Minha virada a partir daqui vai ser demais!
+6B:55D6 Aaah! Uma Super Carta!! O que você tá fazendo, {P}?!
+6B:55D9 Aaah! Uma Super Carta!! O que você tá fazendo, {P}?!
+6B:55FD Acabou o monte. Quem tem mais HP vence, então é melhor parar a batalha aqui.
+6B:5635 Então, vamos parar?//     Sim          Não
+6B:564F Agora quer parar?//     Sim          Não
+6B:5652 Agora quer parar?//     Sim          Não
+6B:566E Ai, como você é teimoso! E olha que é tão caladão...
+6B:56C3 Ho, ho, ho! Duas vitórias seguidas!!
+6B:56DC Hã?! Parece que tô tendo um pesadelo!
+6B:5725 Fui boazinha demais e me dei mal...
+6B:573D Nossa, que medalha linda ♡ O-bri-ga-da!!
+6B:5755 Empate? Ah, que sem graça...
+6B:5758 Empate? Ah, que sem graça...
+6B:57AA Faço assim, depois assado... Isso, igualzinho imaginei!
+6B:57C8 Que estratégia você tá bolando, {P}?!
+6B:5820 Desta vez, imaginei a batalha direitinho!
+6B:5840 Tá dando tão certo que até dá medo!
+6B:58A2 Bom... como é que eu vou te cozinhar, hein?
+6B:58BC Hmm, se eu usar isso, acho que tá resolvido.
+6B:58DA Ho, ho, ho! Tô na frente. Óbvio!
+6B:5915 {P}! Você melhorou bastante, hein?!
+6B:5934 ......! Ah, é que tá tão fácil que me distraí!/Não tô apurada, não!
+6B:5965 He, he, he, acho que já vou liquidar!
+6B:597D He, he, he, tá quase no fim... talvez!
+6B:5992 Aaah! Uma Super Carta!! O que você tá fazendo, {P}?!
+6B:5995 Aaah! Uma Super Carta!! O que você tá fazendo, {P}?!
+6B:59B9 Acabou o monte. Quem tem mais HP vence, então é melhor parar a batalha aqui.
+6B:59F1 Então, vamos parar?//     Sim          Não
+6B:5A0B Agora quer parar?//     Sim          Não
+6B:5A0E Agora quer parar?//     Sim          Não
+6B:5A2A Ai, como você é teimoso! E olha que é tão caladão...
+6B:5A6E É isso aí! Nesse ritmo, viro campeã rapidinho!!
+6B:5A90 Não pode ser... Perdi uma?!
+6B:5AA5 Hã? Eu já perdi duas...? Mentira! Então acabou!
+6B:5AC8 Vitória com folga!
+6B:5AD5 É isso aí! Nesse ritmo, viro campeã rapidinho!!
+6B:5AD8 É isso aí! Nesse ritmo, viro campeã rapidinho!!
+6B:5B14 N-não pode ser, eu perdendo?/O mundo tá de cabeça pra baixo!
+6B:5B3B Você continua desistindo rápido, hein...
+6B:5B53 Xiii... Deu empate.
+6B:5B56 Xiii... Deu empate.
+6B:5BB8 Isso! Era essa carta que eu tava esperando!
+6B:5C31 Essa batalha eu não entrego!
+6B:5C46 Agora a coisa tá vindo pro meu lado!
+6B:5CAE Vou te mostrar o verdadeiro terror do meu deck, {P}!
+6B:5D02 Com essa vantagem pequena, não fico tranquila./Não é porque você é forte, não!
+6B:5D35 Se tá feliz com essa vantagenzinha, ainda tem muito o que aprender!
+6B:5D5D Uau, que apuro! ...Brincadeira. É estratégia, mesmo que você não acredite!
+6B:5D92 Seu estilo é grudar que nem chiclete daqui pra frente, né?/Mas eu tenho esta carta...
+6B:5DC9 S-Super Carta?!/Mas chamar isso pode ser o seu fim, viu!
+6B:5DF6 Acabou o monte. Quem tem mais HP vence, então é melhor parar a batalha aqui.
+6B:5E2E Então, vamos parar?//     Sim          Não
+6B:5E48 Agora quer parar?//     Sim          Não
+6B:5E4B Agora quer parar?//     Sim          Não
+6B:5E67 Ai, como você é teimoso! E olha que é tão caladão...
+6B:5E83 Agora é que vou mostrar do que sou capaz!
+6B:5EA2 Tá na hora de dar os retoques finais. {P}, se prepare!
+6B:5EC3 Com essa vantagem toda, acho que vou disparar até o fim!
+6B:5EE6 Tá feliz porque abriu uma boa vantagem?/Essa moleza vai ser o seu fim!
+6B:5F45 Uhuuu! Hoje também tô com tudo!!
+6B:5F63 Ai! Lá se foram os 2 pontos que eu ia ganhar nesta batalha...
+6B:5F8A Peraí! Por que foi você que ganhou? Não faça o que não tava nos planos!
+6B:5FB3 Ufa... Essa foi por pouco. Só um pouquinho...
+6B:5FD4 Tá pensando "foi por pouco", né? Bom, até que se esforçou./Pronto, tchauzinho!
+6B:6005 Mas o que é isso? Por que é que você ganhou?!
+6B:6026 Você é duro de roer... Rival que merece respeito.../Ai, não vou subir meus pontos...
+6B:6054 Que esta seja a última vez que você desiste de uma batalha comigo, {P}!!
+6B:6087 Empate, é... Teve sorte, hein, {P}!
+6B:6132 É, foi como o planejado. Até mais, {P}!
+6B:614C ... Você me paga, {P}...
+6B:6161 Foi moleza! Até mais, {P}!
+6B:6178 ... Você me paga, {P}...
+6B:617B ... Você me paga, {P}...
+6B:6190 Não aguentou a pressão, né? A medalha é minha!
+6B:61B7 Empate?/Ah, não! Tem que jogar de novo.
+6B:6232 Desistir sem ter nem uma medalha? Como assim?
+6B:6254 Melhor assim. Você aprende mais se ficar pra ver como eu luto.
+6B:6282 Acha que eu vou deixar você desistir?//Nada disso.
+6B:6395 É uma disputa, afinal, então não vou pegar leve!
+6B:6682 Se achar que dá pra decidir a partida, decida sem hesitar!
+6B:681B Hmm, será que quem vai ganhar sou eu...?
+6B:6984 Não acha melhor a gente parar?//     Sim          Não
+6B:69AA Eu acho que é melhor parar...
+6B:69D7 Hmm, será que o meu jeito de ensinar não foi bom...?
+6B:6A11 Conseguiu, a vitória é sua!!
+6B:6A28 Que pena, faltou só um pouquinho pra você ganhar...
+6B:6A48 Falta pouco, {P}. Na próxima você ganha, com certeza!
+6B:6A6B Você não desistiu e se esforçou! Incrível ♡
+6B:6A8C Xiii, deu empate...
+6B:6ACA Agora é a minha vez!
+6B:6AD9 Hmm, o que eu faço...
+6B:6B6E Essa batalha eu não entrego!
+6B:6B80 Batalha final sempre dá um nervoso...
+6B:6C14 Vamos terminar, {P}?//     Sim          Não
+6B:6C33 Não acha melhor a gente parar?//     Sim          Não
+6B:6C36 Não acha melhor a gente parar?//     Sim          Não
+6B:6C59 Eu acho que é melhor parar...
+6B:6C5C Eu acho que é melhor parar...
+6B:6C89 Primeira vitória.
+6B:6C98 Eba, ganhei!
+6B:6CA8 Aii, perdi!
+6B:6CB7 Ahh... perdi.
+6B:6CC7 Que sorte! Essa foi por pouco!
+6B:6CDE Ai, que nervoso! Ainda bem que ganhei!
+6B:6D0A Você se esforçou. Muito bem, {P}, a vitória é sua!
+6B:6D30 Oba, lucrei 1 medalha!
+6B:6D47 Ué? Deu empate...
+6B:6D8B Primeiro tenho que buscar uma vitória!
+6B:6D8E Primeiro tenho que buscar uma vitória!
+6B:6DC2 Vamos tomar cuidado com erros bobos, nós dois ♡
+6B:6E18 Vamos pra 2ª partida. Tenho que ir com calma!
+6B:6E1B Vamos pra 2ª partida. Tenho que ir com calma!
+6B:6E60 Hmm... Será que ainda é cedo pra usar isto...?
+6B:6EB4 É a batalha final. Preciso aguentar a pressão ♡
+6B:6EB7 É a batalha final. Preciso aguentar a pressão ♡
+6B:6ED5 Essa batalha decide tudo... Vou dar o meu melhor!
+6B:6F21 Oba! Uma vitória pra começar.
+6B:6F34 Que alegria! Passei da 1ª rodada!!
+6B:6F4B Hmm, perdi...
+6B:6F5A Ahh, acabou logo na 1ª rodada... Que pena...
+6B:6F78 Ufa, essa foi por pouco. A primeira vitória é minha!
+6B:6F98 Cheguei tão perto... Na próxima vou tomar cuidado.
+6B:6FB5 Ahh, acabou logo na 1ª rodada... Que pena...
+6B:6FB8 Ahh, acabou logo na 1ª rodada... Que pena...
+6B:6FD6 Fico até sem jeito... Bom, vou aceitar ♡
+6B:6FF0 Empate... Tava indo tão bem, que peninha. Vamos de novo.
+6B:7042 Lá vou eu!
+6B:70A1 Vamos pra 2ª partida. Não vou perder!
+6B:70A4 Vamos pra 2ª partida. Não vou perder!
+6B:70BA Se eu jogo achando que tô com o Mestre Mágico, acabo errando.
+6B:712F Batalha final sempre me deixa nervosa... Você nem tanto, né?
+6B:715A Qual será a melhor hora de usar isto...?
+6B:718C Deixar essa vantagem assim é meio perigoso...
+6B:71AE Ai, a coisa tá feia... Será que dá um jeito com isto e isto...?
+6B:71CF Aqui não posso bobear, principalmente com você, {P}.
+6B:7222 O monte acabou. Quem tem mais HP vence, então talvez seja melhor parar aqui.
+6B:725C Vamos terminar, {P}?//     Sim          Não
+6B:727B Não acha melhor a gente parar?//     Sim          Não
+6B:727E Não acha melhor a gente parar?//     Sim          Não
+6B:72A1 Eu acho que é melhor parar...
+6B:72A4 Eu acho que é melhor parar...
+6B:72D1 Oba! Eu ganhei ♡
+6B:72E7 Que alegria! Ganhar de você, {P}, me dá tanta confiança ♡
+6B:730B Ah, que pena... Mas na próxima eu capricho!
+6B:7325 Perdi... Você continua afiado, hein, {P} ♡
+6B:7347 Foi arriscado, mas ganhei!
+6B:735C Ufa, essa foi por pouco... Que bom que consegui ganhar!
+6B:7378 Criei um pouco de esperança, mas fui ingênua...
+6B:7391 Tava tão bom... Faltou só um passo. Que raiva...
+6B:73B8 Então vou aceitar, muito obrigada.
+6B:73D3 Empate... É melhor que perder, né ♡
+6B:7406 Então, com licença, já vou!
+6B:7411 Lá vou eu!
+6B:7414 Lá vou eu!
+6B:7420 Fiquei na dúvida sobre qual Mestre usar, mas acabei indo de Negro ♡
+6B:746B Vamos pra 2ª partida. Não vou perder!
+6B:747E Vamos pra 2ª partida. Não vou perder!
+6B:7481 Vamos pra 2ª partida. Não vou perder!
+6B:7497 Tenho esta e aquela... Acho que tá ficando bom ♡
+6B:74EA Ai, não! Se eu perder agora, acabou.
+6B:74ED Ai, não! Se eu perder agora, acabou.
+6B:7507 Qual será a melhor hora de usar isto...?
+6B:750A Qual será a melhor hora de usar isto...?
+6B:7525 Tenho que manter essa vantagem ♡
+6B:753C Deixar essa vantagem assim é meio perigoso...
+6B:755B Ai, a coisa tá feia... Será que dá um jeito com isto e isto...?
+6B:755E Ai, a coisa tá feia... Será que dá um jeito com isto e isto...?
+6B:757C Aqui não posso bobear, principalmente com você, {P}.
+6B:757F Aqui não posso bobear, principalmente com você, {P}.
+6B:75C6 O monte acabou. Quem tem mais HP vence, então talvez seja melhor parar aqui.
+6B:7600 Vamos terminar, {P}?//     Sim          Não
+6B:761F Não acha melhor a gente parar?//     Sim          Não
+6B:7622 Não acha melhor a gente parar?//     Sim          Não
+6B:7645 Eu acho que é melhor parar...
+6B:7648 Eu acho que é melhor parar...
+6B:769E Que alegria! Ganhar de você, {P}, me dá tanta confiança ♡
+6B:76C1 Ahh, não deu... Que pena...
+6B:76D5 Ah, que pena... Não consegui ganhar ponto...
+6B:76EF Foi arriscado, mas ganhei! Esse ponto foi pura sorte!
+6B:7715 Que emoção! Ainda ganhei ponto, tô muito feliz ♡
+6B:773D Criei um pouco de esperança, mas fui ingênua...
+6B:7753 Tava tão bom... Faltou só um passo. Que raiva...
+6B:7756 Tava tão bom... Faltou só um passo. Que raiva...
+6B:777D Então vou aceitar, muito obrigada.
+6B:7795 Empate... É melhor que perder, né ♡
+6B:7798 Empate... É melhor que perder, né ♡
+6B:780C Ué? Você não tem nenhuma medalha. Não dá pra desistir.
+6B:7834 Isso, nada de desistir, ainda pode rolar uma baita virada!
+6B:785C Não pode desistir assim fácil! Tem que ir até o fim ♡
+6B:790E Conto com você na 2ª partida também.
+6B:7911 Conto com você na 2ª partida também.
+6B:79A0 Uma batalha final com você, {P}... Eu sou demais, né?!
+6B:79A3 Uma batalha final com você, {P}... Eu sou demais, né?!
+6B:79CC Quero muito vencer esta batalha... É assim que me sinto, sinceramente.
+6B:7A13 Você está na frente, {P}.
+6B:7A2D Hmm, que complicado...
+6B:7AE0 Não é melhor pararmos?//     Sim          Não
+6B:7B01 Meu irmão falou que você é um pouquinho teimoso, {P}.
+6B:7B5E Mentira?! Eu ganhei...? Não acredito, mas... estou muito feliz!
+6B:7BAD Fazer o quê... Mas é uma peninha.
+6B:7BC6 Oba, ganhei! Ainda bem que não desisti até o fim.
+6B:7C46 Você é forte porque não perde a esperança, {P}. Vou seguir o exemplo!
+6B:7C75 Muito obrigada! Será que eu guardo sem usar? De lembrança...
+6B:7C9F Ora, ora, deu empate.
+6B:7D15 Ah, {P}, você não tem medalha. Não dá pra desistir.
+6B:7D40 Que bom que mudou de ideia! Vamos continuar!
+6C:409A Vou começar, é? Bom sinal. Cá, cá, cá!
+6C:40D1 Mesmo um pouco na frente, eu não me empolgo, não.
+6C:40EF Virar uma batalha em que se está atrás é que mostra o talento!
+6C:4118 Argh! Que apuro! Minha pressão até subiu!
+6C:413E Acho que é hora do golpe final!
+6C:4244 Oh, my God! Acabei perdendo!
+6C:425D Ganhou com os dois Mestres Mágicos. É my neto mesmo!
+6C:4287 Ufa, ganhei, mas perdi uns anos de vida.
+6C:42A5 Pelo jeito, falta um empurrãozinho pro {P}...
+6C:42C3 Vacilar no final é o meu weak point, né...
+6C:42E7 Venceu os dois Mestres Mágicos. É my neto mesmo!
+6C:4336 Ora, empate...
+6C:4418 Não fica se achando só porque tá na frente!/Seu otário!!
+6C:443E Tá pensando que vai ganhar desse jeito?/Nem vem, pô!
+6C:44CC Já se conformou?//     Sim          Não
+6C:451C Achei que você fosse um pouco mais cascudo... Mas foi fácil demais!!
+6C:4546 S-seu desgraçado!!
+6C:4553 Toma essa!!
+6C:4562 S-seu cretino!!
+6C:457F Quê? Empate...? Ou seja, você não conseguiu me vencer. He, he...
+6C:460A Tô na frente, pô... Esse vai ser o seu fim, {P}!
+6C:462A Não fica se achando com essa vantagenzinha, {P}!
+6C:464E Então a sua turma acha que você vai ganhar?/Que bando de tontos, pô!
+6C:467E Já arruma e deixa pronto o próximo deck, que eu vou queimar tudo junto!
+6C:46D1 Acabou o monte, pô... Pelo jeito eu venci, desiste logo!
+6C:46F7 Desiste, {P}!//     Sim          Não
+6C:4713 Já se conformou?//     Sim          Não
+6C:4716 Já se conformou?//     Sim          Não
+6C:4735 Tsc! Cara esquisito, faz o que quiser, pô!
+6C:47C8 S-seu desgraçado!!
+6C:484B Essa eu vou levar, pô!!
+6C:4859 Quê? Empate...? Ou seja, você não conseguiu me vencer. He, he...
+6C:485C Quê? Empate...? Ou seja, você não conseguiu me vencer. He, he...
+6C:48CD Todo mundo brincando junto numa boa até que é bem legal, né!
+6C:4932 Eu começo, hein!
+6C:4944 Beleza, vou caprichar!
+6C:4952 Acho que o Mestre Negro combina mais comigo, mesmo.
+6C:4978 O ruim do Mestre Negro é que os golpes dele gastam um monte de Pedras...
+6C:49E9 Beleza, vamos decidir isso!
+6C:4A65 Fiquei atrás, mas não é pra se preocupar tanto...
+6C:4AA0 Opa! Agora fiquei animado!
+6C:4AB6 Apareceu a Super Carta... Será que dou um jeito com esta e aquela?
+6C:4B79 Minha folga tá acabando... Bora! Vou botar garra.
+6C:4C43 Aê! Ganhei!!/Subi de pontos!!
+6C:4C5E Que droga, perdi... Na próxima não posso perder.
+6C:4C7D Perder dá raiva mesmo... Mas se o rival é você... fazer o quê!
+6C:4CB3 Ô sorte! Essa vitória caiu no meu colo!!
+6C:4CD2 Aê! Ganhei!! Subi de pontos!! Foi arriscado, por isso é mais gostoso!
+6C:4D28 Será que relaxei achando que ia ganhar? Ficar sem subir ponto é dose...
+6C:4D90 Empate... Tava indo tão bem, por isso é uma pena...
+6C:4E08 50 medalhas é tentador demais, né!
+6C:4E56 Aê, consegui! Foi mal, hein, {P}!
+6C:4E70 Ih, me pegaram... Peguei um rival danado. Que pena!
+6C:4E92 Aê, consegui! Foi mal, hein, {P}!
+6C:4E95 Aê, consegui! Foi mal, hein, {P}!
+6C:4EAF Ih, me pegaram. Deixar escapar 50 medalhas é uma pena de verdade...
+6C:4EDC Melhor não desperdiçar assim./Tá com cara de "quem diria, ele falando isso"!
+6C:4F16 Empate, vai ter que repetir. No fim, vamos jogar duas vezes.
+6C:5048 Ei, ei, você não tem medalha... Desistir não pode!
+6C:506C Fez bem em não parar. Mas, como era minha chance de ganhar fácil, fico dividido!
+6C:50E0 Com um deck bom, pode fazer de tudo, djô!
+6C:5112 Você, feliz só porque tá um pouquinho na frente, é um bobalhão, djô!
+6C:513F Tá achando que falta pouco, né, djô? Que ingênuo, djô!
+6C:5164 Sua cara de aflito é de dar risada, djô!
+6C:5260 Ni, ha, ha, ha! Claro que ia dar nisso, djô!
+6C:5279 Ni, ha, ha, ha! O euzinho ganhou de novo, claro, djô!
+6C:529E Hã?! N-não dá pra acreditar, djô!
+6C:52B2 Ni, ha, ha, ha! Que fácil, djô!
+6C:52CA Ni, ha, ha, ha! Nem tem como eu perder, djô!
+6C:52E2 ! Você aprontou alguma trapaça, né, djô!!
+6C:5315 Deu empate, djô!
+6C:5359 Ni, ha, ha, o euzinho joga depois, djô.
+6C:5371 Pensei numa estratégia incrível, djô.
+6C:53BD Ni, ha, ha, ha! É a 2ª partida, djô.
+6C:53D3 Tenho um plano secreto, djô.
+6C:541C Ni, ha, ha, ha! É a batalha final, djô.
+6C:541F Ni, ha, ha, ha! É a batalha final, djô.
+6C:5439 Guardei uma estratégia terrível pra esta hora, djô.
+6C:545B Estou na frente, mas não vou bobear, djô.
+6C:5476 Mesmo na frente, não se pode bobear, djô.
+6C:5494 Agora é que começa a disputa, djô.
+6C:54A8 Falta pouco, mas não vou bobear, djô.
+6C:55A9 Ni, ha, ha! O euzinho é forte mesmo, djô! Duas vitórias, djô!
+6C:55D3 A 1ª você levou com folga, djô. Na próxima não perco, djô.
+6C:5617 Ni, ha, ha, ha! Superei o apuro e venci, djô!
+6C:5636 Ni, ha, ha! Superei o apuro e já são duas vitórias, djô!
+6C:5659 O euzinho achou que ia ganhar... Me enganei, djô.
+6C:5702 Hã? Você não tem medalha, djô. Nada de desistir, djô!
+6C:5799 Parece que não tem medalha, djô. Não pode desistir, djô.
+6C:57C7 Sinceramente, o euzinho acha que foi por um triz, djô.
+6C:5841 Você batalhando fica tão legal e tranquilo, veterano ♡
+6C:5896 Mesmo na frente, você continua supercalmo, veterano ♡
+6C:58BA Vou observar bem como você dá o golpe final! Assim eu aprendo ♡
+6C:59A6 Tem que ir até o fim, né...
+6C:59D2 Hã? Eu ganhei? Sério??
+6C:59ED Hã? Ganhei de novo?
+6C:5A05 Parabéns!/Ai, desculpe o atrevimento... É claro que você ia vencer ♡
+6C:5A33 Você me ensinou o espírito do "nunca desistir", né? Muito obrigada!
+6C:5A68 Veterano... Na verdade dava pra ter dado o golpe final, né? Que gentil ♡
+6C:5A8F Você me mostrou um jeito emocionante de vencer, veterano!
+6C:5AB4 Posso ficar mesmo? Vou guardar com carinho pra sempre ♡
+6C:5ADE Então também pode dar empate, né.
+6C:5B53 Tu tá na frente, é? Isso é só por enquanto, ó.
+6C:5B99 Vixe, a coisa ficou preta, hein, chefia.
+6C:5BB6 Super Carta? Tenho medo disso não, ó. É só esmagar e pronto!
+6C:5C92 Brigadão, faturei essa! Ke, ke, ke, ke!!
+6C:5CB1 Ganhei de novo! Contigo nem tem graça, ó!
+6C:5CCF ! Mentira! Perdi, é?/Que saco...
+6C:5CEA Isso aqui foi vitória na maior folga.
+6C:5D01 Deixei tu se animar e depois derrubei! Que sarro!
+6C:5D1D Não pode ser, como é que o papai aqui perde...?
+6C:5D38 Foi mal aí, vou levando, viu.
+6C:5D4F Ué, empate? Que mixaria...
+6C:5DBF Ah, veterano, você não tem medalha, né? Por mim tudo bem, mas...
+6C:5E95 Então não falava desde o começo, ô figura folgada...
+6C:5F2B Dizem que esse novato é osso duro de roer...
+6C:5F71 Eu começo, é... Certo, desta vez vou naquela estratégia.
+6C:5F96 Eu jogo depois... Então acho que vou guardar esta carta como trunfo...
+6C:5F99 Eu jogo depois... Então acho que vou guardar esta carta como trunfo...
+6C:5FC9 Hm? Se eu usar isto... Não, peraí, ainda é cedo...
+6C:5FE7 Bem, o importante é a hora certa de usar aquilo...
+6C:6049 Pra ser sincero, não achei que ia se arrastar tanto. Manda bem, hein!
+6C:604C Pra ser sincero, não achei que ia se arrastar tanto. Manda bem, hein!
+6C:6077 Com esse rival, não posso bobear de jeito nenhum...
+6C:60B5 Hmm... Tô atrás, mas... tudo bem.
+6C:60D0 Acho que a coisa tá meio feia...
+6C:60DF Acho que tá na hora de usar esta carta.
+6C:6173 Ei, vamos parar.//     Sim          Não
+6C:618E Continuar só vai cansar...
+6C:61B5 Isso! Hoje também deu certo.
+6C:61CA OK! Desta vez também sou campeão!
+6C:61DF Você me pegou direitinho! Aquilo foi um erro meu...
+6C:621E Ufa, essa foi por pouco.
+6C:622E Isso! Sou campeão de novo. Se bem que foi bem apertado!
+6C:6251 Se eu tivesse comprado aquela carta, dava pra ganhar...
+6C:626E Que droga, não defendi o título... Que raiva...
+6C:6271 Que droga, não defendi o título... Que raiva...
+6C:6290 Pagar medalha pra desistir é meio sem sentido, né?
+6C:62B1 Empate, é...
+6C:6328 Ih, acabei ganhando...
+6C:633F Hã, como é que eu digo... Ganhei de novo...
+6C:635B Que bom, a Kumi também tá toda contente!
+6C:6374 Parece que a Kumi já contava que você ia ganhar. Tá com uma cara...
+6C:63A4 ... Foi mal, mas perder de propósito não dá.
+6C:63C3 Você se esforçou. Que bom que conseguiu ganhar!
+6C:63DE Acho que a Kumi vai ficar ainda mais brava...
+6C:6450 Jogando depois, é este aqui sem pensar duas vezes...
+6C:6468 Tenho que me esforçar pra voltar a ser campeão...
+6C:64B1 Eu começo, é... Então, claro, vou com este aqui...
+6C:64D2 Jogando depois, é este aqui sem pensar duas vezes...
+6C:64D5 Jogando depois, é este aqui sem pensar duas vezes...
+6C:64ED Essa batalha eu não posso perder, de jeito nenhum...
+6C:6504 Tenho que mostrar o brio de um ex-campeão...
+6C:655B É que eu ando meio inseguro... ultimamente.
+6C:6579 Controlar as emoções é importante, mas...
+6C:65C2 Consegui! Já tô vendo o caminho pro título!
+6C:65DF Essa era pra eu ganhar na certa... O que será que eu fiz de errado...?
+6C:6605 Ah, caí na 1ª rodada... Que choque...
+6C:6623 Ufa, foi arriscado, mas consegui escapar!
+6C:663F Consegui! Já tô vendo o caminho pro título! Foi arriscado, mas...
+6C:6666 Foi por pouco... Parece que usar aquilo antes da hora foi um erro.
+6C:668D Ah, caí na 1ª rodada... Faltava tão pouco, que choque...
+6C:66D6 Empate... Vamos ter que repetir.
+6C:672A Se é pra jogar depois... só pode ser esta mesmo.
+6C:6748 {P}, como você tem andado ultimamente?
+6C:6789 Vamos pra 2ª partida!
+6C:678C Vamos pra 2ª partida!
+6C:6799 Bom, aqui preciso pensar com cuidado...
+6C:67DC É a batalha final.
+6C:67DF É a batalha final.
+6C:6809 Por ora, fico na frente... Daqui pra frente é que conta.
+6C:682A Uma desvantagenzinha não me preocupa, mas...
+6C:6846 Acho que o clima tá ficando ruim...
+6C:685C O Sugiyama também disse que eu vacilo na reta final, se não me engano...
+6C:6883 Super Carta, é... Sem o Ataque do Mestre, acho que tá feio...
+6C:68A8 O monte acabou. Quem tem mais HP vence, então talvez seja melhor parar.
+6C:68E1 Pode ser, a gente parar?//     Sim          Não
+6C:68FD Ei, vamos parar.//     Sim          Não
+6C:6900 Ei, vamos parar.//     Sim          Não
+6C:691B Continuar só vai cansar, não acha...?
+6C:6947 Ufa, essa deu certo.
+6C:695C Isso! Venci o {P}!
+6C:6973 Hmm... Será que eu tenho mesmo dificuldade contra o {P}...?
+6C:6997 Que arrependimento... Ter feito aquilo naquela hora...
+6C:69B6 Isso, aguentei! Vou continuar batalhando desse jeito.
+6C:69DE Consegui! Acho que tô começando a pegar o ritmo!
+6C:6A00 Ahh, não consegui fechar o jogo, né... Que mania ruim...
+6C:6A21 Hmm, acabei perdendo.
+6C:6A32 Vou aceitar. Na verdade eu queria batalhar até o fim, mas... tudo bem.
+6C:6A5C Empate... E dava pra ter ganhado...
+6C:6A90 Hmm, eu começo... Sendo assim... primeiro vai esta carta.
+6C:6AB2 Se é pra jogar depois... só pode ser esta mesmo.
+6C:6AB5 Se é pra jogar depois... só pode ser esta mesmo.
+6C:6AD0 {P}, como você tem andado ultimamente?
+6C:6AD3 {P}, como você tem andado ultimamente?
+6C:6B0A Vamos pra 2ª partida!
+6C:6B17 Vamos pra 2ª partida!
+6C:6B21 Bom, aqui preciso pensar com cuidado...
+6C:6B24 Bom, aqui preciso pensar com cuidado...
+6C:6B74 É a batalha final, não posso perder...
+6C:6B77 É a batalha final, não posso perder...
+6C:6B93 Perder esta batalha seria muito ruim...
+6C:6BAA Por ora, fico na frente... Daqui pra frente é que conta.
+6C:6BAD Por ora, fico na frente... Daqui pra frente é que conta.
+6C:6BCB Uma desvantagenzinha não me preocupa, mas...
+6C:6BCE Uma desvantagenzinha não me preocupa, mas...
+6C:6BE7 Acho que o clima tá ficando ruim...
+6C:6BEA Acho que o clima tá ficando ruim...
+6C:6BFD O Sugiyama também disse que eu vacilo na reta final, se não me engano...
+6C:6C00 O Sugiyama também disse que eu vacilo na reta final, se não me engano...
+6C:6C4A O monte acabou. Quem tem mais HP vence, então talvez seja melhor parar.
+6C:6C83 Pode ser, a gente parar?//     Sim          Não
+6C:6C9F Ei, vamos parar.//     Sim          Não
+6C:6CA2 Ei, vamos parar.//     Sim          Não
+6C:6CBA Continuar só vai cansar...
+6C:6CBD Continuar só vai cansar...
+6C:6CE4 Ufa, essa deu certo.
+6C:6CF9 Isso! Venci o {P}!
+6C:6D0D Hmm... Será que eu tenho mesmo dificuldade contra o {P}...?
+6C:6D10 Hmm... Será que eu tenho mesmo dificuldade contra o {P}...?
+6C:6D31 Que arrependimento... Ter feito aquilo naquela hora...
+6C:6D34 Que arrependimento... Ter feito aquilo naquela hora...
+6C:6D50 Isso, aguentei! Vou continuar batalhando desse jeito.
+6C:6D53 Isso, aguentei! Vou continuar batalhando desse jeito.
+6C:6D78 Consegui! Acho que tô começando a pegar o ritmo!
+6C:6D7B Consegui! Acho que tô começando a pegar o ritmo!
+6C:6D9D Ahh, não consegui fechar o jogo, né... Que mania ruim...
+6C:6DDC Vou aceitar. Na verdade eu queria batalhar até o fim, mas... tudo bem.
+6C:6DDF Vou aceitar. Na verdade eu queria batalhar até o fim, mas... tudo bem.
+6C:6E06 Empate... E dava pra ter ganhado...
+6C:6E09 Empate... E dava pra ter ganhado...
+6C:6E67 Você não tem medalha. Não dá pra desistir.
+6C:6E84 Fez bem. É um desperdício de medalha, e desistindo você não fica forte.
+6C:6EE8 O garotinho acredita em poder mental e paranormalidade? Ku, ku, ku!
+6C:6F13 Vou brincar com você bem devagarzinho... Ku, ku, ku!
+6C:6F30 Está na frente, que bom pra você... Ku, ku, ku!
+6C:6F4A Ugh, até que você resiste!
+6C:6F5C Derrubar fácil seria um desperdício. Vou me divertir mais... Ku, ku, ku!
+6C:701C Mas que sujeito tolo você é...
+6C:7048 Eu já sabia deste resultado desde o começo... Sou um paranormal, ku, ku, ku!
+6C:707E Vou lhe contar também o próximo resultado... Você vai perder!
+6C:70A3 C-como assim?!
+6C:70AE Você se esforçou, vou até elogiar... Ku, ku, ku, ku!
+6C:70CE Achou que ia ganhar, é? Ku, ku, ku... Pura ilusão!
+6C:7107 Muito obrigado por essa bugiganga, vou jogar no lixo, ku, ku, ku!
+6C:7135 O quê? Empate...
+6C:7185 Hum, com um rival como você, usando ou não o poder mental, dá no mesmo.
+6C:71E5 Parece tão feliz com essa vantagenzinha...
+6C:7200 Hum, com essa cara de quem já ganhou...
+6C:7224 E agora, o que vai fazer? Sua força não é grande coisa!
+6C:7249 ! Que atrevimento o seu!
+6C:7263 O monte acabou... Você não tem mais chance. É a minha premonição... Vamos parar...
+6C:729D É perda de tempo, entendeu?//     Sim          Não
+6C:72B8 Que tal largar essa teimosia esquisita?//     Sim          Não
+6C:72BB Que tal largar essa teimosia esquisita?//     Sim          Não
+6C:72E0 Mas que sujeito tolo você é...
+6C:72E3 Mas que sujeito tolo você é...
+6C:730F Nesta batalha não usei poder mental... Nem precisava!
+6C:7336 Que tal desistir de vez? Ficar se debatendo é feio!
+6C:7358 S-seu pirralho!
+6C:7360 Nesta batalha não usei poder mental... Nem precisava!
+6C:7363 Nesta batalha não usei poder mental... Nem precisava!
+6C:7387 Que tal desistir de vez? Ficar se debatendo é feio!
+6C:738A Que tal desistir de vez? Ficar se debatendo é feio!
+6C:73A9 S-seu pirralho!
+6C:73AC S-seu pirralho!
+6C:73B4 Muito obrigado por essa bugiganga, vou jogar no lixo, ku, ku, ku!
+6C:73B7 Muito obrigado por essa bugiganga, vou jogar no lixo, ku, ku, ku!
+6C:73E5 .... Devia ter usado o poder mental... Ter que repetir essa batalha chata!
+6C:7495 Bem, eu começo.
+6C:74A0 É a minha vez.
+6C:74A3 É a minha vez.
+6C:74B1 Não acho que poder mental seja todo falso... Mas o mundo é cético, né.
+6C:750F Bem, vamos decidir isto.
+6C:7512 Bem, vamos decidir isto.
+6C:7527 Trapaceando eu ganharia quantas quisesse... mas não quero mais saber disso.
+6C:755B Ora, não é que eu estou na frente?
+6C:7575 Ho ho... você está na frente.
+6C:7588 Com aquele truque, eu viraria o jogo. Mas jamais farei isso.
+6C:75BB Se eu der o golpe final assim, não desconfie de mim, viu?
+6C:75E1 Ooh?! Uma Super Carta... Isto é um problema...
+6C:76B3 OK! A vitória é minha, assunto encerrado.
+6C:76CA Hum, essa foi uma jogada ruim.
+6C:76E4 OH! Você me pegou. A vitória é sua.
+6C:7720 Que tal? Até que não sou de se jogar fora, né? E sem trapaça.
+6C:774D Aprendo muito com a sua persistência. Tomara que eu saiba usar isso...
+6C:777C Hum... Ainda tenho muito que aprender. Você está acima de mim.
+6C:77B0 Ora, um empate.
+6C:7820 Parece que não tem medalha... Conforme-se: só resta ser derrotado por mim...
+6C:7853 Você é um sujeito cansativo... Faça como quiser.
+6D:40C8 Iiih... que alvoroço! Quem começa é este velho, tchê!
+6D:40E6 Iiih... que alvoroço! Vou te mostrar uma coisa, tchê!
+6D:40E9 Iiih... que alvoroço! Vou te mostrar uma coisa, tchê!
+6D:410F Vou mostrar a garra que treinei no gateball, tchê!
+6D:412D Tô ficando meio cansado, tchê...
+6D:417C O a-alvoroço tá no máximo, tchê!
+6D:417F O a-alvoroço tá no máximo, tchê!
+6D:41E1 Ficar um pouco atrás não me abala, tchê!
+6D:4231 Acho que vieram me buscar pro além, tchê!
+6D:42A0 Vamos parar, tchê?//     Sim          Não
+6D:42BD Que sujeito turrão, tchê!
+6D:430F Tô com uma baita vantagem, tchê!
+6D:4353 É a experiência de vida que conta, tchê!
+6D:436E Consegui, tchê! Vitória do poder da velhice, tchê-tchê-tchê!
+6D:4392 O quê? Perdi, tchê!
+6D:43A6 O quê? Perdi duas vezes, tchê!
+6D:43C0 Essa partida foi ruim pro coração, tchê!
+6D:43DA Foi ruim pro coração, mas eu ganhei, tchê! Subi de pontos, tchê!
+6D:4409 Foi por pouco, tchê! Tava pra ganhar e acabei perdendo, tchê!
+6D:4431 Que jovem persistente, tchê! Não quer casar com minha neta, tchê?
+6D:4457 Graças aos céus, graças aos céus, tchê!
+6D:446B Deu empate, tchê!
+6D:44BB Como é partida única, acho que o fôlego aguenta, tchê!
+6D:4503 Ganhei, mas esqueci que ainda tem outra e gastei toda a força, tchê...
+6D:4533 Perdi, tchê! Que raiva, tchê! Vou pra casa dormir, tchê...
+6D:4558 Ganhei, mas esqueci que ainda tem outra e gastei toda a força, tchê...
+6D:4586 Perdi, tchê! Que raiva, tchê! Vou pra casa dormir, tchê...
+6D:4589 Perdi, tchê! Que raiva, tchê! Vou pra casa dormir, tchê...
+6D:45AB Graças aos céus, graças aos céus, tchê!
+6D:45AE Graças aos céus, graças aos céus, tchê!
+6D:45BF Deu empate, tchê!
+6D:45C2 Deu empate, tchê!
+6D:4618 Sem medalha não dá pra desistir, tchê!
+6D:4686 Lá vou eu sem cerimônia!
+6D:4695 Será que eu uso aquilo...?
+6D:46A9 Acho que vou na estratégia de disparar na frente...
+6D:46C3 Essa batalha promete ser boa!
+6D:46D5 Tá pensando "desse jeito eu ganho, né?", não tá? Que inocência...
+6D:4705 Beleza! Decido neste turno!
+6D:482E Puts! Nunca achei que ia perder!
+6D:484D Você se esforçou bastante. PORÉÉÉM! A vitória é minha!
+6D:4897 Essa foi da sua persistência. Demais, você é o cara, {P}!
+6D:48DB Empate... Até que você manda bem, {P}!
+6D:4933 Jogar depois não me deixa em desvantagem, não!
+6D:4950 Beleza, a estratégia de hoje tá decidida!
+6D:496B E aí, minha garra tá diferente da do outro dia, né?
+6D:49A7 Meu estilo de batalha é de quem começa primeiro!
+6D:49C1 Jogar depois não me deixa em desvantagem, não!
+6D:49C4 Jogar depois não me deixa em desvantagem, não!
+6D:49E1 Na 2ª partida vou com aquela estratégia.
+6D:4A49 É a partida decisiva pra ir à final!
+6D:4A8C Desta vez, com qual eu vou finalizar...?
+6D:4AD0 Boa! Passei da 2ª rodada!!
+6D:4AE6 Ai! Perdi uma...
+6D:4B0E Você se esforçou bastante. PORÉÉÉM! A vitória é minha!
+6D:4B11 Você se esforçou bastante. PORÉÉÉM! A vitória é minha!
+6D:4B54 Ai! Perdi uma, errei feio ali...
+6D:4B74 Puts! Tava no meu ritmo e perdi... Caí na 2ª rodada...
+6D:4BA0 Faturei 1 medalha, mas fica um gosto ruim...
+6D:4BBB Empate... Até que você manda bem, {P}!
+6D:4BBE Empate... Até que você manda bem, {P}!
+6D:4C0A Bom, vamos batalhar com calma.
+6D:4C0D Bom, vamos batalhar com calma.
+6D:4C21 E aí? Vai dar?? A Kumi tá olhando, mas não liga muito, não.
+6D:4C60 Ei, ei, como é que você me perde...
+6D:4C75 Ih, ganhei de novo...
+6D:4C8A Que sorte a sua não levar uma surra da Kumi!
+6D:4CA6 ... Tá saindo fumaça da cabeça da Kumi. Acho que ela contava com a sua vitória...
+6D:4CD8 Aguenta mais um pouco, né, {P}...
+6D:4CEF É a primeira vez que fico aliviado por perder uma batalha.
+6D:4D0E Depois não diga que não avisei, desistindo assim...
+6D:4D28 Escapou por pouco, hein, {P}.
+6D:4D73 Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:4D99 Desde a primeira vez que batalhei com você, {P}, pensei: esse aí tem jeito.
+6D:4DE8 Que bom começar primeiro!
+6D:4DFC Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:4E22 Jogar sem o Mestre Mágico até que é uma novidade!
+6D:4E72 Vamos lá, bora decidir isso!
+6D:4E75 Vamos lá, bora decidir isso!
+6D:4E88 Qual dos Mestres Mágicos você tem?
+6D:4EA7 Tô na frente... Nesse ritmo vou disparar de vez!
+6D:4ECB Com essa vantagenzinha, dá um frio na barriga, né, {P}?
+6D:4F14 Aê! Chegou o clímax, lá vou eu, {P}!
+6D:4F6A Acabou o monte. Quem tem mais HP vence, então parece melhor parar.
+6D:4FA1 Vai, vamos encerrar.//     Sim          Não
+6D:4FBE Ô, vamos encerrar.//     Sim          Não
+6D:4FDC Não posso falar de ninguém, mas você também é teimoso...
+6D:502E Boa! Decidi a parada, vitória minha!!
+6D:507D Ai, ai... Perdi...
+6D:508E {P}, parece que aquele seu erro te custou caro!
+6D:50B3 Boa! Decidi a parada, vitória minha!! Aquele erro doeu, né?
+6D:510B Bom, vai ajudar nas minhas compras. Valeu!
+6D:5129 Empate, é... Bom, isso acontece de vez em quando.
+6D:516F Que bom começar primeiro!
+6D:5180 Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:5183 Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:51A9 A regra Pro é perfeita pro meu estilo de batalha!
+6D:51C9 Bom, já tá na hora de partir pra decisão!
+6D:5209 Que bom começar primeiro!
+6D:521A Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:521D Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:52B7 Vamos lá, bora decidir isso!
+6D:52C7 Vamos lá, bora decidir isso!
+6D:52CA Vamos lá, bora decidir isso!
+6D:52DD O precioso ponto vai ser meu, {P}!
+6D:531B Tô na frente... Nesse ritmo vou disparar de vez!
+6D:531E Tô na frente... Nesse ritmo vou disparar de vez!
+6D:533F Com essa vantagenzinha, dá um frio na barriga, né, {P}?
+6D:5342 Com essa vantagenzinha, dá um frio na barriga, né, {P}?
+6D:5365 Só podia ser você, {P}. Deixa a batalha emocionante!
+6D:5368 Só podia ser você, {P}. Deixa a batalha emocionante!
+6D:5388 Aê! Chegou o clímax, lá vou eu, {P}!
+6D:538B Aê! Chegou o clímax, lá vou eu, {P}!
+6D:53AE Super Carta, é... Chegou a vez dela aparecer!
+6D:53D1 Acabou o monte. Quem tem mais HP vence, então parece melhor parar.
+6D:5408 Vai, vamos encerrar.//     Sim          Não
+6D:5425 Ô, vamos encerrar.//     Sim          Não
+6D:5443 Não posso falar de ninguém, mas você também é teimoso...
+6D:5462 Bom, acho que vou testar aquela lá...
+6D:5480 Já tá na hora de você jogar pra valer, né, {P}?
+6D:54A1 Parece que tô bem na frente... O que você tá tramando, {P}?
+6D:54D1 Fiquei bem pra trás... PORÉÉÉM! Não vai durar muito!
+6D:550C Aê! Fechei com o final perfeito!
+6D:5528 Boa! Decidi a parada, vitória minha!!
+6D:552B Boa! Decidi a parada, vitória minha!!
+6D:5544 Manda bem, {P}. PORÉÉÉM! Na próxima, cuidado, porque agora você me fez levar a sério!
+6D:557A Que droga! Sem ponto desta vez? Essa doeu...
+6D:559C {P}, parece que aquele seu erro te custou caro!
+6D:559F {P}, parece que aquele seu erro te custou caro!
+6D:55C1 Boa! Decidi a parada, vitória minha!! Aquele erro doeu, né?
+6D:55C4 Boa! Decidi a parada, vitória minha!! Aquele erro doeu, né?
+6D:55EC Que droga! Aquele erro me custou!
+6D:5604 Que droga! Se não fosse aquele erro, eu subia de pontos... Essa doeu...
+6D:5637 Bom, vai ajudar nas minhas compras. Valeu!
+6D:5652 Empate, é... Bom, isso acontece de vez em quando.
+6D:5655 Empate, é... Bom, isso acontece de vez em quando.
+6D:56BB A graça desta batalha é ser tudo ou nada!
+6D:56DB E aí, {P}, já se acostumou a batalhar com o Mestre Negro?
+6D:572B Aê! Ter derrotado o {P} é ótimo pra botar medo no próximo rival!
+6D:575B Argh! Me pegaram. Participa semana que vem também, {P}!
+6D:5783 Aê! Ter derrotado o {P} é ótimo pra botar medo no próximo rival!
+6D:57B0 Argh! Me pegaram. Participa semana que vem também, {P}!
+6D:57B3 Argh! Me pegaram. Participa semana que vem também, {P}!
+6D:57D8 Bom, vai ajudar nas minhas compras. Valeu!
+6D:57DB Bom, vai ajudar nas minhas compras. Valeu!
+6D:5862 Qual é, você nem tem medalha. Esquece a desistência.
+6D:5887 Isso aí, é assim que se é um duelista! Quem vive desistindo não fica forte!
+6D:58E4 É a minha vez!
+6D:59B8 A mana Ami falou que você tem um ótimo faro pra batalha!
+6D:59E3 Hmm, tenho que pensar direitinho.
+6D:5A03 Você tá na frente, mano!
+6D:5A15 Será que eu vou ganhar...
+6D:5A21 Será que eu vou perder...
+6D:5AC7 Ó, mano, vamos parar.//     Sim          Não
+6D:5AE9 Eu acho que era melhor parar...
+6D:5B26 Ganhei de novo!
+6D:5B47 Eu tava quase perdendo, mas consegui ganhar!
+6D:5B63 Eu tava quase perdendo, mas ganhei de novo!
+6D:5B7D Eu tava quase ganhando, mas perdi.
+6D:5BEB É a minha vez!
+6D:5C22 Eu sou melhor quando começo primeiro!
+6D:5C43 É a minha vez!
+6D:5C46 É a minha vez!
+6D:5C52 Ééé, o que será que eu faço?
+6D:5C8D É a batalha final!
+6D:5C90 É a batalha final!
+6D:5CB0 Por enquanto tá indo bem, né?
+6D:5CC5 Mano {P}, parece que você tá indo bem.
+6D:5CE3 A luta ficou difícil pra mim.
+6D:5D18 O monte acabou. Quem tem mais HP vence, então é melhor parar, né.
+6D:5D50 Ei, mano, tudo bem assim, né?//     Sim          Não
+6D:5D71 Ó, mano, vamos parar.//     Sim          Não
+6D:5D74 Ó, mano, vamos parar.//     Sim          Não
+6D:5D93 Eu acho que era melhor parar...
+6D:5D96 Eu acho que era melhor parar...
+6D:5DC4 Oba! Ganhei!
+6D:5DD2 Ganhei duas!
+6D:5DE2 Uáá, perdi!
+6D:5E04 Me salvei por um triz!
+6D:5E14 Por um triz, é a minha segunda vitória!
+6D:5E2C Achei que ia ganhar... Que pena!
+6D:5E47 Por um triz, é a sua segunda vitória, mano!
+6D:5E63 Eba, lucrei 1 medalha!
+6D:5E7B Empate... Que coisa rara...
+6D:5EB8 É a minha vez, e não vou perder!
+6D:5ECC Tem um combo que eu quero testar! Será que consigo...?
+6D:5F21 É a segunda largada. Vou caprichar!
+6D:5F88 É a batalha final, não vou perder!
+6D:5F8B É a batalha final, não vou perder!
+6D:5FA2 É pra valer, hein, mano {P}!
+6D:5FC0 Eu tô na frente! Mas pode ser um plano seu, mano {P}.
+6D:5FEA Tô atrás, mas não posso me afobar. Né, mano!
+6D:6026 Falta pouquinho! Mas o rival é o mano {P}, então não sei, não...
+6D:6074 O monte acabou. Quem tem mais HP vence, então é melhor parar, né.
+6D:60AC Ei, mano, tudo bem assim, né?//     Sim          Não
+6D:60CD Ó, mano, vamos parar.//     Sim          Não
+6D:60D0 Ó, mano, vamos parar.//     Sim          Não
+6D:60F2 Eu acho que era melhor parar...
+6D:6120 Oba! Ganhei uma!
+6D:6133 Consegui! Ganhei duas vezes do mano {P}!!
+6D:6156 Perdi... Que pena... Mas foi só a primeira. Na próxima eu capricho!
+6D:6183 Ahh, perdi duas vezes... Que raiva...
+6D:619F Foi arriscado, mas ganhei uma! Oba!!
+6D:61BD Eba, ganhei!! Vou contar vantagem pra mana Ami!
+6D:61E1 Foi por pouco... Mas na próxima batalha eu não perco!
+6D:6200 Hmm, perdi... Será que ainda não dou conta de você, mano...?
+6D:6227 Com isso vou comprar pacote de reforço! Se vierem 2 cartas boas, te dou uma!
+6D:6258 Empate? Que raro, né.
+6D:63A0 É a minha vez...
+6D:63AD Entenda que vencer a mim é o mesmo que vencer a si mesmo...
+6D:63D6 Creio que já começa a enxergar o esplendor do Mestre Maravilha, não...?
+6D:6426 Eu começarei...
+6D:6433 É a minha vez...
+6D:6436 É a minha vez...
+6D:64B3 Você está na frente...
+6D:64C3 Vamos, falta pouco. Mas não cairei tão facilmente... Mostre-me a sua força!
+6D:6531 Uma Super Carta... Você a criou muito bem. Mas não permitirei que pare aí...
+6D:65BC Vamos parar por aqui...//     Sim          Não
+6D:65DB Saber a hora de se retirar também é importante...
+6D:662E E então? O terror do Mestre Maravilha já deve estar penetrando em você...
+6D:665B Deixar-me abrir tamanha vantagem foi um erro gravíssimo... E agora, o que fará?
+6D:668D Confia que saberá aproveitar toda essa vantagem? É uma bela chance, sem dúvida...
+6D:66D6 Uma pena... A vitória é minha...
+6D:66ED A vitória é minha outra vez, que pena...
+6D:6707 Muito bem! A vitória é sua, {P}!!
+6D:6727 Você lutou bem... Mas a vitória é minha...
+6D:6742 Parece que você está pegando o jeito... Mas, mais uma vez, a vitória é minha...
+6D:676C Que luta magnífica! Esplêndido, {P}!
+6D:6790 Nesta medalha está toda a sua frustração... Eu a recebo...
+6D:67BB É empate. Vamos recomeçar...
+6D:6820 Parece que você não tem medalhas... Não posso aceitar a desistência...
+6D:6840 Fez bem... Para quem desiste, o Mestre Maravilha seria um fardo pesado demais...
+6D:689A Pensar em um monte de coisas é o meu forte!
+6D:68B5 Legal, estou na frente! Vou continuar assim!
+6D:68D2 Você está na frente, mas eu não vou perder!
+6D:68E9 Uaaai, que confusão! Preciso dar um jeito.
+6D:6903 Falta pouco pra eu ganhar, vamos lá!
+6D:693A O monte acabou. Quem tem mais HP vence, então talvez seja melhor parar.
+6D:6998 Ei, {P}, vamos parar por aqui, tá bom?//     Tá          Não quero
+6D:69C2 Você não desiste mesmo, hein, {P}...
+6D:6A14 {P}, você é muito forte!
+6D:6A5D Você não vai me deixar ganhar tão fácil, né, {P}!
+6D:6A7C Mais do que ganhar a medalha, eu queria decidir o jogo com você, {P}...
+6D:6B25 Deixa eu ver, faço isso assim... Pronto, decidi!
+6D:6B7A O pessoal daqui é todo muito legal. Ter um monte de amigos é tão bom!
+6D:6BAC Hmm, essa eu tenho que usar só mais pra frente...
+6D:6C09 Hmm, com essa e essa, as Pedras ficam assim... Isso, bate certinho!
+6D:6C33 Já que cheguei até aqui, quero mesmo é ser campeão!
+6D:6CA4 Ah, perdi uma. Tenho que caprichar na próxima!
+6D:6CE7 Foi por pouco... Achei que não ia dar, mas ganhei a primeira!
+6D:6D0B Hã?! Eu, campeão... Oba! Que demais! Nem acredito!!
+6D:6D32 Você é muito calmo, {P}. Não se apavora no apuro, por isso ganha!
+6D:6D84 Que pena... Eu queria que você resistisse mais... Vou ficar com ela...
+6D:6E10 Um tolo que deixa o maioral aqui passar à frente não tem chance de vencer!
+6D:6E6F Contra você, só este HP já é mais do que suficiente!
+6D:6E94 Será desperdício dar o golpe final agora mesmo? Uahahaha!
+6D:6F1D Desista, {P}. Vou acabar com isso de vez!//     Tá          Não quero
+6D:6F46 Fica aí de teimosia à toa... Que sujeito irritante!
+6D:6FB5 Ugh, que ton... tontura... Minha cabeça...
+6D:6FCA Deixo você achar que vai ganhar e aí derrubo! Tudo como planejei. Que sensação ótima!
+6D:702F Ugh, que ton... tontura... Minha cabeça...
+6D:7032 Ugh, que ton... tontura... Minha cabeça...
+6D:7047 É uma coisinha à toa, mas vou fazer o favor de ficar!
+6D:7062 Empate? Pra alguém como você, até que não foi mal, hein? Uahahaha!
+6D:70D2 Com a sua habilidade, é um espanto você querer duelar com o maioral aqui!
+6D:7119 Uahahaha! O maioral aqui começa!
+6D:712D Que lerdeza! Passa logo a vez, molenga!!
+6D:7144 Batalhar com você não dá emoção nenhuma, é um tédio!
+6D:719D Tsc! Que sujeito duro de matar! Você é uma barata, por acaso?!
+6D:71BA Se vai perder mesmo, perde logo! Eu tenho aula de reforço, seu desocupado!
+6D:7209 Humpf! Um idiota na liderança... É um milagre!!
+6D:7252 Uahahaha, o apuro do bobo! Hã? Ou o bobo do apuro?
+6D:7273 Me veio com uma Super Carta... Até você consegue fazer isso?
+6D:72D8 Tá bom, {P}?//     Tá          Não quero
+6D:7314 Você é um chato de galocha, hein, seu sujeitinho!
+6D:7346 Aaah, que batalha mais sem graça!
+6D:735D Aaah, que perda de tempo! Uahahaha! Uahahahahahaha!
+6D:7385 Que é isso? Por que o maioral aqui... Hã? Uma tonturinha... Será impressão?
+6D:73B2 M-minha cabeça... Que tontura...
+6D:73C3 Uahahaha! Pelo visto, achou que ia ganhar, né? Bem feito!!
+6D:73EC Aaah, que perda de tempo! Uahahaha! Uahahahahahaha!
+6D:7411 Que é isso? Por que o maioral aqui... Hã? Uma tonturinha... Será impressão?
+6D:7414 Que é isso? Por que o maioral aqui... Hã? Uma tonturinha... Será impressão?
+6D:743E M-minha cabeça... Que tontura...
+6D:7441 M-minha cabeça... Que tontura...
+6D:7452 Uahahaha! Vou mostrar pra todo mundo a medalha que o perdedor do {P} me deu!
+6D:7483 O quê? Empatei com um bobo?? Então eu também sou bobo... E olha que faço aula de reforço...
+6D:7508 A regra Pro é muito profunda, né, {P}!
+6D:75A1 De agora em diante, pretendo usar só o Mestre Branco!
+6D:7644 É a final. Vou testar aquela estratégia que bolei nas batalhas até aqui!
+6D:7647 É a final. Vou testar aquela estratégia que bolei nas batalhas até aqui!
+6D:7673 Aquela vem pra cá, então, se eu fizer assim aqui, deve dar certo.
+6D:769B A partir de agora, o mais importante é cuidar da hora certa de usar esta carta.
+6D:76CC Será que eu provoquei você, {P}, com esta liderança?
+6D:76ED Na regra Pro, uma vantagem pequena você nem leva em conta, né, {P}?
+6D:771A Hmm, é a hora da verdade.
+6D:772D Se eu não apertar mais um pouco agora, quem fica em apuros sou eu.
+6D:7755 Uma Super Carta. Se bem que também é uma chance pra mim...
+6D:77D2 Ei, vamos encerrar.//     Tá          Não quero
+6D:77F0 Você não desiste mesmo, hein, {P}...
+6D:780A Agora que cheguei até aqui, posso usar isto a qualquer momento.
+6D:785B Contra você, {P}, não dá pra relaxar, mesmo estando na frente.
+6D:7882 Hmm, fiquei bem pra trás... Só me resta apostar naquela estratégia...
+6D:78C6 Oba! A batalha saiu do jeitinho que eu imaginei!
+6D:78E5 Eu já tinha desistido de subir pontos nesta batalha. Por isso estou feliz!
+6D:7911 Hmm, que pena... Essa derrota dói.
+6D:792C Hmm, o adversário era duro, mas que pena...
+6D:7949 Foi por pouco. Se aquela carta não viesse naquela hora, acho que eu perderia.
+6D:7979 Essa vitória vale muito! Foi contra você, {P}, e ainda subi pontos!!
+6D:79A5 A sua persistência é incrível mesmo, {P}! Você me deu uma boa dica.
+6D:79CF Não perder a cabeça nem no apuro é a sua força! Você me venceu.
+6D:7A11 Empate... Pra mim foi sorte. E pra você, {P}, como foi?
+6D:7A8A Afinal, 50 medalhas são tentadoras, né? Vou me esforçar!
+6D:7AAC Está difícil conseguir as cartas que eu quero, então quero muitas medalhas.
+6D:7ADC O que me assusta é o seu embalo daqui pra frente, {P}.
+6D:7B13 Consegui! Vencendo você, {P}, o resto do caminho fica bem mais fácil!
+6D:7B42 A medalha faz falta, mas o que dói mesmo é perder...
+6D:7B63 Consegui! Vencendo você, {P}, o resto do caminho fica bem mais fácil!
+6D:7B92 A medalha faz falta, mas o que dói é perder... E faltava tão pouco...
+6D:7BC0 Faltava 1 medalha pra eu comprar um pacote de reforço. Obrigado!
+6D:7BE4 Empate... Confesso que fiquei um pouco aliviado.
+6D:7C5F Você não tem medalhas, então não dá pra desistir, {P}!
+6D:7C83 Isso! Nada de desistir, vamos lutar até o fim!
+6D:7CE5 Sem ter medalha nenhuma, que bobagem é essa que tá falando?
+6D:7D09 Faça como quiser. Já, já eu acabo com o seu sofrimento!
+6E:4031 Não vai ser que nem da outra vez, não, pô!
+6E:4047 Hoje eu tô voando, pô!
+6E:4059 Tô sentindo cheiro de vitória, pô!
+6E:406F Pode até passar um pouco na frente que eu nem ligo, pô!
+6E:408D O tempo tá fechando, pô!
+6E:4155 Quem diria? Acabei ganhando, pô!
+6E:4169 Quem diria? Ganhei de novo, pô!
+6E:4180 Quem diria? Acabei perdendo, pô!
+6E:4194 Ganhei no sufoco, pô! Quase que faço xixi nas calças, pô!
+6E:41B1 Ganhei no sufoco, pô! Quase que faço xixi nas calças, pô!
+6E:41B4 Ganhei no sufoco, pô! Quase que faço xixi nas calças, pô!
+6E:41D4 Eu sou um cara azarado, pô!
+6E:4288 O papai aqui começa, pô!
+6E:4295 Chegou a minha vez, pô!
+6E:4298 Chegou a minha vez, pô!
+6E:42B0 Acho que já tô entendendo tudo de batalha, pô!
+6E:4305 O plano é decidir isso com a vitória do papai aqui, pô!
+6E:4308 O plano é decidir isso com a vitória do papai aqui, pô!
+6E:4360 Quem diria? Vitória do papai aqui, pô! Na próxima vou com tudo também, pô!
+6E:438B Quem diria? Eu sou um cara muito strong, pô!
+6E:43A8 Quem diria? O papai aqui perdeu, pô!
+6E:43BD Quem diria? Acabou com a vitória do {P}, pô!
+6E:43DC Quem diria? Acabei ganhando com a maior classe, pô!
+6E:43F8 Quem diria? Eu sou um cara muito strong, pô!
+6E:4415 Dei um sufoco no {P}, então tô até meio contente, pô! Mas perdi, pô!
+6E:4445 Quem diria? Acabou com a vitória do {P}, pô!
+6E:4448 Quem diria? Acabou com a vitória do {P}, pô!
+6E:4464 Faturei 1 medalha, pô!
+6E:4467 Faturei 1 medalha, pô!
+6E:4477 Quem diria! Deu empate, pô.
+6E:447A Quem diria! Deu empate, pô.
+6E:44B6 Tenho uma estratégia secreta, pô!
+6E:451A Aposto que tá pensando que eu tô diferente de antes, né? Pô!
+6E:458E Tá com cara de quem nunca pensou em pegar o papai aqui na final, pô!
+6E:4591 Tá com cara de quem nunca pensou em pegar o papai aqui na final, pô!
+6E:45E8 A deusa da vitória tá sorrindo pra mim, pô!
+6E:4602 Pode passar um pouco na frente que eu nem esquento, pô!
+6E:461B Posso tá encurralado, mas não entrego os pontos, pô!
+6E:4698 Vamo parar aqui, pô!//     Falou        Não
+6E:46B5 Ô, vamo encerrar, pô!//     Falou        Não
+6E:46D5 Continuar não tem graça, pô...
+6E:4714 Quem diria?! Acabei ganhando duas vezes, pô!!
+6E:474D Que azar o meu, pô...
+6E:4762 Que nervoso, pô! Até pingou xixi, pô!
+6E:477E Quem diria?! Duas vitórias do papai aqui, pô!
+6E:4796 Que cara sortudo demais, pô! Mas a próxima batalha não vai ser que nem agora, pô!
+6E:47C7 Isso já passou da sorte, você é um cara assustador, pô!
+6E:47EA Valeu, pô!
+6E:485A Quem não tem medalha não pode desistir... Isso é coisa que até eu sei, pô!
+6E:4890 Mais um pouco e eu ia achar que você é um frouxo, um molenga, pô!
+6E:492A Você demora demais! Pense em uns 3 segundos./"Impossível, senhorita."
+6E:49E4 É o segundo jogo./"Com calma, senhorita, por favor."
+6E:49E7 É o segundo jogo./"Com calma, senhorita, por favor."
+6E:4A0E O que eu mais detesto é esperar.../"Digo o mesmo, senhorita."
+6E:4A40 Você me dá nos nervos.../"Mil perdões, {P}..."
+6E:4AC8 Chorando ou rindo, este é o jogo decisivo!/"Força, senhorita!"
+6E:4B36 Quem ri por último sou eu!/"Ria à vontade, senhorita."
+6E:4BA1 Acha que vou permitir que você lidere?/"Acha, sim. É claro."
+6E:4BD5 Vamos parar por aqui. Isto está sem graça./"Não pode, senhorita."
+6E:4C0D A vitória é minha. Fico por aqui./"Tem que ir até o fim, senhorita."
+6E:4CDB Então vou encerrar, está bem?//     Sim         Não mesmo
+6E:4D93 Com tanta diferença, não há por que continuar./"Continue."
+6E:4E43 Ohohohoho! Com a sua licença.../"Esplêndido, senhorita."
+6E:4E6E Este jogo não valeu./"Isso não se pode aceitar, senhorita!"
+6E:4EA0 Genzo, isto é um pesadelo?/"É a realidade. Meus pêsames..."
+6E:4ED4 Ohohohoho! Que jogo fácil./"Seu lenço, senhorita. Está suando."
+6E:4F41 Houve trapaça nesta batalha./"Não houve, não, senhorita..."
+6E:5143 Oh, hohoho! Que jogo sem emoção./"A senhorita está pálida..."
+6E:51B3 Genzo, isto é para você. Tome./"Ahn... Muito obrigado."
+6E:51E6 Empate? Detesto recomeçar!/"Então talvez deva desistir..."
+6E:527B Você não tem medalha. Por mim, tanto faz, mas regras são regras.
+6E:532C Desculpe por ser tão calado...
+6E:5374 Desculpe por começar...
+6E:5385 Desculpe por ir depois...
+6E:5396 Desculpe ser um adversário tão sem graça...
+6E:53AB Desculpe...
+6E:53F1 Desculpe tomar o seu tempo...
+6E:5406 Desculpe fazer você jogar três vezes...
+6E:5438 Não tem jeito...
+6E:5441 Acabou pra mim...
+6E:5457 Está tudo acabado...
+6E:54E4 Ah... Fui recusado...
+6E:5500 Haa...
+6E:5508 Hoo...
+6E:5510 Alguém como eu... Alguém como eu...
+6E:5538 Alguém como eu ganhou uma... Foi por acaso... Desculpe...
+6E:5560 D-desculpe...
+6E:556A ...
+6E:5574 Eu sabia...
+6E:557B Alguém como eu ganhou uma... Foi por acaso... Desculpe...
+6E:557E Alguém como eu ganhou uma... Foi por acaso... Desculpe...
+6E:55A3 D-desculpe...
+6E:55A6 D-desculpe...
+6E:55B0 ...
+6E:55B7 Eu sabia...
+6E:55BA Eu sabia...
+6E:55C4 Muito obrigado... Desculpe...
+6E:55DC Empate...
+6E:561D Desculpe ser mesmo tão calado...
+6E:565D Desculpe, foi por acaso...
+6E:566A Eu sabia...
+6E:566D Eu sabia...
+6E:5677 Desculpe por insistir tanto...
+6E:5684 Uuh...
+6E:5687 Uuh...
+6E:568C Muito obrigado... Desculpe...
+6E:568F Muito obrigado... Desculpe...
+6E:56A7 Desculpe ter dado empate...
+6E:570F Você não tem medalha... Ficou só na tentativa... Desculpe...
+6E:5735 Você mudou de ideia...
+6E:57DC Luta comprida, hein? Já tá dando uma preguicinha. Não que seja chato, viu?
+6E:5858 Segundo jogo, né... Ah, vai ser o que tiver que ser, viu?
+6E:587B Ultimamente os fãs me chamam de "Keni", viu? Será que tão me zoando?
+6E:5920 É a decisão do título, hein. Pressão braba, viu? Sou meio medroso, né...
+6E:5A2C Os jornais de esporte vivem dizendo que eu vacilo na beira do ringue, viu?
+6E:5AED Ai, que preguiça... Não vai querer parar?//     Sim        Ainda não!
+6E:5B62 Seu HP caiu um monte e você aí, na maior cool. Super positivo, hein?
+6E:5C40 Achou que eu ia dizer "Gottsuan desu!"? Fora do ringue ninguém fala isso, né?
+6E:5CA3 Perdi, né? Que pena, sério. E olha que não fiz corpo mole que nem no sumo, viu?
+6E:5E23 Decidir num jogo só é que nem sumo, né? Mas não tem nada a ver, viu?
+6E:5E8F Ganhei, né? Vou pra próxima. Vem semana que vem? Claro que vem, né?
+6E:5EC5 Perdi... Ah, é por aí mesmo, né? Semana que vem eu volto, viu?
+6E:5EEF Ganhei, né? Vou pra próxima. Vem semana que vem? Claro que vem, né?
+6E:5F22 Perdi... Ah, é por aí mesmo, né? Semana que vem eu volto, viu?
+6E:5F25 Perdi... Ah, é por aí mesmo, né? Semana que vem eu volto, viu?
+6E:5F4C Valeu! Foi sorte mesmo, né? Como forma de dizer, assim.
+6E:5F4F Valeu! Foi sorte mesmo, né? Como forma de dizer, assim.
+6E:5F72 Vai ter que repetir a luta, né?
+6E:5F75 Vai ter que repetir a luta, né?
+6E:604B Bem, é a vez do tio.
+6E:6129 Ué? Está em apuros, garoto? Acho que não vai dar, mas não desista, hein.
+6E:6155 Ué? Usando a Super Carta numa hora dessas? Você não entende muito, né...
+6E:61DD É melhor parar. Você também já entendeu, né?//     Sim          Não
+6E:6209 Ai, ai... Criança é assim mesmo...
+6E:625F Vamos ao segundo jogo. Pense bem, garoto, até onde você conseguir.
+6E:6262 Vamos ao segundo jogo. Pense bem, garoto, até onde você conseguir.
+6E:628A Até que é divertido jogar com você. Criança faz cada coisa sem pé nem cabeça.
+6E:630C A disputa ir tão longe... Pelo visto, não dá pra relaxar nem contra uma criança...
+6E:633E Contra criança, a gente fica cheio de dedos... Se você chorar, complica...
+6E:63B1 Puxa, foi mal. Peguei bem leve, mas parece que pra você ainda não bastou.
+6E:640E Você ganhou de novo. Hoje você está mesmo com tudo. Que garoto sortudo.
+6E:6446 Que pena, eu te dei uma chance... Você também tem culpa por demorar a finalizar.
+6E:647D Ai, ai... Você não aproveita as chances. Fingir que estou em apuros dá um trabalhão.
+6E:64ED Xi, errei... Esqueci que já tinha te deixado ganhar e perdi de propósito outra vez.
+6E:6551 Você não sabe, mas levar um jogo pro empate de propósito exige muita técnica.
+6E:65D6 Garoto, você não tem medalha. É distraído até fora da batalha, hein.
+6E:6604 Isso, desista de desistir. O tio nem ficaria feliz com uma medalhinha só.
+6E:6665 Não via a hora. Vamos lá!
+6E:6678 Que tal duelar cantando "Os Jovens", meu rapaz?!
+6E:66BB Muito bem! Começo eu, com licença!
+6E:66CB Não via a hora. Vamos lá!
+6E:66CE Não via a hora. Vamos lá!
+6E:66E1 Eu já apareci num programa de TV, o "Ranking dos Músculos"! Ficou surpreso?
+6E:6761 Vamos, vamos! Que venha a última luta: leal, honrada, fresca e revigorante!
+6E:6764 Vamos, vamos! Que venha a última luta: leal, honrada, fresca e revigorante!
+6E:6798 Comecei este jogo para me tornar um atleta intelectual!
+6E:67C0 Uoooooo! Estou na frente!!
+6E:67D8 Nuoooooo! Você está na frente!!
+6E:67F0 Guoooooo! Apuros! Grandes apuros! Porém... não serei vencido!!
+6E:6819 Uooooooo! É a chance! A grande chance! Porém... não baixarei a guarda!!
+6E:6847 Buoooooo! Uma Super Carta! Porém... não vou desistir!!
+6E:68CC Muito bem, vamos encerrar!//     Sim!       Não quero!
+6E:68E9 Reconheço a sua garra! Porém... eu quero parar!
+6E:6942 M-mamãe... Olha só, eu... Eu ganhei!
+6E:6964 Muito bom! Esse soco doeu! Agora é a minha vez de revidar!
+6E:698E Hahahahahaha! Que sensação revigorante!! Um brinde à sua vitória!!
+6E:69E3 Mamãe, você me... me protegeu... Eu ganhei... Eu ganheeeeei!!
+6E:6A19 Hahahahahaha! Mandou bem, meu rapaz! Seu danadinho!!
+6E:6A3B Hahahahahaha! Que sensação revigorante!! Um brinde à sua vitória!!
+6E:6A69 O que você perdeu não foi uma coisinha dessas! Foi... a GARRA!
+6E:6A9E Empate! Nós dois fomos muito bem!! Hahaha! Hã? Tem que jogar de novo?
+6E:6B31 Você não tem medalha! É uma provação que Deus lhe deu! Vamos, levante-se!
+6E:6B67 Isso é que é ser homem! Que bom que se reergueu. Vamos cantar bem alto!
+6E:6C42 "Pode ir primeiro, chefia!"/"Quem começa somos nós!"
+6E:6C64 "Eu me rendo!"/"Mas tu nem fez nada ainda!"
+6E:6C67 "Eu me rendo!"/"Mas tu nem fez nada ainda!"
+6E:6CFB "Muito prazer!"/"Não é hora de palhaçada, criatura!"
+6E:6D1E "Se a gente perder essa, o patrão mata nós dois..."/"Essa é verdade."
+6E:6F34 "A segunda também é nossa. Agora a terceira..."/"Vai até quando?!"
+6E:6F62 "Como previsto, nós ganhamos!"/"A gente perdeu, ô!"
+6E:7009 "Eu detesto esse jogo."/"Isso é dor de cotovelo, é?!"
+6E:706D "Obrigado! Depois o meu parceiro come com shoyu."/"E eu sou o quê?!"
+6E:70A1 "Deu empada!"/"É EMPATE, criatura! Empada é de comer!"
+6E:7161 "Entendido, vai desistir."/"Ele tá dizendo que não vai!"
+6E:7234 Segundo jogo... Hu hu hu... O segundo...
+6E:724A Você não deve saber... o meu segredo... Hu hu hu... Não deve...
+6E:72A8 Agora se decide... Tudo... vai acabar... Hu hu hu...
+6E:72AB Agora se decide... Tudo... vai acabar... Hu hu hu...
+6E:72CA {P}...//Está se divertindo...? Hu hu hu...
+6E:7307 A felicidade dos outros... não me... agrada muito... Hu hu hu...
+6E:732A Hu hu hu... É muito... sofrido...
+6E:733E {P}... está em apuros... Hu hu hu... Coitadinho...
+6E:7449 Eu... ganhei... Mas... não estou feliz... Hu hu hu hu...
+6E:7470 {P}... parece... tão contente... Hu hu hu...
+6E:748F Hu hu hu... {P}, tão feliz... E eu, tão infeliz... Hu hu hu...
+6E:74BB Eu... ganhei... Mas... no fundo... quem é feliz... é {P}...
+6E:74E9 Vitória... minha... Hu hu... Mas é só isso... Hu hu hu...
+6E:7520 Eu... perdi... Hu hu hu... Sou uma mulher... sem sorte... Hu hu...
+6E:754C É o meu... fim... Quem roubou minha esperança foi {P}... Hu hu... Parece feliz...
+6E:7606 Sem ter medalha... tentou desistir... Sem ter... tentou! Hu hu hu...
+6E:7636 {P}... não vai... desistir... Disse que ia, sem ir... Hu hu hu... Disse...
+6F:4043 E aí, é ou não é um jogo eletrizante?
+6F:405A Hoje eu tô em grande forma!
+6F:406E Não posso me afobar agora...
+6F:4083 O jogo tá só começando!
+6F:4147 É isso, ganhei!
+6F:4154 Ai! Me pegaram.
+6F:4166 Foi por pouco!
+6F:4171 Que jogo cheio de emoção!
+6F:4187 Você desiste rápido, hein...
+6F:419A Empate? Isso é raro.
+6F:4256 É o frio inverno... O tristonho Vento do Norte quer levar embora uma folhinha...
+6F:4259 É o frio inverno... O tristonho Vento do Norte quer levar embora uma folhinha...
+6F:4290 Por favor, Vento do Norte, me deixe em paz... Espero a primavera trazer minhas amigas...
+6F:431A O inverno frio, tão frio, voltou... O Vento do Norte deste ano está meio malvado.
+6F:431D O inverno frio, tão frio, voltou... O Vento do Norte deste ano está meio malvado.
+6F:4353 Vento do Norte... Por que me maltrata? Com essa carinha tão triste...
+6F:43D3 Que inverno gelado... O Vento do Norte acabou vendendo a alma ao diabo...
+6F:4447 Fiz uma carinha brava... O Vento do Norte fingiu que não viu... Não vê as minhas lágrimas?
+6F:4520 Um enorme, enorme furacão quer me carregar... É você, não é, Vento do Norte?
+6F:4672 O Vento do Norte me levou embora... Mas foi um sonho... Um instante de paz...
+6F:46AC O Vento do Norte enfim me levou... Mas eu perdoo... Você também se sente só...
+6F:46E6 Aquela estrela deve ser o Vento do Norte... Pobre Vento... Adeus... adeus...
+6F:475A O tristonho Vento do Norte me levou... Eu entendo... Tem medo da primavera...
+6F:4899 Você nem tem tesouro nenhum... Vento do Norte, estava zombando de mim...
+6F:4978 Kyakya! Ukiii!!
+6F:49C5 Kikikiki! Ukikii!!
+6F:4AA7 [Intérprete] "Ela quer parar..."//     OK         Não quero
+6F:4BA7 Kya! Kya! Kya!
+6F:4C1A [Intérprete] "Sem medalha, não dá para desistir.
+6F:4CE0 {P} ESTÁ EM APUROS.
+6F:4DBA EU VENCI.
+6F:4DC9 {P} VENCEU. O COMPUTADOR NÃO SENTE RAIVA.
+6F:4DEE VENCI POR MUITO POUCO.
+6F:4E03 {P} VENCEU POR POUCO. O COMPUTADOR NEM DIZ "QUE PENA".
+6F:4E32 DEU EMPATE.
+6F:4E3F Encerrando a batalha no computador.
+6F:4EA3 Hu, hu, hu... Ousa me desafiar... Ao menos essa coragem eu reconheço...
+6F:4EC9 Existe mais um homem imprudente como você... O nome dele é Masaru...
+6F:4F19 Hu, hu, hu... Eu não cometo erros. Jamais cometerei...
+6F:4F5D Nuu! Conseguir me encurralar assim... É mesmo um companheiro do Masaru!
+6F:4F89 Hu, hu... Vai cair assim mesmo? Um companheiro do Masaru não cairia...
+6F:504D Não me parece uma decisão acertada...
+6F:5063 Pois bem... Parece que chegou a hora de mostrar o meu verdadeiro terror...
+6F:50C2 Vire esta batalha desfavorável. Você consegue... se for companheiro do Masaru...
+6F:51AC Há uma força oculta em você... mas incompleta... Ainda não pode se unir ao Masaru...
+6F:51E5 Você talvez seja mais forte que o Masaru. Ele precisa de você. Cuide de Masaru Kado!
+6F:5220 Quem diria, um empate...
+6F:5252 Vou decidir isso na batalha!
+6F:5261 Vou decidir isso na batalha!
+6F:5264 Vou decidir isso na batalha!
+6F:5276 Eu não vou perder... Não posso perder de jeito nenhum!
+6F:5293 Que adversário duro... Será que você é um assassino da gangue Derodero?!
+6F:5316 Tá na hora de decidir!
+6F:5388 Vamos acabar com a batalha aqui e agora!//     Tá          Não
+6F:53B0 Ugh... Quer dizer que não vai largar a esperança... Fazer o quê.
+6F:53D0 Fazia tempo que um adversário não incendiava meu coração assim!
+6F:540D Você não é do tipo que vai me deixar ganhar fácil... Eu sei bem disso!
+6F:548C Muito bom... Pelo visto, você é um companheiro meu... Agora entendi!
+6F:54B4 Não me leve a mal...
+6F:5527 É a minha vez...
+6F:552A É a minha vez...
+6F:5557 Agora, um pequeno erro pode ser fatal... Batalhe com cautela...
+6F:55A5 Bem... Tente decidir neste turno... Senão, da próxima, quem vai sofrer é você...
+6F:55DC Vamos, parece que esta longa batalha está chegando ao fim...
+6F:5620 O monte acabou... Quem tiver mais HP vence, portanto, encerremos a batalha...
+6F:5654 Está de acordo, {P}?//     Sim          Não
+6F:5671 Vamos parar por aqui...//     Sim          Não
+6F:5674 Vamos parar por aqui...//     Sim          Não
+6F:5690 Saber a hora de se retirar também é importante...
+6F:5693 Saber a hora de se retirar também é importante...
+6F:56B1 Que tal eu mostrar agora do que o Mestre Maravilha é capaz...
+6F:56D7 Bem, vou começar a levar a sério e partir para o ataque...
+6F:57C0 Que pena... Tomara que isso lhe sirva de experiência valiosa...
+6F:58DC É a vez da moça aqui...
+6F:593A A moça aqui começa♡ Com licença, garotinho...
+6F:594F É a vez da moça aqui...
+6F:5952 É a vez da moça aqui...
+6F:5961 Garotinho, você tem irmãos? Se tiver um mais velho, me apresenta♡
+6F:59D0 Se ganhar esta, uma coisa boa espera por você... Força, garotinho...
+6F:59D3 Se ganhar esta, uma coisa boa espera por você... Força, garotinho...
+6F:5B2E Ai, garotinho, como você é teimoso...
+6F:5BA3 Você ganhou uma. Se ganhar mais uma, uma coisa boa espera por você♡
+6F:5BCE Ora, a moça aqui perdeu... Tenho que cumprir a promessa♡
+6F:5C43 Você ganhou uma. Se ganhar mais uma, uma coisa boa espera por você♡
+6F:5C46 Você ganhou uma. Se ganhar mais uma, uma coisa boa espera por você♡
+6F:5C6E Ora, a moça aqui perdeu... Tenho que cumprir a promessa♡
+6F:5C71 Ora, a moça aqui perdeu... Tenho que cumprir a promessa♡
+6F:5C95 Obrigada, garotinho. Que linda medalha. Vai ser o amuleto da moça aqui♡
+6F:5CC2 Deu empate. Vamos, outra vez♡
+6F:5D21 Ora, ora... Parece que você não tem medalha... Que apressadinho♡
+6F:5D46 Está bem, garotinho... Vamos, continue jogando com a moça aqui♡
+6F:5D98 É a vez deste samurai!
+6F:5DAB Nobre {P}, porventura não apreciais dramas de samurai?
+6F:5DE7 Este samurai começa. Com vossa licença!
+6F:5DFB É a vez deste samurai!
+6F:5E80 Pois bem, novamente vos rogo um duelo leal!
+6F:5E83 Pois bem, novamente vos rogo um duelo leal!
+6F:5EC5 Pelo visto, estou ligeiramente à frente...
+6F:5EE1 Nobre {P}, estais à minha frente.
+6F:5F25 Nobre {P}, estais lutando de costas para o rio!
+6F:5F40 A-ah, monstro maldito! Hei de vos castigar!
+6F:5FBE Nobre {P}, não encerramos?//     Seja        Recuso
+6F:5FE6 Hum... Talvez seja o espírito do bushido, mas não sei se convém...
+6F:6028 Cá, cá, cá! O primeiro ponto é deste samurai.
+6F:604A Cá, cá, cá! E assim o caso está encerrado!
+6F:6064 Rendo-me! Fui derrotado.
+6F:607B Eis o vencedor! Nobre {P}, esplêndido!
+6F:6097 Cá, cá, cá! O primeiro ponto é deste samurai.
+6F:609A Cá, cá, cá! O primeiro ponto é deste samurai.
+6F:60B9 Cá, cá, cá! E assim o caso está encerrado!
+6F:60BC Cá, cá, cá! E assim o caso está encerrado!
+6F:60D3 Eis o vencedor! Nobre {P}, esplêndido!
+6F:60D6 Eis o vencedor! Nobre {P}, esplêndido!
+6F:60F5 Eis o vencedor! Nobre {P}, esplêndido!
+6F:6114 Tão magnífica moeda de ouro... Sou-vos grato.
+6F:6130 É um empate.
+6F:619B Pelo visto, não trazeis medalha... Conformai-vos!
+6F:6290 EU IR PRIMEIRO, COM SUA LICENÇA.
+6F:62A5 AGORA SER VEZ DE BOBOKOV, SIM?
+6F:6341 QUEM PERDER AQUI VIRAR CADÁVER, NÉ. NÃO TER QUEM RECOLHER?
+6F:6584 {P} GANHAR DE BOBOKOV, NÉ.
+6F:6756 EU VENCER, ENTÃO DESEJAR.
+6F:6793 GANHAR MEDALHA. NÃO PARECER MUITO COM MOEDA RUSSA.
+6F:6828 NÃO TER MEDALHA, ENTÃO HARAQUIRI SER IMPOSSÍVEL.
+6F:6843 HARAQUIRI DOER MUITO, ENTÃO VOCÊ DESISTIR DELE?
+6F:68AF Eu vivo jogando esse jogo com o meu filho.
+6F:68CD Já tá na hora do segundo tempo, né?
+6F:6906 Olha, a tia vai começar, viu? Desculpa aí.
+6F:691D É a vez da tia, ó.
+6F:6920 É a vez da tia, ó.
+6F:6930 Meu filho, sabe... adora vestir roupa de menina. Fico sem jeito com os vizinhos.
+6F:69BB Bora, vamos decidir isso.
+6F:69CD Esse meu filho é um palhaço, não dá pra saber o que se passa na cabeça dele. Difícil!
+6F:6A43 Ai, ai, a tia tá quase apanhando. Que sufoco! E agora?
+6F:6A6D Ih, você tá quase perdendo, ó. Que sufoco, hein? Desculpa, viu?
+6F:6B69 Se eu ficar avoada, perco sem nem perceber.
+6F:6B89 Se cuida, seu HP caiu um bocado. Tá sabendo? Desculpa me meter.
+6F:6BDE Ih! A tia tá perdendo feio, ó. O que você fez?
+6F:6C5E Você ganhou. Mas na próxima a tia não perde, não!
+6F:6C80 Você é forte, hein? A tia perdeu... Nem sei o que dizer.
+6F:6CA3 A tia ganhou uma. Forte, né, a tia?
+6F:6CA6 A tia ganhou uma. Forte, né, a tia?
+6F:6CC7 A tia acabou ganhando. Desculpa, viu? Não fica bravo, tá?
+6F:6CEA Você ganhou. Mas na próxima a tia não perde, não!
+6F:6CED Você ganhou. Mas na próxima a tia não perde, não!
+6F:6D0F Você é forte, hein? A tia perdeu, nem sei o que dizer.
+6F:6D35 Que chato ganhar uma coisa tão boa... Obrigada, vou ficar com ela. Desculpa.
+6F:6D5E Deu empate. Isso quase nunca acontece, né?
+6F:6DCC Bem que essas medalhas podiam valer no mercado do bairro... Não acha?
+6F:6E5E Se o prêmio fosse dinheiro, a tia não perdia, não.
+6F:6E84 A tia ganhou! Desculpa. Vou pra próxima, viu? Desculpa mesmo!
+6F:6EB7 Se o prêmio fosse dinheiro, a tia não perdia, não.
+6F:6EBA Se o prêmio fosse dinheiro, a tia não perdia, não.
+6F:6EDD Que chato ganhar uma coisa tão boa... Obrigada, vou ficar com ela. Desculpa.
+6F:6EE0 Que chato ganhar uma coisa tão boa... Obrigada, vou ficar com ela. Desculpa.
+6F:6F06 Deu empate. Isso quase nunca acontece, né?
+6F:6F09 Deu empate. Isso quase nunca acontece, né?
+6F:700E Este jogo me cansa... É o Card... Hérnia! Haha! Pegou?
+6F:7114 Vamos pôr um fim! E na omelete, pôr ketchup! Nahaha! Ih, o tio pifou!
+6F:7117 Vamos pôr um fim! E na omelete, pôr ketchup! Nahaha! Ih, o tio pifou!
+6F:714E Seu pai também faz você rir com piadas ótimas como as do tio?
+6F:717C Estou na frente! Lide... rança e bonança! Como eu digo essas coisas!
+6F:71D5 Hmm, apuros, a coisa ficou feia. Vida de homem é Stallone... digo, é dureza!
+6F:720B Será que dou o golpe final com esta? Depois do dois vem o... três-vão! Sacou?
+6F:72CB Ei, ei, encerra-te, Sésamo!//     Sim        Não quero
+6F:734E Oba! Ganhei! Ganha... fanhoto! Hahaha! Que cara divertido que eu sou, né?
+6F:73BB Perdi de novo, a patroa me bate! Ela é uma fe... Hã! Já usei essa piada?
+6F:74E7 Ora, ora! Empate, empada, repartido de lado, 7 pra 3! Já nem entendo nada!
+6F:7576 Você não tem medalha, ora bolas de gude! Não dá pra desistir.
+78:4502 sobe de nível
+78:456D sobe de nível
+78:4586 sobe de nível
+78:464E sobe de nível
+78:467A sobe de nível
+78:46BF sobe de nível
+78:4763 sobe de nível
+78:477E sobe de nível
+78:48D7 sobe de nível
+78:4903 sobe de nível
+78:4962 sobe de nível
+78:4A8B Ataca o Mestre
+78:4AAA sobe de nível
+78:4AD4 Também troca 2 de lugar
+78:4CF4 ataca
+78:4ECA ataca
+78:5862 Gruda em quem o derrubou/e causa dano!

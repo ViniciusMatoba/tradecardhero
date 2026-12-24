@@ -1,0 +1,143 @@
+1A:769C Agora, vamos começar.
+1A:76A8 Estarei esperando o seu desafio!
+1A:76C3 Empate... Vamos de novo.
+1A:76D5 [Dr. Takumi] Esplêndido, {P}!
+1A:76EB Você não deve estar muito surpreso, mas o Mestre X, na verdade, sou eu.
+1A:771B Finalmente você chegou ao topo do Card Hero!
+1A:7741 Pronto, o Mestre Fantasma, o "Mestre Maravilha", é seu!
+1A:7768 No lugar do golpe que aparece como "???????"...
+1A:7786 ...você pode escolher, entre 6 tipos de golpe, o que quiser usar.
+1A:77B2 Eu tinha escolhido o "Retorno", mas é só gosto meu, não chega a ser uma dica.
+1A:77E8 Então, qual vai ser? Escolha entre estes 6 tipos.
+1A:7808   Retorno       Despertar/  Cura          Recomeço/  Compra 5      Renovar
+1A:7838 Vai ficar com "{A}"? Não dá pra voltar atrás, então pense bem.
+1A:786B "{A}", certo?//     Sim          Não
+1A:788F Certo, decidido. Os golpes do seu Mestre Maravilha são "Rotação", "Escudo Mola" e...
+1A:78C9 ..."{A}"!
+1A:78D7 {P} finalmente conseguiu o Mestre Fantasma, o "Mestre Maravilha"!
+1A:7903 [PC] DESEJA UMA BATALHA NO PC?//     Sim          Não
+1A:7929 ESCOLHA A REGRA./       Regra Pro/       Regra Sênior/       Regra Júnior
+1A:795C ESCOLHA A REGRA.//       Regra Sênior/       Regra Júnior
+1A:7987 ESCOLHA A INTELIGÊNCIA./       Normal/       Esperto/       Muito esperto
+1A:79BB ESCOLHA O DECK PARA A BATALHA NO PC.
+1A:79D9 USAR O DECK "{B}"?//     Sim          Trocar
+1A:7A04 AJUSTAR O DECK "{B}"?//     Sim          Não
+1A:7A32 COMO COMEÇAR?/     {P} começa/     O PC começa/     Decidir no joquempô
+1A:7A6F Jooo-queeem...
+1A:7A9F CONTINUAR A BATALHA NO PC?//     Sim          Não
+1A:7AC3 [Dr. Takumi] Que incrível, {P}! Completar a coleção com o Mestre X...
+1A:7AEC Estou tomado por uma emoção enorme. Parabéns de verdade!
+1A:7B16 [Dr. Takumi] {P}, parabéns de verdade. Você é um duelista e tanto!!
+1A:7B46 Agora que tem o Mestre Maravilha, você vai levar boa vantagem nas batalhas.
+1A:7B7C Se souber usar bem a Rotação, vai dar pra fazer um monte de combos.
+1A:7BB7 Então, que tal eu preparar um deck de exemplo pro Mestre Maravilha?
+1A:7BE2 Hum, hum... Certo, lá vou eu. Vou montar um deck de 30 cartas pra classe Pro.
+1A:7C0F Pronto! O exemplo de deck Maravilha ficou assim, veja.
+1A:7C39 Bom, é só um exemplo, então ajuste do jeito que for melhor pra você.
+1A:7C6A Pense num deck que aproveite bem os golpes do Mestre Maravilha. Agora vá!
+1A:7CA4 O quê? Completou a coleção com o Mestre Maravilha? Meus parabéns!
+1A:7CFE Um ponto de atenção: não ponha no deck Cartas de Magia iguais aos golpes do Mestre.
+1A:7D37 Com o Mestre Branco, por exemplo, pôr "Escudo" ou "Cura" é puro desperdício.
+1A:7D6C {P}, finalmente você já pode batalhar na classe Sênior!
+1A:7D90 É uma batalha que pede estratégia mais avançada, então vai ser um baita desafio!
+1A:7DC3 Só que os duelistas que se inscreveram antes de você provavelmente...
+1A:7DEB ...já montaram decks usando várias cartas da nova série.
+1A:7E1D Primeiro, ganhe medalhas na classe Júnior, monte um deck que encare os deles e...
+1A:7E52 ...só então vá pra classe Sênior. Também precisa se acostumar com cartas novas pra você.
+1A:7E8C Mire na promoção pra regra suprema, a Profissional! Força, {P}!
+2D:5ADB [Dr. Takumi] Oi, {P}. Que lugar maravilhoso é o Centro de Batalha!
+2D:5B07 Antes era otaku pra cá, otaku pra lá, até vocês, crianças, zoavam comigo, e agora...
+2D:5B3B ...sou o maior sucesso. Puxa, a vida é mesmo imprevisível, né...
+2D:5B69 Vamos, me mostre logo a sua coleção.
+2D:5B89 Hum, é um deck pro Mestre {A}.
+2D:5BA2 Hum, hum...
+2D:5BAA Pronto, assim está bom. Pra começar, é isso.
+2D:5BC9 Montaram um deck Sênior pra você!
+2D:5BDD Se ficar inseguro com o deck, venha consultar o Takumi aqui quando quiser.
+2D:5C0A Então, até mais.
+2D:5C15 Tem mais algum memo de deck pra conferir?//     Sim          Não
+2D:5C42 Com uma coleção dessas, dá pra fazer qualquer deck. Deixe comigo! Que tipo vai ser?
+2D:5C83 [Otaku] Ei, ei, pode parecer estranho, assim, do nada, mas...
+2D:5CA8 ...não quer vir na minha casa? Não sou nenhum suspeito, não.
+2D:5CD1 E então, vai?//     Vou          Não quero
+2D:5CF1 Então, vamos lá!
+2D:5D02 Hmm, desconfiou de mim... Mas, hoje em dia, ser cauteloso é muito bom, garoto!
+2D:5D3F Eu sou o Takumi, um otaku bem comum. Vou logo te dizendo onde é a minha casa.
+2D:5D4C Um otaku bem comum. Vou logo te dizendo onde é a minha casa.
+2D:5D5C Vou logo te dizendo onde é a minha casa.
+2D:5D6B Vou te dizer onde é.
+2D:5D76 Fiquei sabendo onde é a casa de um otaku chamado Takumi.
+2D:5D97 Apareça lá, sem falta. Acho que vai ser útil pra você.
+2D:5DBD [Takumi] Apareça mesmo, tô esperando!
+2D:5DDA [Takumi] Nossa, você é o primeiro que eu chamo e vem assim, todo faceiro.
+2D:5E05 Ser confiante é bom, mas bom menino não segue estranhos. Se bem que eu que chamei...
+2D:5E40 [Takumi] Oi, seja bem-vindo! Então o seu nome é {P}.
+2D:5E5C Então é esse o seu nome.
+2D:5E69 Você é o primeiro que eu chamo e vem. E olha que eu não pareço má pessoa...
+2D:5EA0         (ATENÇÃO!)/Criançada, NUNCA vá com/desconhecidos!!/Isto é só história de jogo.
+2D:5EE1 [Takumi] Pra falar a verdade, eu sou um pesquisador de Card Hero.
+2D:5F0B Por que chamei você? Porque os decks de crianças como você...
+2D:5F3D ...será que estão bem equilibrados? Isso não me sai da cabeça, não aguento.
+2D:5F73 Jogando com um deck desequilibrado, não dá pra sentir o verdadeiro encanto do jogo.
+2D:5FAA Por isso, me mostre logo o seu deck.
+2D:5FCA [Takumi] Hooo, o Sr. Tomezo é o seu avô? Ele acabou de ir embora.
+2D:5FFB Sem ter com quem batalhar, o seu avô vem aqui em casa, e o programa que eu fiz...
+2D:602B ...o "Card Hero PC", é o que ele joga.
+2D:604A E aí, como vai o deck? Hã? Vai ter um torneio em breve?
+2D:6081 ! Já sei, tive uma ótima ideia!! Com este programa de PC, agora você vai...
+2D:608E Tive uma ideia!! Com este programa, agora você vai...
+2D:60B2 ...lutar contra um adversário com "o mesmo deck que o seu"!
+2D:60D9 Talvez você ainda não entenda direito a força do seu próprio deck, não acha?
+2D:610F O computador usa as cartas muito bem nas batalhas, então...
+2D:6137 ...vai ser bem difícil. Mas batalhar contra o mesmo deck deve ser um ótimo exemplo!
+2D:6174 Se você ganhar essa batalha, acho que o torneio já está no papo!
+2D:61A8 {P}, experimente logo! Opa, antes disso, vamos conferir o deck.
+2D:61D9 Dê uma ajustada no deck.
+2D:61F3 Um bom equilíbrio é uns "7" monstros de Frente, "4" de Retaguarda e "4" de Magia.
+2D:6235        (Instruções)/Na tela de montar deck,/aperte o botão "Start"/e o menu aparece.
+2D:626D Escolha "Lista do Deck" e aperte A para ver o deck inteiro. Do lado direito da tela...
+2D:62A7 ...aparece o equilíbrio das cartas. Use como referência.
+2D:62CB E aí, ficou pronto?
+2D:62D7 Talvez ainda precise de uns ajustes...
+2D:62EE Se quiser, eu monto um deck bem equilibrado pra você...
+2D:6314 Se você quiser, eu monto um deck bem equilibrado. Só que, nesse caso...
+2D:6349 ...pode acabar bem diferente do deck original. Tudo bem mesmo assim?
+2D:6354 Pode ficar bem diferente. Tudo bem mesmo assim?
+2D:6382 Posso desfazer o deck atual? O nome também vai mudar...//     Sim          Não
+2D:6390 Posso montar assim? O nome do deck também muda...//     Sim          Não
+2D:63BD Hum, se eu montar aqui, o deck original é desfeito, e o nome também muda.
+2D:63F1 E então, o que vai ser?//     Por favor/     Faço sozinho
+2D:6418 Então vou tentar. Deixa ver... Isto aqui assim, aquilo ali...
+2D:6442 OK, acho que é isso. Montei o melhor deck com a sua coleção atual.
+2D:6450 Montei o melhor deck com a sua coleção atual.
+2D:6471 Agora vá pra frente do computador.
+2D:6488 Então, boa sorte.
+2D:6496 Então vamos começar.
+2D:64B1 Está pronto? Primeiro, joquempô.
+2D:64CC Muito bem! {P}, você é incrível!
+2D:64EA Hm? O torneio já não deve estar começando? Vá lá!
+2D:6519 Se esforce pra ser campeão! {P}, você consegue!!
+2D:6544 Antes de ir ao Clube Kurama, é bom você ir cumprimentar o seu avô.
+2D:6571 Parece que ele vive preocupado, querendo saber se você vai bem nas batalhas.
+2D:6590 Parece que ele se preocupa.
+2D:65A0 Perdeu, é... O computador usa bem as cartas. Mas serve de exemplo, não?
+2D:65D6 Vencer esta batalha vai ser bom pra você. Sem pressa, é só tentar várias vezes.
+2D:660F Quando você conseguir vencer esta batalha, o torneio deve estar começando, acho.
+2D:663F Vai tentar de novo?//     Sim          Não
+2D:6662 Então descanse um pouquinho.
+2D:667C Takumi
+2D:6680 Você foi campeão! Será efeito da batalha no PC? Brincadeirinha, ha, ha, ha!
+2D:66AC De agora em diante também, com as batalhas no PC...
+2D:66E6 ...mas essa conversa não vem ao caso agora. Parabéns, {P}, você mandou muito bem!!
+2D:674A VOCÊ COMEÇA.
+2D:677C [Takumi] Ora, deu empate... Acho melhor fazer de novo.
+2D:6780 Ora, deu empate... Acho melhor fazer de novo.
+2D:678C Melhor fazer de novo.
+2D:67CE [Takumi] Estou pensando em fazer um programa de PC do Card Hero.
+2D:67EF Estou pensando nisso.
+2D:67FD [Takumi] O programa de PC está quase pronto.
+2D:681B [Takumi] Em que posso ajudar?
+2D:682C      Veja meu deck/     Monte um deck//     Nada, não
+2D:6858 Quer tentar batalhar assim mesmo, por enquanto?//     Sim          Não
+2D:6865 Quer batalhar assim mesmo?//     Sim          Não
+2D:6884 [Takumi] Batalha no PC?//     Sim          Não

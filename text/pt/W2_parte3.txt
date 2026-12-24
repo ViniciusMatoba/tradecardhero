@@ -1,0 +1,101 @@
+19:6513 Então vamos começar! O deck que nós vamos usar é este aqui!!
+19:6536 Então vamos logo pro joquempô!
+19:653F Vamos pro joquempô!
+19:6572 Mesmo sendo o meu neto, não vou pegar leve!
+19:658A Opa, empate.
+19:6597 Oh, você voltou. Nice guts, {P}. Isso é que é ser homem!
+19:65A4 Nice guts, {P}. Isso é que é ser homem!
+19:65C6 Quer ver o deck antes da batalha?//     Sim          Não
+19:65EE [Vovô] Pra entrar aqui, tem que falar com o Takumi, senão não entra.
+19:6611 Senão não entra.
+19:661D [Vovô] Você não tem mais nada pra fazer aqui, né?
+19:663E Joquempô...
+19:717B [Sugiyama] Não posso mais perder desse jeito, então...
+19:7197 ...raspei toda a mesada e comprei o Trovão que eu tanto queria!
+19:71B9 De hoje em diante, podem me chamar de Sugiyama do Trovão.
+19:71DE [Sugiyama] Hmm, novatos, é? Que "deck" vocês usam?
+19:720C [Sugiyama] Então, o seu "deck" é de 6 cartas.
+19:7229 Já o menino tem um "deck" de 7 cartas.
+19:7248 [Sugiyama] É só isso. Não precisa ficar pensando muito, né.
+19:7276 [Sugiyama] É que no começo do jogo tem que embaralhar o deck, então...
+19:72A0 O que você vai comprar dá o maior frio na barriga!
+19:72B7 Entendeu? Quer que eu explique de novo?//     Sim      Não precisa
+19:72E1 [Sugiyama] É que no seu próximo turno o efeito já vai ter acabado...
+19:72F0 No próximo turno o efeito já vai ter acabado...
+19:730C Tem que tomar cuidado. ... E falando nisso...
+19:7328 Olha só a carta que é o meu orgulho!
+19:733F Com a Carta de Magia "Trovão"...
+19:7357 ...por 4 Pedras, dá pra jogar um raio de "3P" em qualquer lugar!
+19:738E [Sugiyama] Um deck de 15 cartas com cartas de magia assim, bem equilibradas...
+19:73BD [Sugiyama] Q-que coisa pra se dizer! A coleção de cartas é a nossa vida!
+19:73EC [Sugiyama] Vamos, bora batalhar!//     Sim          Depois
+19:740D ? Tá com medinho?
+19:741D Beleza, primeiro o joquempô!
+19:745A Opa, empate.
+19:7467 Da próxima, eu não perco!
+19:7476 Até outra hora.
+19:7481 Agora a gente troca quem começa e quem joga depois!
+19:74A3 Vamos começar já?//     Sim          Depois
+19:74C4 Bora tirar a limpo!//     Sim          Depois
+19:74E6 Tudo pronto?/     {A}/     {B}/       Tá bom assim
+19:751F Vamos decidir quem começa.
+19:7533 [Sugiyama] Deu empate.
+19:7546 [Sugiyama] Deu empate, então você continua {A}. Vamos de novo!
+19:7570 [Sugiyama] Você é o {P}, né? O garoto que veio outro dia com uma menina engraçada.
+19:759F Dizem que você manda bem! Hã?! Você também tem o Trovão?
+19:75CE O quê? Você tirou num pacote de reforço?! Que cara de sorte...
+19:75FC MAAAS! Batalha não se ganha só na sorte! Vou te mostrar como se usa o Trovão!
+19:7635 ... Mas você acabou de começar. Me vencer não vai dar, né?
+19:7656 Não vai dar, né?
+19:7665 Já sei! Como o Kurama não está, vamos fazer uma batalha diferente!
+19:7697 Se você conseguir ganhar uma única vez...
+19:76B3 ...te dou de presente 1 carta do meu deck que você não tenha!
+19:76DE As minhas cartas de orgulho são "Kowairu", "Bomzo", "Sly" e, claro, o Trovão!
+19:7716 Olhe bem qual você quer! Se bem que não vou entregar assim tão fácil!
+19:7744 [Sugiyama] ?! Ai, perdi! Parece que te subestimei.
+19:776A ...pelo visto.
+19:7772 Primeiro, te dou medalhas conforme o HP que sobrou.
+19:778F Agora, como prometido, escolha do meu deck 1 carta que não tenha. Homem tem palavra.
+19:77CC Você já tinha o Trovão, né? Ufa... Me salvei.
+19:77EF Você ganhou "{A}" do Sugiyama! Coloque no deck antes que esqueça!
+19:7805 Coloque no deck antes que esqueça!
+19:7824 [Sugiyama] Grr! Você é forte! Meu posto de número 2 tá em apuro!
+19:7852 Vamos batalhar de novo! Só que, dessa vez, com as regras normais!
+19:7875 [Sugiyama] Deu empate, então vamos recomeçar com você ainda {A}, mas...
+19:78A1 [Sugiyama] Que pena, mas você é bem durão!
+19:78C8 Vai me desafiar de novo?//     Claro        Depois
+19:78ED Você é um duelista cheio de raça! Beleza, vamos começar.
+19:7914 Batalha séria cansa, né. Vamos dar um tempinho.
+19:793A [Sugiyama] Eu sabia que você ia chegar até aqui! Mandou bem, {P}!
+19:7963 MAAAS acaba aqui! Em busca do meu primeiro título, hoje tô com outra garra!
+19:7996 Já repus a carta que te dei outro dia, então meu deck não ficou mais fraco!
+19:79CE Certo, joquempô. Meu estilo é jogar primeiro, então essa eu vou levar!
+19:7A01 [Sugiyama] Droga, perdi! Mas tô me sentindo de alma lavada!
+19:7A2A {P}, boa sorte! O Komai é osso duro!
+19:7A46 Quer conferir o deck?//     Sim          Não
+19:7A6A Beleza, vamos começar!
+19:7A77 Uma vitória pra cada um. Agora tem que desempatar!
+19:7A95 [Sugiyama] Aquela menina, quando fica quieta, até que é bonitinha, né.
+19:7ABD Então bora batalhar! Minha Super Carta é o "Wilder", de poder 5!
+19:7AE9 [Sugiyama] Não tem jeito! O adversário é o campeão!
+19:7B08 [Sugiyama] Te faltou garra, hein, campeão!
+19:7B26 [Sugiyama] ... Então, vamos começar. Dessa vez, vê se ganha.
+19:7B45 Vamos recomeçar do joquempô! Mas antes disso...
+19:7B66 [Sugiyama] Ooh! Com esse aqui vale a pena!
+19:7B6B Ooh! Com esse aqui vale a pena!
+19:7B83 [Sugiyama] Você é demais mesmo! MAAAS da próxima eu não perco, {P}!!
+19:7BB5 Vamos começar logo.
+19:7BC4 Vai usar o deck "{B}"?//     Sim          Trocar
+19:7BEF [Sugiyama] E aí, campeão...
+19:7C01 Soube que você judiou de uma menina novata chamada Jun.
+19:7C2D [Sugiyama] Chamou de fraca, de ruim, falou um monte de coisa e, ainda por cima...
+19:7C57 ...obrigou a Jun a batalhar várias vezes, ela não querendo, e do Robô Kurama...
+19:7C63 Obrigou a Jun a batalhar várias vezes, e do Robô Kurama...
+19:7C8B ...você levou um montão de medalhas, né? Fazendo uma novata de pato...
+19:7CB5 É medalha à vontade, é? Como é que alguém bola uma trapaça dessas?!
+19:7CEC [Sugiyama] ... Eu também não queria acreditar, mas...
+19:7D0A A Jun tava chorando. Não vejo motivo pra ela inventar uma mentira dessas...
+19:7D40 Você tá se achando só porque anda numa boa fase?
+19:7D6E ... Tsc, me deu até um mal-estar. Ei, pessoal, vamos embora.
+19:7D97 [Sugiyama] Ei, Yuichi, tá fazendo o quê? Vai ficar pra trás!
+19:7DB6 [Sugiyama] {P}! Usa as nossas cartas! Com você, a vitória é certa!

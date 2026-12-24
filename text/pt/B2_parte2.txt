@@ -1,0 +1,109 @@
+# Lote B2, parte 2: Tameo
+6E:401F Quem começa leva a melhor, pô!
+6E:402E Não vai ser que nem da outra vez, não, pô!
+6E:4044 Hoje eu tô voando, pô!
+6E:4056 Tô sentindo cheiro de vitória, pô!
+6E:406C Pode até passar um pouco na frente que eu nem ligo, pô!
+6E:408A O tempo tá fechando, pô!
+6E:40A4 Tá na hora do golpe final, pô!
+6E:40BA Acabou o monte, pô! Ganha quem tiver mais HP, então é melhor parar esta batalha, pô!
+6E:40F2 Vamo parar aqui, pô!//     Falou        Não
+6E:410F Ô, vamo encerrar, pô!//     Falou        Não
+6E:412F Continuar não tem graça, pô...
+6E:4152 Quem diria? Acabei ganhando, pô!
+6E:4166 Quem diria? Ganhei de novo, pô!
+6E:417D Quem diria? Acabei perdendo, pô!
+6E:4191 Ganhei no sufoco, pô! Quase que faço xixi nas calças, pô!
+6E:41D1 Eu sou um cara azarado, pô!
+6E:41E8 Faturei 1 medalha, pô!
+6E:41EB Faturei 1 medalha, pô!
+6E:41FB Quem diria! Deu empate, pô.
+6E:41FE Quem diria! Deu empate, pô.
+6E:422B O papai aqui começa, pô!
+6E:423B Chegou a minha vez, pô!
+6E:4253 Acho que tô começando a sacar alguma coisa, pô!
+6E:42AD Acho que já tô entendendo tudo de batalha, pô!
+6E:42EA O plano é decidir isso com a vitória do papai aqui, pô!
+6E:4326 Desde que comecei esse jogo, acho que fiquei mais esperto, pô!
+6E:435D Quem diria? Vitória do papai aqui, pô! Na próxima vou com tudo também, pô!
+6E:4388 Quem diria? Eu sou um cara muito strong, pô!
+6E:43A5 Quem diria? O papai aqui perdeu, pô!
+6E:43BA Quem diria? Acabou com a vitória do {P}, pô!
+6E:43D9 Quem diria? Acabei ganhando com a maior classe, pô!
+6E:43F5 Quem diria? Eu sou um cara muito strong, pô!
+6E:4412 Dei um sufoco no {P}, então tô até meio contente, pô! Mas perdi, pô!
+6E:44A7 O papai aqui começa, pô!
+6E:44B3 Tenho uma estratégia secreta, pô!
+6E:44CC Não sou mais o mesmo de antes, tô com outro tempero, pô!
+6E:4505 Na segunda também vou com tudo, pô!
+6E:4517 Aposto que tá pensando que eu tô diferente de antes, né? Pô!
+6E:4561 Tá com cara de quem nunca pensou em pegar o papai aqui na final, pô!
+6E:45C1 Aposto que não achava que eu ia chegar tão longe, né? Pô e mais pô!
+6E:45E5 A deusa da vitória tá sorrindo pra mim, pô!
+6E:45FF Pode passar um pouco na frente que eu nem esquento, pô!
+6E:4618 Posso tá encurralado, mas não entrego os pontos, pô!
+6E:4631 Acho que meu esforço vai valer a pena, pô!
+6E:464D Acho que tô num apuro, pô!
+6E:4660 Acabou o monte, pô! Ganha quem tiver mais HP, então é melhor parar esta batalha, pô!
+6E:46FB Parece que fazia um tempão que eu não ganhava, pô!
+6E:4711 Quem diria?! Acabei ganhando duas vezes, pô!!
+6E:472F Que cara sortudo, pô! Mas na próxima não vai ter moleza, pô!
+6E:474A Que azar o meu, pô...
+6E:475F Que nervoso, pô! Até pingou xixi, pô!
+6E:477B Quem diria?! Duas vitórias do papai aqui, pô!
+6E:4793 Que cara sortudo demais, pô! Mas a próxima batalha não vai ser que nem agora, pô!
+6E:47C4 Isso já passou da sorte, você é um cara assustador, pô!
+6E:47E7 Valeu, pô!
+6E:47F5 Quem diria? Deu empate, pô!
+6E:47F8 Quem diria? Deu empate, pô!
+6E:4811 Quê, desistir?! Então passa 1 medalha pra cá, pô!
+6E:4837 Vai desistir mesmo assim, pô?//     Sim          Não
+6E:4857 Quem não tem medalha não pode desistir... Isso é coisa que até eu sei, pô!
+6E:488D Mais um pouco e eu ia achar que você é um frouxo, um molenga, pô!
+# Menina rica (o mordomo Genzo fala entre aspas)
+6E:48E5 Pois bem, vou começar.
+6E:48F4 Você me fez esperar um bocado./"Foi só um instante, senhorita."
+6E:4927 Você demora demais! Pense em uns 3 segundos./"Impossível, senhorita."
+6E:4965 Que irritante! Você pensa demais!/"Senhorita! Modos!"
+6E:49C0 É o segundo jogo./"Com calma, senhorita, por favor."
+6E:4A0B O que eu mais detesto é esperar.../"Digo o mesmo, senhorita."
+6E:4A3D Você me dá nos nervos.../"Mil perdões, {P}..."
+6E:4A99 Chorando ou rindo, este é o jogo decisivo!/"Força, senhorita!"
+6E:4AF7 Que moleza é essa! Você é lerdo da cabeça?/"Que grosseria! Não, senhorita!"
+6E:4B33 Quem ri por último sou eu!/"Ria à vontade, senhorita."
+6E:4B65 Estou na frente. Desista enquanto é tempo./"A diferença é pequena."
+6E:4B9E Acha que vou permitir que você lidere?/"Acha, sim. É claro."
+6E:4BD2 Vamos parar por aqui. Isto está sem graça./"Não pode, senhorita."
+6E:4C0A A vitória é minha. Fico por aqui./"Tem que ir até o fim, senhorita."
+6E:4C47 Uma Super Carta?! Não aceito, recolha!/"Não seja caprichosa..."
+6E:4C82 O monte acabou... Ganha quem tiver mais HP, então encerremos a batalha.
+6E:4CBC Posso encerrar, não é?//     Sim         Não mesmo
+6E:4CD8 Então vou encerrar, está bem?//     Sim         Não mesmo
+6E:4CFE Faça como quiser, eu paro./"Não pode. Continue, por favor."
+6E:4D33 Ainda tenho muita folga.../"Não tem folga, não, senhorita."
+6E:4D5C Acabou a folga. Minha vitória já.../"Ainda não é certa, senhorita."
+6E:4D90 Com tanta diferença, não há por que continuar./"Continue."
+6E:4DC2 Você já acha que ganhou, não é?!/"Não se iluda, senhorita."
+6E:4E09 Ohohoho! Nem precisa de outra. Genzo, vou embora./"Ainda não."
+6E:4E40 Ohohohoho! Com a sua licença.../"Esplêndido, senhorita."
+6E:4E6B Este jogo não valeu./"Isso não se pode aceitar, senhorita!"
+6E:4E9D Genzo, isto é um pesadelo?/"É a realidade. Meus pêsames..."
+6E:4ED1 Ohohohoho! Que jogo fácil./"Seu lenço, senhorita. Está suando."
+6E:4F0B Ganhar com folga não tem tanta graça./"Alegre-se sem rodeios."
+6E:4F3E Houve trapaça nesta batalha./"Não houve, não, senhorita..."
+6E:4F70 Genzo, traga a minha pistola de defesa.../"S-senhorita, calma!!"
+6E:4FA6 Genzo, isto é para você. Tome./"Ahn... Muito obrigado."
+6E:4FD9 Empate quer dizer que eu ganhei./"Empate é empate, e só..."
+6E:5033 Míseras 50 medalhas não me importam, mas perder eu não posso!
+6E:5062 Ande logo com isso!/"Relaxe, senhorita."
+6E:5089 Que batalha demorada. É essa sua enrolação!/"Relaxe, relaxe..."
+6E:50D8 Oh, hohoho! Com a sua licença.../"Que pena, {P}."
+6E:510B Humpf! Que seja. É só um jogo./"Enxugue as lágrimas, senhorita."
+6E:5140 Oh, hohoho! Que jogo sem emoção./"A senhorita está pálida..."
+6E:5179 Humpf! Tudo isso por 50 medalhas.../"Nada de dizer 'gentalha'!"
+6E:51E3 Empate? Detesto recomeçar!/"Então talvez deva desistir..."
+6E:521E Desistir? Ohohoho! Quer comprar perdão com 1 medalha? Pois aceito.
+6E:5250 Eu permito. Vai desistir ou não?//     Sim          Não
+6E:5267 ...ou não?//     Sim          Não
+6E:5278 Você não tem medalha. Por mim, tanto faz, mas regras são regras.
+6E:52AE Ficou com pena da medalha... Essa gentalha.../"Senhorita! Que exagero!"

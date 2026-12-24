@@ -1,0 +1,162 @@
+# Lote W3, parte 2: mae, loja, Totoride, Pierrot, Jun
+54:6634 [Mãe] ! Apareceu um vilão? Então peça pra Kumi botar ele pra correr.
+54:6668 [Mãe] Que cara de alívio. Resolveu algum problema, né?
+54:669C [Mãe] Que cara de bobo é essa? Parece alguém nas nuvens porque uma menina elogiou.
+54:66D3 [Mãe] ? Um roqueiro maquiado com sotaque de Osaka te venceu?? Do que está falando?
+54:6705 [Mãe] O Shiro, tão quietinho, ficou invencível com hipnose? Que bom!
+54:676A [Mãe] Vai fazer compras? Parece tão contente. Vá com Deus!
+54:6797 [Mãe] O vovô anda saindo com uma fantasia esquisita... Aonde será que ele vai?
+54:67CB [Mãe] O cachorro da casa da Kumi fugiu. Cuidado, é bravo que nem a dona.
+54:6804 [Mãe] Nossa, você é da classe Pro! Mas, mesmo sendo Pro, não ganha dinheiro, né?
+54:6839 [Mãe] Está desafiando o Mestre X? Isso é coisa muito importante?
+54:686B [Mãe] {P}, você chegou ao topo de alguma coisa, não foi? Mãe sempre sabe!
+54:68A3 [Mãe] Ah, completou? Que bom! Mas o que é "completar"?
+54:68B9 Que bom! Mas o que é "completar"?
+
+54:6AB3 [Atendente] Quer encomendar o Mestre Mágico?//     Sim          Não
+54:6ADF Pedido anotado. Como você já tem o Branco, vou encomendar o Negro♡
+54:6B1D Pedido anotado. Como você já tem o Negro, vou encomendar o Branco♡
+54:6B5B O produto será enviado direto pra sua casa, pelo correio, em 2 ou 3 dias♡
+54:6B87 Se não vai encomendar, não me chama, pô! Tô na correria! Quer apanhar?!
+54:6BBC Ops, escapou...
+54:6BC6 Hoje em dia, todo duelista que se preze tem os dois♡
+54:6BEF ? Tá faltando grana, ué! Tá pensando o quê?!
+54:6C11 O dinheiro não dá... Que pena, viu.
+54:6C2C [Atendente] Seja bem-vindo♡ Esta é a Maruhigeya!
+54:6C4C Palpite do tio: falta só um pouco pra você completar, não é?
+54:6C68 Falta pouco pra completar, não é?
+54:6C7E Juntar todas as cartas é o que se chama "completar". Vê se consegue!
+54:6CB2 Ooh! {P}, finalmente você completou a coleção. Parabéns!!
+54:6CD6 Parabéns!!
+54:6CE0 [Atendente] ! Mentira! Tu completou mesmo?! Mandou bem, garotão!
+54:6D0D Tenho que contar pra minha mãe... Hã? Já descobriram quem eu sou? Agora tanto faz.
+
+54:73E2 [Capanga] ...E foi isso que aconteceu, djô.
+54:73FA [Capanga] ? ...Pensando bem, acho que disseram uma coisa dessas, djô.
+54:7425 [Capanga] ! O chefe Toshio ficou bravo, djô! Que medo, djô!
+54:7447 [Totoride] Parece meio nas coxas, mas é maneiro, djô! Tem cara de malvado, djô!!
+54:746F [Totoride] Xá comigo, djô!
+54:7480 [Totoride] Que falta de respeito com o freguês, djô! Me venda tudo o que tiver, djô!
+54:74AD [Totoride] ! Tu é membro do Clube Kurama, né, djô?
+54:74D0 Tá em apuros sem conseguir comprar cartas, né, djô?//     Sim          Nem tanto
+54:74FE Bem feito, djô! Toma essa, djô!
+54:7518 ?! Não pode ser, djô! Se você não ficar em apuros, quem fica sou eu, djô!
+54:7542 Nós somos os Jokers, a sociedade secreta que atrapalha vocês, djô! E o motivo é...
+54:7582 ...nem o euzinho sabe, djô. Mas o chefe mandou, então deve ter um sentido importante, djô.
+54:75BC Se quer que a gente pare de comprar tudo, vem aqui, djô!
+54:75DC Vem sozinho, djô! Tô esperando, djô!!
+54:75F6 [Totoride] Nihahaha! Que bom que veio, djô. Pelo menos coragem você tem, djô.
+54:761D Agora você vai batalhar com o euzinho, djô. Se ganhar, a gente para de comprar tudo, djô.
+54:7654 E ainda te dou, do meu deck, 1 carta que você não tem, djô.
+54:7684 Tá estranhando, né, djô? "Por que um vilão ia me fazer um agrado desses?"
+54:76B9 É que não tem como eu perder, então tô zoando, djô! Nihaha! Mas cumpro a palavra, djô.
+54:76F4 Já pra batalha, djô. Nada de joquempô, djô. Eu começo, djô. Tá decidido, djô!
+54:7734 Anda logo e te prepara, djô!
+54:778E [Totoride] Nihahaha! Voltou, djô? Pode tentar quantas vezes for, não me vence, djô!
+54:77C6 Não vou perder mesmo, então posso te dar mais uma chance, djô.
+54:77EA E aí, o que vai ser, djô?///     Jogar        Depois
+54:780A Que cara mais mole, djô. Nihahaha!
+54:7821 Vai encarar, djô?///     Sim          Não
+54:7841 [Totoride] Q-que esquisito, djô! Eu perdi, djô! Foi pura sorte, djô!
+54:7852 Eu perdi, djô! Foi pura sorte, djô!
+54:786C Promessa é promessa: a gente para de comprar tudo, djô!
+54:7887 ?! Tá me olhando com cara de "cadê a carta", djô. Lembrou, é, djô? Fazer o quê, djô...
+54:78C0 Ganhei "{A}" do vilão! Depois vou pôr no deck.
+54:78E9 ! Eu não dei coisa nenhuma, djô! Foi roubada, djô! Vou contar pro chefe! Me aguarde, djô!!
+54:7925 [Totoride] Parece que no meu deck não tem carta que você não tenha, djô.
+54:7947 Não tem carta que você não tenha, djô.
+54:7955 Não tem carta pra tu levar, djô. Nihaha! Bem feito, sei lá, djô.
+54:7983 [Totoride] Nihahahahahahaha! Eu ganhei, djô! Você é muito fraco, djô!!
+54:79BA [Totoride] Foi mal, chefe, djô... Mas aquele cara é bem forte, djô...
+54:79E5 Vai vir agora, djô?///     Sim          Depois
+54:7A07 Beleza, vem comigo, djô!
+54:7A17 [Totoride] Niiha-ha-ha!
+54:7A28 [Totoride] Aiii, desculpa, djô!
+54:7A3A [Totoride] ...E foi assim que o Jun fugiu, djô.
+54:7A59 [Totoride] ?! Que plano ousado, djô! É quase um crime, djô!
+54:7A84 [Totoride] Demorou, djô!
+54:7A95 [Totoride] Deu empate, djô! Vai de novo, djô!!
+
+54:7C45 [Pierrot] Show de mágica! Vai ter show de mágica! É pura ilusão!!
+54:7C75 [Pierrot] É de graça! Não paga nada!
+54:7C8D [Pierrot] Hã? Seu amigo sumiu?!
+54:7CB3 Que preocupação, hein... Tá, eu ajudo a procurar.
+54:7CDC ? Ué, mas olha ele ali.
+54:7CF5 [Pierrot] Ora, ora? O jeito do seu amigo mudou, uhyohyo!
+54:7D24 Aquele ali está hipnotizado!
+54:7D41 Agora é capacho dos Jokers, uhyohyohyo!
+54:7D5F [Pierrot] Que enrascada, hein? Pra maldade ele tem cabeça... Só podia ser o chefe!
+54:7D91 A hipnose dele se desfaz com o choque de perder uma batalha. Tenta. Nem vai ganhar!
+54:7DCF Vou assistir de camarote a sua derrota. Uhyohyohyohyo!
+54:7DFB Ei, Shiro, acaba com ele!
+54:7E0B [Pierrot] Opa, ferrou!
+54:7E1B [Pierrot] Uhyohyohyohyo! Que derrota bonita de se ver!
+54:7E3D [Pierrot] Essa é boa! Ver esse aqui todo atrapalhado é divertido demais, uhyohyo!
+
+55:46E2 [Garota] Oi, veterano! Meu nome é Jun e hoje é a minha estreia♡
+55:46EC [Garota] Oi, veterano! Meu nome é Jun e hoje é a minha estreia♡
+55:4700 Meu nome é Jun e hoje é a minha estreia♡
+55:4719 Ah... Veterano! Pode ser meu adversário na estreia?
+55:4745 Eu não entendo muito de batalha... Jogar com principiante deve ser chato, mas...
+55:477B Por favor, veterano♡ Joga comigo! É a minha primeira vez!
+55:47A5 ! Pode mesmo?! Uau, que alegria♡
+55:47BC Vamos nessa! Conto com você!
+55:47CD Vai usar o deck "{B}"?//     Sim          Trocar
+55:47FE Vai ajustar o deck antes da batalha?//     Sim          Não
+55:482E Primeiro tem joquempô, né? Ai, que nervoso♡
+55:4852 Joquem...
+55:485B ...pô!
+55:4861 Ai, ai♡ De novo, tá?
+55:4867 De novo, tá?
+55:4894 Lógico que eu começo! Te prepara, ô moleque!!
+55:48B4 [Jun] Veterano♡ Você perdeu de propósito, né?!
+55:48D4 Pra dar confiança a esta novata aqui!
+55:48F1 Como você é legal, veterano♡
+55:4905 Veterano! Será que dava pra jogar mais uma?
+55:4925 Acho que comecei a pegar o jeito da coisa. Por favor!
+55:4954 ! Você topa? Que bom ter um veterano tão gentil! Fico tão feliz♡
+55:495D Você topa? Que veterano gentil! Fico tão feliz♡
+55:4967 Que bom ter um veterano tão gentil! Fico tão feliz♡
+55:4984 [Jun] ......
+55:4988 ......
+55:498E Veterano, já está na hora de lutar a sério! Eu vou me esforçar♡
+55:49AD Eu vou me esforçar♡
+55:49BD Ah, agora vai trocar quem começa e quem joga depois? Tem tanta coisa, né!
+55:49EE Agora vai começar pelo joquempô? Como tem regra, né!
+55:4A1B [Jun] Uau, como você é forte, veterano♡ Que admiração!
+55:4A44 Muito obrigada por hoje! Vou esperar mais um pouco por outro veterano.
+55:4A7E [Jun] Hu, hu, hu... Que bonitão você, hein, veterano...
+55:4A9A [Jun] ?......
+55:4AA4 [Jun] Que grosseria, eu não sou nenhuma garota mentirosa...
+55:4ACD Porque...
+55:4AD5 Eu sou é MENINO!
+55:4AE3 [Jun] Cala essa boca! Não se mete na vida dos outros. Isso mesmo, eu sou menino!
+55:4B0F Mas sou muito mais fofo que tu, que é menina de verdade, né? Bem feito! Kekekeke!
+55:4B43 [Jun] Fique sabendo que eu sou dos Jokers!
+55:4B65 [Jun] ?! Quê, tu não conhece...? Mas aquele garoto ali conhece!
+55:4B90 ...os Jokers, a turma de estraga-prazeres malvada até o osso chefiada por Toshio Kurama!
+55:4BC3 [Jun] Fica quieta um pouco, vai. Que criatura barulhenta...
+55:4BE9 Ei! Tu aí, o garoto chamado {P}, me enfrenta!
+55:4C0E Se tu ganhar, eu desfaço o mal-entendido. Vou até o pessoal e...
+55:4C35 "...Eu menti. O veterano {P} não fez nada de errado. Desculpa♡"
+55:4C60 "Desculpa♡"
+55:4C6A ...é isso que eu vou dizer.
+55:4C79 [Jun] Então bora! Não vou ser que nem o bocó do Totoride!!
+55:4CA3 [Jun] Anda logo e te prepara!
+55:4D01 [Jun] Não pode ser! Acabei perdendo! Que rolo!!
+55:4D25 O Toshio vai me dar a maior bronca...
+55:4D3C ?! Ô, peraí, eu já na pior e ainda vai pegar minha carta?! Como assim?!
+55:4D73 [Jun] Escuta quando os outros falam! Não vai decidindo por conta própria!
+55:4D97 [Jun] ?! Por que é tu que pega?! Que criatura sem dó...
+55:4DBE No fundo tu também é menino, não é, não?
+55:4DD8 Ô, tu é uma garota bem folgada, hein. E tu aí, moleque, por que não pega?
+55:4E0A Ô! Tá me zoando? Não quer carta de quem se veste de menina?!
+55:4E32 O quê? Já tem todas? Foi mal aí pelo deck mixuruca, viu.
+55:4E41 Foi mal pelo deck mixuruca, viu.
+55:4E58 [Jun] Tá doido! Quem é que vai lá contigo? E tu acreditou mesmo?!
+55:4E62 Quem é que vai lá contigo? E tu acreditou mesmo?!
+55:4E81 Então, fui!
+55:4E8C [Jun] Bem feito, acabei contigo!
+55:4E90 Bem feito, acabei contigo!
+55:4EA1 Veterano?! Você perdeu de propósito, né♡ Kekekekeke!
+55:4EC5 Agora tu vai ficar sob suspeita! Não vai me vencer a vida toda, né? Kekekeke!

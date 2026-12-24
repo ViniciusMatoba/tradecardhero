@@ -1,0 +1,178 @@
+# Lote W3, parte 4: Tameo, Shiro, duelistas do banco 56
+55:7529 [Tameo] Ei, {P}. Esse aí é um mágico, pô! Fica falando em poder mental, mas...
+55:7557 Não acha que cheira a tramoia, pô?//     Acho        Não acho
+55:7580 Será que tô pensando demais? Pô...
+55:7595 [Tameo] É isso aí, pô! Manda ver!
+55:75AC [Tameo] Beleza, deixa comigo, pô...
+55:75C3 Ei! Tu tá trapaceando, né, pô!
+55:75DE [Tameo] Joga vestido desse jeito, pô!
+
+55:7B56 [Shiro] Oi, {P}! A regra Pro é o máximo! É divertido demais!!
+55:7B86 [Shiro] {P}, nos encontramos de novo!
+55:7B9E Então vamos começar!
+55:7BAD Vai usar o deck "{B}"?//     Sim          Trocar
+55:7BD7 Vai ajustar o deck?///     Sim          Não
+55:7BFB Então, joquempô!
+55:7C16 Deu empate.
+55:7C45 Agora é a batalha trocando quem começa, né.
+55:7C66 Vamos lá, começando!
+55:7C72 Ficou uma vitória pra cada, temos que desempatar!
+55:7C97 Empate. Vamos repetir, e você continua como {A}!
+55:7CB7 Hum... Ganhar de você é difícil mesmo.
+55:7CD5 Consegui! Ganhei do {P}!
+55:7CF0 Olha, eu queria trocar "{A}" por "{B}".
+55:7D20 {P}, você tinha, de "{A}", {A}, e de "{B}", {B}, né? Acho.
+55:7D59 Quer ver "{A}" melhor?//     Sim          Não
+55:7D7F Quero trocar o meu "{A}" pelo seu "{B}"./     Sim          Não
+55:7DBB {P} conseguiu "{A}" na troca!
+55:7DDD Que pena, mas fazer o quê. Se mudar de ideia, fala comigo!
+55:7E0A {P}, você está cada vez mais forte. Eu também preciso me esforçar!
+55:7E34 Quê! {P}, você completou a coleção?! Que demais!
+
+56:4492 [Erika] Sou Erika Kazamatsuri. Muito prazer.../"E eu sou o mordomo, Genzo."
+56:44BD [Erika] Ora, é você outra vez. Bem... que seja.
+56:44E0 Pois vamos começar... Prepare-se.
+56:44F8 Vai usar o deck "{B}"?//     Sim          Trocar
+56:4525 Pretende ajustar o deck?///     Sim          Não
+56:454C Então, joquempô.
+56:4569 Eu começo, pois.
+56:4577 "Empatou, senhorita. Vamos, mais uma vez..."
+56:45B3 Agora, a batalha trocando quem começa.
+56:45D4 Está preparado, não é?
+56:45E4 Uma vitória para cada... Vamos decidir isto.
+56:4602 Deu empate. Você continua como {A}, e repetimos...
+56:462E Aiiii! Que absurdo! De novo, mais uma vez!//"Senhorita! Não pode."
+56:465F Bem, é o esperado... Você até que se saiu bem. Concedo-lhe o meu elogio.
+56:4694 Na verdade, estou pensando em trocar o meu "{A}" por "{B}".
+56:46CE {P}, você tem, de "{A}", {A}, e de "{B}", {B}, pois não?
+56:4706 Quer que eu lhe mostre "{A}"?//     Sim          Não
+56:4733 Posso trocar o meu "{A}" pelo seu "{B}"./     Sim          Não
+56:4771 {P} recebeu "{A}" na troca, muito agradecido!
+56:47CE Já pode se retirar.//"Senhorita! Que falta de modos."
+56:47F9 ?! Completou...? Aiiii! Que ódio!/"...Senhor {P}, meus parabéns."
+
+56:4CC7 [Kenishiki] E aí, sou o Kenishiki. ? Esperava outra coisa? Todo mundo fala isso, né.
+56:4CFA [Kenishiki] Opa, muito prazer aí, tá?
+56:4D16 Então, bora começar?
+56:4D26 Vai usar o deck "{B}", é?//     Sim          Trocar
+56:4D51 Vai rolar um ajuste no deck?//     Sim          Não
+56:4D78 Joquempô, né.
+56:4D91 Empatou, ó.
+56:4DBB Agora é trocando quem começa, né.
+56:4DD7 Tipo um "try again", sacou?
+56:4DF0 Um a um, ó. Bora decidir? Que preguiça, né...
+56:4E18 Empate, né. Cê continua como {A}. Vamo de novo. Que trampo.
+56:4E4A Cê é forte, hein! Tipo "very strong", sacou?
+56:4E70 Ganhar é bom demais, né. E cansa bem menos que sumô.
+56:4E96 Então, eu queria trocar "{A}" por "{B}", tá ligado?
+56:4EC6 {P}, cê tem, de "{A}", {A}, e de "{B}", {B}, né.
+56:4EFB Quer ver "{A}" direitinho?//     Sim          Não
+56:4F23 Meu "{A}" pelo teu "{B}", não rola?/     Rola         Não rola
+56:4F80 Fazer o quê, né. Pra falar a real, tanto fazia.
+56:4FA7 Em vez de "adeus", um "até mais, bye-bye" é mais amigável e pega melhor, né.
+56:4FE4 Completou?! Da hora demais! Unbelievable, hein! Que bom, né!
+
+56:54D8 [Bobokov] De novo eu conseguir ver você. Boa tarde ser.
+56:54FD Enfim, deixar a gente começar, sim?
+56:5517 Deck "{B}" você usar, ser?//     Sim          Trocar
+56:5544 Ajustar deck ser coisa necessária?//     Sim          Não
+56:5570 Joquempô estar começando.
+56:55D9 Começo de batalha ser o start, né.
+56:55F1 Decidir o jogo ser coisa necessária, né.
+56:560F Ter empatado. Você continuar {A} e repetir ser necessário.
+56:5639 Resultado de {P} derrotar eu estar decidido.
+56:5643 Resultado de derrotar eu estar decidido.
+56:5650 Resultado estar decidido.
+56:565F Ter acontecido de eu obter a vitória.
+56:566B Ter acontecido de eu obter.
+56:567D Eu desejar trocar "{A}" por "{B}".
+56:5690 Desejar trocar por "{B}".
+56:56AD {P} estar possuindo, de "{A}", {A}, e de "{B}", {B}.
+56:56E5 Ser o caso de olhar bem "{A}"?//     Sim          Não
+56:5710 Meu "{A}" e seu "{B}", ser troca?/     Sim          Não
+56:576F Troca ser...
+
+56:5C63 [Tia] Nossa, que menininho mais fofo. Boa tarde, muito prazer, viu.
+56:5C64 [Tia] Nossa, que menininho mais fofo. Boa tarde, muito prazer, viu.
+56:5C7B Boa tarde, muito prazer, viu.
+56:5C8B [Tia] Olha nós de novo. Você vem toda hora, mas tem que ir pra escola também, viu.
+56:5CBC Então vem jogar com a tia.
+56:5CD0 Vai no deck "{B}" mesmo?//     Sim          Trocar
+56:5CFB Vai ajustar o deck?///     Sim          Não
+56:5D1E Então, joquempô, né.
+56:5D2E Joquem...
+56:5D3B Ih, empatou.
+56:5D67 Agora é trocando quem começa, viu.
+56:5D88 Então, vamos começar!
+56:5D94 Ficou um a um, temos que desempatar, né.
+56:5DB7 Diz que deu empate. Você continua como {A}, e vamos de novo.
+56:5DDC A tia acabou perdendo... Você joga bem, hein.
+56:5DFB A tia acabou ganhando. Não fica chateado, não, desculpa, viu.
+56:5E23 Olha, a tia queria trocar "{A}" por "{B}".
+56:5E39 Queria trocar por "{B}".
+56:5E54 {P}, meu bem, você tem, de "{A}", {A}, e de "{B}", {B}, né.
+56:5E8B Quer ver "{A}"?///     Sim          Não
+56:5EAF Troca o meu "{A}" pelo teu "{B}" comigo?/     Sim          Não
+56:5ECF Troca comigo?/     Sim          Não
+56:5F0F Tá bom, tá bom, não faz mal, não esquenta, desculpa, viu.
+56:5F30 Vem brincar com a tia de novo. Passa lá em casa que eu faço takoyaki pra você.
+56:5F6A Mentira! Você completou?! Que bom, que bom!!
+
+56:645A [Kumi] Apareceu de novo, hein, {P}! Vem que tem!
+56:6484 Anda, vamos começar logo!
+56:6494 Vai usar o deck "{B}"?!//     Sim          Trocar
+56:64BD Vai ajustar o deck?!///     Sim          Não
+56:64E1 Beleza, joquempô!
+56:64FF Empatou!
+56:6529 Agora a gente batalha trocando quem começa!
+56:654B Vou começar, tá bom?!
+56:655A Um a um... Bora decidir isso!
+56:657A Empate! Você vai de {A} outra vez. Pronto! De novo!
+56:659F Aaaaah! Que raiva! Mas foi pura sorte!
+56:65B8 Oh-ho-ho-ho-ho! Viu só como é!
+56:65D0 {P}! Eu quero trocar "{A}" por "{B}"!
+56:65E9 Quero trocar por "{B}"!
+56:6603 {P}, eu sei que você tem, de "{A}", {A}, e de "{B}", {B}!
+56:663C Quer ver "{A}" direito?//     Sim          Não
+56:6664 Te troco meu "{A}" pelo seu "{B}", que tal?/     Aceito       Não quero
+56:66C5 Ai! Recusar um negoção desses, que cara esquisito! Bom, fazer o quê...
+56:66F5 Pra desafiar a Kumi, rainha da classe Pro, é só vir que eu encaro!
+56:6723 ?! {P}, você completou a coleção?! Passou na minha frente!!
+
+56:6BE1 [Sugiyama] E aí, {P}! Tava te esperando!
+56:6C04 [Sugiyama] Fala, {P}! E aí, como é que tá?
+56:6C24 Bora começar logo!
+56:6C32 Vai usar o deck "{B}"?//     Sim          Trocar
+56:6C41 Vai usar?//     Sim          Trocar
+56:6C49 /     Sim          Trocar
+56:6C5B Vai ajustar o deck?//     Sim          Não
+56:6C66 Vai ajustar?//     Sim          Não
+56:6C70      Sim          Não
+56:6C7F É joquempô!
+56:6C97 Empatou.
+56:6CC0 Beleza, agora troca quem começa e a gente continua!
+56:6CE1 Vamos nessa!
+56:6CEB Um a um, bora resolver isso!
+56:6D03 Empate, é? Tu vai de {A} de novo.
+56:6D26 Tu é forte mesmo, {P}! Mas! Quem ri por último... sou eu!
+56:6D55 Com essa vitória, sinto que peguei alguma coisa!
+56:6D76 Aliás, eu queria trocar "{A}" por "{B}".
+56:6DA6 {P}, tu tem, de "{A}", {A}, e de "{B}", {B}, né?
+56:6DD8 Quer ver "{A}" direito?//     Sim          Não
+56:6E00 Não troca meu "{A}" pelo teu "{B}", não?/     Sim          Não
+56:6E60 Querer tirar de ti o teu trunfo foi meio folgado, né? Bom, pensa aí.
+56:6E9B Até mais. Pelo visto, a muralha que eu tenho que passar é você, {P}!
+56:6ED5 Quêêê!! Tu completou?! Mas! Minha meta é conseguir 5 Trovões!
+
+56:739E [Toshinho] E aí, {P}! Você também é da classe Pro? Que rival difícil.
+56:73CF [Toshinho] Ah, é você de novo. Meio unlucky pra mim...
+56:73F5 Então bora começar!
+56:7404 Vai usar o deck "{B}"?//     Sim          Trocar
+56:742E Não vai ajustar o deck?//     Sim          Não
+56:7451 Bora no joquempô!
+56:746C Empate, é.
+56:7495 Agora é batalha trocando quem começa.
+56:74B6 Vamos, bora começar!
+56:74C2 Ficou um a um, bora decidir isso.
+56:74E3 Empate, é... Você continua como {A}, e de novo.
+56:7505 Sua força é de verdade! Mandou bem, {P}!

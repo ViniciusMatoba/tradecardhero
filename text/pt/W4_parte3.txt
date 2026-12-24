@@ -1,0 +1,57 @@
+# W4 parte 3: Yuichi, Noriko, Komai (banco 58)
+58:6DCC [Yuichi] Ah, mano {P}! Há quanto tempo!
+58:6DF0 [Yuichi] Mano {P}, a gente se encontrou de novo!
+58:6E0E Vamos começar logo!
+58:6E67 Beleza, joquempô!
+58:6E83 Deu empate!
+58:6EB2 Agora a batalha é com a ordem invertida!
+58:6ED3 Vai, vamos começar!
+58:6EE0 Ficou uma vitória pra cada. Temos que desempatar!
+58:6F04 Deu empate. Vamos de novo, mano, com o seu {A}!
+58:6F2E Você é forte mesmo, mano {P}!
+58:6F4A Eba, eba, ganhei! Que alegria!!
+58:6F66 Mano, eu queria trocar "{A}"/por "{B}".
+58:6F99 Mano, parece que você tem:/"{A}": {A}/"{B}": {B}
+58:6FF6 Quer trocar esse "{B}"/pelo meu "{A}"?//   Trocar     Não trocar
+58:7053 Pensa aí, mano! Um dia troca comigo, tá?
+58:7073 Vamos batalhar de novo, mano {P}!
+58:7090 Quêêê?! Mano, você já completou a coleção! Que sorte...
+58:7442 [Noriko] Ora, meu adversário é um garotinho tão fofo.
+58:7464 [Noriko] Nos vimos de novo, garotinho.
+58:7477 Vamos logo... Se você ganhar, te faço um agrado. Não tem ninguém por perto♡
+58:74B2 Vai usar o deck "{B}"?///    Sim♡       Trocar♡
+58:74DE Vai ajustar o deck?///    Sim♡        Não♡
+58:7500 Então, joquempô.
+58:751C Empate.
+58:7544 Agora a batalha é com a ordem invertida.
+58:7564 Posso começar?
+58:7572 Uma vitória pra cada... Vamos desempatar, tá?
+58:7590 Deu empate... Vamos de novo, garotinho, com o seu {A} como estava.
+58:75B2 Você venceu... Como prometi... Pronto, ganhou meu autógrafo. Nosso segredinho♡
+58:75EA A moça aqui venceu... Desculpe, viu♡
+58:7601 Sabe, eu queria trocar "{A}"/por "{B}".
+58:762E Você tem, não é?/"{A}": {A}/"{B}": {B}
+58:765E Quer ver melhor "{A}"?///    Sim♡        Não♡
+58:7685 Troca o seu "{B}"/pela minha "{A}"?//    Sim♡        Não♡
+58:76E5 Então fica pra próxima... Pense no assunto♡
+58:76FC Garotinho, foi divertido. Venha jogar comigo de novo♡
+58:771B Ora? Completou a coleção, garotinho! Parabéns, smack♡
+58:7AD3 [Komai] Ei, {P}. Você ainda está na Classe Sênior?
+58:7AF9 [Komai] O caminho até a Classe Pro é duro, {P}.
+58:7B1D Então, vamos começar!
+58:7B56 Vai ajustar o deck?///    Sim          Não
+58:7B77 Vamos lá, joquempô!
+58:7B92 Deu empate.
+58:7BE0 Bora começar!
+58:7BED Ficou uma vitória pra cada. Temos que desempatar.
+58:7C0F Deu empate. Vamos de novo, com o seu {A} como estava?
+58:7C39 Puxa, me pegou... Você é mesmo o meu ponto fraco...
+58:7C59 Isso, consegui! Voltei à boa forma! ......Será?
+58:7C63 Voltei à boa forma! ......Será?
+58:7C7B Sabe, eu queria trocar "{A}"/por "{B}".
+58:7CAB {P}, parece que você tem:/"{A}": {A}/"{B}": {B}
+58:7CF0 Quer ver melhor?//    Sim          Não
+58:7D0C Não quer trocar o seu "{B}"/pelo meu "{A}"?//   Trocar     Não trocar
+58:7D6B Se tiver outra chance, conto com você.
+58:7D82 Vamos batalhar de novo. De preferência, na Classe Pro!
+58:7D9C Hã?! Você completou a coleção? Que ótimo, {P}!!

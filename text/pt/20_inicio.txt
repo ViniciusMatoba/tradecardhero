@@ -1,0 +1,109 @@
+# Comeco da historia: casa, parque, Kumi, loja
+54:673C [Mãe] Hoje vai ter um banquete! Vou preparar um prato japonês especial.
+
+18:48F5 Mas onde será que vendem esse jogo de cartas?
+18:4913 Talvez alguém que eu conheça saiba. Vou ao parque onde todo mundo se junta....
+18:4941 No parque, encontrei a Kumi, minha amiga de infância.
+
+16:5665 [Kumi] Ei, quer tentar mais uma vez?
+16:567B E aí, o que vai ser?//     Sim          Não
+16:5696 [Kumi] {P}, vamos de novo! Com você começando, como estava.
+16:56C0 Então vamos começar!
+16:56CF {P}!!
+16:56D9 [Kumi] Ei, aonde vai? Hã? Vai comprar um jogo de cartas e não sabe onde?
+16:56F0 Vai comprar e não sabe onde fica a loja?
+16:570C Já sei! Você vai começar "Card Hero", né? Eu também vejo o anime!
+16:573F Eu tava pensando em começar também... Mas parece que não dá pra jogar só.
+16:5773 Tava justamente pensando no que fazer! Vamos começar juntos, {P}?
+16:57A7 As cartas devem vender na Maruhigeya. Eu sei onde fica a loja!
+16:57DA Com 500 ienes deve dar, né? Acho...
+16:57F8 Enfim, vamos lá ver! {P}!
+16:5810 [Kumi] Este é o seu avô que voltou dos EUA?
+16:5832 Boa tarde, eu sou a Kumi! How do you do... brincadeira! He, he.
+16:585E [Kumi] Então viramos Mestres com o poder misterioso das Pedras!
+16:588D [Kumi] Como a gente usa as Pedras pra virar Mestre?
+16:58AF [Kumi] Volta a ser uma carta, ou seja, perde a batalha, né?
+16:58DF [Kumi] E o que a gente faz com as outras cartas que ganhamos, vovô?
+16:590F [Kumi] Pronto, fim do meu turno. Sua vez, {P}!
+16:5937 [Kumi] O velho da Maruhigeya me empurrou uma carta sem graça!
+16:5965 [Kumi] Ei, vamos batalhar mais uma vez!
+16:597F [Kumi] Ah, muito mesmo...
+16:598E [Kumi] Pode parar! Nessa eu não caio.
+16:59AE Desta vez é o {P} que começa, por favor!
+16:59CD [Kumi] Ugh, tem algo estranho aí... Mas vamos começar!
+16:59F5 [Kumi] ... Não gosto nem do {P} nem do vovô...
+16:5A11 [Kumi] Então fala logo de uma vez! Vovô, seu malvado!
+16:5A3B [Kumi] Se era pra aprender, eu queria aprender ganhando! Buá, buá!!
+16:5A4C Queria aprender ganhando! Buá, buá!!
+16:5A67 [Kumi] Buá, chega! Eu não quero mais saber de Pedras!!
+16:5A89 Só que, ora? Uma moeda de 100 ienes...
+16:5AA2 [Kumi] Obaaa! Obrigada, vovô, te adoro! E adoro 100 ienes!
+16:5AD2 [Kumi] {P}, vamos agora mesmo!
+16:5AEA Vou conseguir uma carta incrível e deixar ele de boca aberta!
+16:5B15 [Kumi] Tio! Me dá logo uma carta super-hiper forte!
+16:5B3E [Kumi] Ugh...
+16:5B48 [Kumi] Ah, é mesmo...
+16:5B58 [Kumi] ... Mesmo juntando o dinheiro com o {P}, só temos 200 ienes...
+16:5B83 Não dá pra comprar, tio...
+16:5B91 [Kumi] Isso, ganhei! {P}, passa pra cá os 100 ienes!
+16:5BB9 No embalo, a Kumi acabou comprando o "Tapete de Batalha"!
+16:5BDA [Kumi] É, né! E então, tio...
+16:5BF7 Vamos, manda uma carta super-hiper forte!
+16:5C19 [Kumi] Então! Compramos coisa cara, podia vir um brinde, né?
+16:5C4F Ué? Ninguém perguntou e ele começou a se apresentar. Cara estranho...
+16:5C77 [Kumi] Ah, é? Que pena... Então tchau. Vamos, {P}.
+16:5CA2 [Kumi] Ei! O que pensa que tá fazendo?!
+16:5CB9 [Kumi] ... Devolve isso! Se não devolver logo, vai levar um chute...
+16:5CE8 [Kumi] E o que tem isso?!
+16:5CF9 [Kumi] Bom, é a primeira vez que a gente usa também...
+
+54:4D16 [Menino] Bem-vindos! Quer dizer, eu também sou cliente.
+54:4D3C [Menino] O gerente daqui é bem generoso! E o visual também.
+54:4D67 [Menino] Ué? Sua amiga parece meio de mau humor.
+54:4D8A [Menino] Um amigo meu quer muito um Tapete de Batalha.
+54:4DB8 [Menino] Vocês estão com cara de "agora já entendi bem as regras!".
+54:4DE4 [Menino] Ué? Hoje você veio sozinho.
+54:4DFF [Menino] Saiu alguma carta boa?
+54:4EAD [Menino] Já comprou um pacote? Tem que fortalecer o deck!
+54:4F2C [Menino] Comprou um pacote? Ah, vai comprar agora.
+
+5A:650E [Kumi] {P}, aonde vai? Vamos logo experimentar o Card Hero.
+5A:653A [Kumi] Será que o vovô está por aí? Vamos perguntar pro pessoal?
+5A:6564 [Kumi] Ei! Ainda não achou o vovô e já vai aonde?
+5A:64EB [Kumi] {P}, aonde vai? Você veio fazer compras, não veio?
+5A:6612 [Kumi] {P}, vamos mostrar o Tapete de Batalha pro vovô! Já que compramos...
+5A:6CC9 [Menino] Acho que eu também vou começar Card Hero...
+5A:6CE8 [Menino] Eu vejo o Rocket Monster, que passa no mesmo horário. Não sei, não.
+5A:6D19 [Menino] Até agora eu via o Rocket Monster, do outro canal, mas...
+5A:6D4B ...decidi ver Card Hero também. O Masaru Kado é muito legal!
+5A:6D45 [Menino] Vou ver Card Hero também. O Masaru Kado é muito legal!
+5A:6D77 [Menino] Um velhinho? Não vi, não.
+5A:6D91 [Fã de TV] Card Hero é um anime super cool! Você também acha, né?
+5A:6DC2 [Fã de TV] Eu só vejo o anime, não jogo.
+5A:6DE7 [Fã de TV] Adoro TV, por isso me chamam de Fã de TV. Fácil de entender, né?
+5A:6E19 [Fã de TV] Do velhinho eu não sei, mas de TV pode perguntar.
+5A:7AD1 [Mãe] TV se vê com a sala clara e o mais longe possível.
+5A:7B03 [Mãe] Que telefone grande, esse. Ô coisa difícil de usar...
+5A:7B30 [Mãe] Olhando o quê, tão pensativo? É só o jogo de sofá da sala.
+5A:7B59 [Mãe] Ia jogar isso fora no próximo lixo grande, mas dá uma pena...
+5A:7B8B [Mãe] Ai, faz tempo que não rego essa planta.
+5A:7BB0 É um computador. Não dá pra entrar na internet.
+5A:7BC9 É uma escrivaninha de estudo com um design diferente.
+5A:7BE2 É uma planta de enfeite.
+5A:7BF1 É um kotatsu (mesa com aquecedor) de luxo.
+5A:7BFF Uma cama que parece bem desconfortável.
+5A:7C18 É um chafariz, mas não sai água.
+5A:7C2E "Parque de Todos". À noite, cuidado com tarados se andar só! É o que diz.
+5A:7C47 ...cuidado com tarados! É o que diz.
+5A:7C5E É uma lixeira feita de um cano reciclado.
+5A:7C76 Um banco comum.
+5A:7C85 É uma bicicleta. Se achou que dava pra andar, não dá.
+5A:7CAB Um bebedouro. A água desses lugares tem gosto de ferro e é ruim.
+5A:7CD8 Um papel colado: "Troco! Seu Trovão pelo meu Manatot!"
+5A:7D0F Um jogo de mesinha bem pequeno. Parece ser só enfeite.
+5A:7D35 Parece que vendem outros jogos além de Card Hero.
+18:48D0 Ganhei dinheiro do vovô! Vou comprar Card Hero!
+5A:6C9A [Menino] Card Hero? Onde vende? Na loja de brinquedos, talvez?
+16:592F [Kumi] ...
+16:5C43 [Kumi] ...
+16:67C7 [Kumi] !...

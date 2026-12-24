@@ -1,0 +1,108 @@
+# Lote B2, parte 5: cara que ama emoção
+6F:401F Comprar carta é demais!
+6F:402F Essa emoção é irresistível!
+6F:4040 E aí, é ou não é um jogo eletrizante?
+6F:4057 Hoje eu tô em grande forma!
+6F:406B Não posso me afobar agora...
+6F:4080 O jogo tá só começando!
+6F:4093 Será que liquido isso rapidinho?
+6F:40A5 Hã! Uma Super Carta?
+6F:40B8 Acabou o monte. Ganha quem tiver mais HP, então que tal encerrar esta batalha?
+6F:40EB Posso encerrar, né?//     Tá          Não
+6F:4107 Aí, vamos encerrar.//     Tá          Não
+6F:4122 Que cara teimoso.
+6F:4144 É isso, ganhei!
+6F:4151 Ai! Me pegaram.
+6F:4163 Foi por pouco!
+6F:416E Que jogo cheio de emoção!
+6F:4184 Você desiste rápido, hein...
+6F:4197 Empate? Isso é raro.
+6F:41B3 Mesmo desistindo, a medalha é minha. Derrota é derrota.
+6F:41B8 Mesmo desistindo, a medalha é minha. Derrota é derrota.
+6F:41DA Vai abandonar o jogo?//     Sim          Não
+6F:41F4 É assim que se fala!
+6F:41F7 É assim que se fala!
+# Menina do Vento do Norte
+6F:4222 É o frio inverno... O tristonho Vento do Norte quer levar embora uma folhinha...
+6F:428D Por favor, Vento do Norte, me deixe em paz... Espero a primavera trazer minhas amigas...
+6F:42E7 O inverno frio, tão frio, voltou... O Vento do Norte deste ano está meio malvado.
+6F:4350 Vento do Norte... Por que me maltrata? Com essa carinha tão triste...
+6F:439D Que inverno gelado... O Vento do Norte acabou vendendo a alma ao diabo...
+6F:43FE Vendeu...
+6F:4409 Terrível Vento do Norte... Fez todos tremerem e ainda não basta? Que feio, Vento...
+6F:4444 Fiz uma carinha brava... O Vento do Norte fingiu que não viu... Não vê as minhas lágrimas?
+6F:447E O Vento do Norte zomba de mim... Acha que é brincadeira? E eu aqui tremendo...
+6F:44B3 Estou quase desistindo... Não verei mais as amigas? A lua sorri para mim, mas...
+6F:44E9 Eu tremo, e uma fadinha sussurra: "Olhe! A primavera já vem chegando!"
+6F:44EC Eu tremo, e uma fadinha sussurra: "Olhe! A primavera já vem chegando!"
+6F:451D Um enorme, enorme furacão quer me carregar... É você, não é, Vento do Norte?
+6F:4556 O monte acabou. Ganha quem tiver mais HP. Não seria melhor encerrar a batalha?
+6F:458F Que tal, Vento do Norte?//     Sim        Não quero
+6F:45B0 Vamos parar, Vento do Norte.//     Sim        Não quero
+6F:45D1 Vento do Norte teimoso...
+6F:45F7 Deus deu um duro castigo ao Vento do Norte... Coitado... Mas a culpa é sua...
+6F:4634 Adeus, Vento do Norte... Quando renascer, vamos ser amigos... Pobrezinho...
+6F:466F O Vento do Norte me levou embora... Mas foi um sonho... Um instante de paz...
+6F:46A9 O Vento do Norte enfim me levou... Mas eu perdoo... Você também se sente só...
+6F:46E3 Aquela estrela deve ser o Vento do Norte... Pobre Vento... Adeus... adeus...
+6F:471D O Vento malvado foi embora? Um passarinho sussurra: "Já está tudo bem!"
+6F:4757 O tristonho Vento do Norte me levou... Eu entendo... Tem medo da primavera...
+6F:4797 O Vento malvado me carrega. Estou muito triste, mas você parece mais triste ainda...
+6F:47D5 O Vento do Norte me deu um lindo presente... sussurrando: "Me perdoe..."
+6F:480C O Vento do Norte desistiu e foi embora. Mas é só por hoje... Disse que volta amanhã...
+6F:484F Todo sem jeito, o Vento do Norte disse: "Se me perdoar, dou a você um tesouro!"
+6F:485C ...disse: "Se me perdoar, dou a você um tesouro!"
+6F:4880 Será verdade?//     Sim          Não
+6F:4896 Você nem tem tesouro nenhum... Vento do Norte, estava zombando de mim...
+6F:48C5 Eu sabia desde o começo que você zombava de mim... Mas quis acreditar em você.
+# Jenny (macaco) e o interprete
+6F:4920 Ukya, ukyakyakya!
+6F:4930 Ukyakya, kyakya.
+6F:493F Uu, ukyaa...
+6F:4967 Kyakya! Ukiii!!
+6F:4989 Kyakkya, uu, uu...
+6F:49B5 Kikikiki! Ukikii!!
+6F:49D5 Kyakkya, kyahoo, kyakii, ukyahoho!
+6F:49EF Ukya, hoho, ukyaa!
+6F:49FF Ukii, ukyakyakyaa!
+6F:4A0F Ukyakii, ukyakii kii!
+6F:4A21 Ukyahoo, ukyahoo!
+6F:4A31 Hã? Ukya... Ukii! Ukya ukikii!!
+6F:4A47 [Intérprete] "O monte acabou. Que tal encerrar, ganhando quem tiver mais HP?
+6F:4A4C [Intérprete] "O monte acabou. Que tal encerrar, ganhando quem tiver mais HP?
+6F:4A7C "É o que a Jenny está dizendo. Pode ser?"//     Sim        Não quero
+6F:4AA4 [Intérprete] "Ela quer parar..."//     OK         Não quero
+6F:4ACB Ukyakya! Ukyauu!/"'Que perda de tempo, seu teimoso!' Está bem brava."
+6F:4B1A Ukyahoo, kyakkya!
+6F:4B2A Ukkyakkya! Ukyakyakyakyaa!!
+6F:4B43 Kii, kii...
+6F:4B4D Kii, ukii...
+6F:4B58 Uu, kyakyakya, ukya!
+6F:4B6A Uu, kyakya, uu! Ukyahoo, ukyahoo!!
+6F:4B87 Kyahii, ukyahii...
+6F:4B96 Kii... Ukya... hii...
+6F:4BA4 Kya! Kya! Kya!
+6F:4BB7 Ukya, kya, uu!
+6F:4BCC [Intérprete] "Se for desistir, dê 1 medalha à Jenny, por favor.
+6F:4BF7 "Vai mesmo desistir?"//     Sim          Não
+6F:4C17 [Intérprete] "Sem medalha, não dá para desistir.
+6F:4C3A Ukyahoho, hoo, uki!
+# Computador
+6F:4C67 EU COMEÇO.
+6F:4C75 É A MINHA VEZ.
+6F:4C84 É UM DUELO DE INTELIGÊNCIA ENTRE {P} E O COMPUTADOR.
+6F:4CA5 EU ESTOU NA FRENTE.
+6F:4CB9 {P} ESTÁ NA FRENTE.
+6F:4CD1 ESTOU EM APUROS.
+6F:4CDD {P} ESTÁ EM APUROS.
+6F:4CF5 SURGIU UMA SUPER CARTA. O COMPUTADOR NÃO SE AFOBA.
+6F:4D21 O MONTE ACABOU. VENCE QUEM TIVER MAIS HP. NÃO QUER ENCERRAR A BATALHA?
+6F:4D58 ENCERRAR A BATALHA?//     SIM          NÃO
+6F:4D76 ENCERREMOS A BATALHA.//     SIM          NÃO
+6F:4D95 A BATALHA CONTINUARÁ.
+6F:4DB7 EU VENCI.
+6F:4DC6 {P} VENCEU. O COMPUTADOR NÃO SENTE RAIVA.
+6F:4DEB VENCI POR MUITO POUCO.
+6F:4E00 {P} VENCEU POR POUCO. O COMPUTADOR NEM DIZ "QUE PENA".
+6F:4E2F DEU EMPATE.
+6F:4E3C Encerrando a batalha no computador.

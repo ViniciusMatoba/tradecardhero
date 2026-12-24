@@ -1,0 +1,21 @@
+{
+  "name": "Card Hero — port web",
+  "short_name": "Card Hero",
+  "description": "Port para navegador de Trade & Battle Card Hero. Usa a ROM do seu próprio aparelho.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#14122b",
+  "theme_color": "#14122b",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "ui/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ui/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ui/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "ui/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,197 @@
+# Lote B1, parte 6: falas de batalha (banco 6D)
+6D:46C0 Essa batalha promete ser boa!
+6D:46D2 Tá pensando "desse jeito eu ganho, né?", não tá? Que inocência...
+6D:4702 Beleza! Decido neste turno!
+6D:471B ! Lá vem a Super Carta?!/Ih, será que dá pra derrubar...
+6D:4740 Acabou o monte. Quem tem mais HP vence, então parece melhor parar.
+6D:4777 Vai, vamos encerrar.//     Sim          Não
+6D:4794 Ô, vamos encerrar.//     Sim          Não
+6D:47B2 Não posso falar de ninguém, mas você também é teimoso...
+6D:47E5 Foi mal, mas o resultado era óbvio.
+6D:47FE Você tem um ótimo faro pra batalha. PORÉÉÉM! Quem ganhou fui eu!
+6D:47FF Você tem um ótimo faro pra batalha. PORÉÉÉM! Quem ganhou fui eu!
+6D:482B Puts! Nunca achei que ia perder!
+6D:484A Você se esforçou bastante. PORÉÉÉM! A vitória é minha!
+6D:486B Manda bem! Me apertar desse jeito... PORÉÉÉM! Ganhei de novo!
+6D:4894 Essa foi da sua persistência. Demais, você é o cara, {P}!
+6D:48BD Faturei 1 medalha, mas fica um gosto ruim...
+6D:48D8 Empate... Até que você manda bem, {P}!
+6D:4916 Meu estilo de batalha é de quem começa primeiro!
+6D:4930 Jogar depois não me deixa em desvantagem, não!
+6D:494D Beleza, a estratégia de hoje tá decidida!
+6D:4968 E aí, minha garra tá diferente da do outro dia, né?
+6D:49DE Na 2ª partida vou com aquela estratégia.
+6D:49F4 Agora é só vir aquilo e tá tudo completo!
+6D:49F7 Agora é só vir aquilo e tá tudo completo!
+6D:4A2B Aê! Comecei primeiro, do jeitinho que eu queria!
+6D:4A46 É a partida decisiva pra ir à final!
+6D:4A6A Vou avançar pra próxima, não me leve a mal!
+6D:4A89 Desta vez, com qual eu vou finalizar...?
+6D:4ABC Aê! Primeira vitória!
+6D:4ACD Boa! Passei da 2ª rodada!!
+6D:4AE3 Ai! Perdi uma...
+6D:4AF8 Puts! Caí na 2ª rodada...
+6D:4AFB Puts! Caí na 2ª rodada...
+6D:4B2F Boa! Passei da 2ª rodada!! Mas olha... foi por um triz.
+6D:4B51 Ai! Perdi uma, errei feio ali...
+6D:4B71 Puts! Tava no meu ritmo e perdi... Caí na 2ª rodada...
+6D:4BF9 Bom, vamos batalhar com calma.
+6D:4C1E E aí? Vai dar?? A Kumi tá olhando, mas não liga muito, não.
+6D:4C5D Ei, ei, como é que você me perde...
+6D:4C72 Ih, ganhei de novo...
+6D:4C87 Que sorte a sua não levar uma surra da Kumi!
+6D:4CA3 ... Tá saindo fumaça da cabeça da Kumi. Acho que ela contava com a sua vitória...
+6D:4CD5 Aguenta mais um pouco, né, {P}...
+6D:4CEC É a primeira vez que fico aliviado por perder uma batalha.
+6D:4D0B Depois não diga que não avisei, desistindo assim...
+6D:4D25 Escapou por pouco, hein, {P}.
+6D:4D5F Que bom começar primeiro!
+6D:4D70 Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:4D96 Desde a primeira vez que batalhei com você, {P}, pensei: esse aí tem jeito.
+6D:4DF9 Pela minha mão, o melhor é jogar depois. Que sorte!
+6D:4E1F Jogar sem o Mestre Mágico até que é uma novidade!
+6D:4E62 Vamos lá, bora decidir isso!
+6D:4E85 Qual dos Mestres Mágicos você tem?
+6D:4EA4 Tô na frente... Nesse ritmo vou disparar de vez!
+6D:4EC8 Com essa vantagenzinha, dá um frio na barriga, né, {P}?
+6D:4EEE Só podia ser você, {P}. Deixa a batalha emocionante!
+6D:4EF1 Só podia ser você, {P}. Deixa a batalha emocionante!
+6D:4F11 Aê! Chegou o clímax, lá vou eu, {P}!
+6D:4F37 He, he, Super Carta... Ih, caramba!/Não posso usar o Ataque do Mestre... Lascou!!
+6D:500F Aê! Fechei com o final perfeito!
+6D:502B Boa! Decidi a parada, vitória minha!!
+6D:5047 Manda bem, {P}. PORÉÉÉM! Na próxima, cuidado, porque agora você me fez levar a sério!
+6D:507A Ai, ai... Perdi...
+6D:508B {P}, parece que aquele seu erro te custou caro!
+6D:50B0 Boa! Decidi a parada, vitória minha!! Aquele erro doeu, né?
+6D:50DB Que droga! Aquele erro me custou!
+6D:50F3 Que droga! Se não fosse aquele erro...
+6D:5108 Bom, vai ajudar nas minhas compras. Valeu!
+6D:5126 Empate, é... Bom, isso acontece de vez em quando.
+6D:51A6 A regra Pro é perfeita pro meu estilo de batalha!
+6D:51C6 Bom, já tá na hora de partir pra decisão!
+6D:5243 Eu curto o jeito explosivo do Mestre Negro.
+6D:526E Muito bom, tá ficando do jeito certo. Vou disparar assim mesmo!
+6D:52DA O precioso ponto vai ser meu, {P}!
+6D:52FF Indo nesse ritmo, vou subir de pontos.
+6D:53AB Super Carta, é... Chegou a vez dela aparecer!
+6D:545F Bom, acho que vou testar aquela lá...
+6D:547D Já tá na hora de você jogar pra valer, né, {P}?
+6D:549E Parece que tô bem na frente... O que você tá tramando, {P}?
+6D:54CE Fiquei bem pra trás... PORÉÉÉM! Não vai durar muito!
+6D:5577 Que droga! Sem ponto desta vez? Essa doeu...
+6D:5601 Que droga! Se não fosse aquele erro, eu subia de pontos... Essa doeu...
+6D:569B A graça desta batalha é ser tudo ou nada!
+6D:56D8 E aí, {P}, já se acostumou a batalhar com o Mestre Negro?
+6D:5701 Foi mal, mas a medalha é minha!
+6D:5728 Aê! Ter derrotado o {P} é ótimo pra botar medo no próximo rival!
+6D:5758 Argh! Me pegaram. Participa semana que vem também, {P}!
+6D:5780 Aê! Ter derrotado o {P} é ótimo pra botar medo no próximo rival!
+6D:57F6 Ué? Empate...
+6D:57F9 Ué? Empate...
+6D:5811 Desistir? Não faz uma coisa feia dessas, ainda vai perder medalha.
+6D:5837 Vai desistir e me dar 1 medalha?//     Sim          Não
+6D:585F Qual é, você nem tem medalha. Esquece a desistência.
+6D:5884 Isso aí, é assim que se é um duelista! Quem vive desistindo não fica forte!
+6D:58D6 Eu começo!
+6D:58E1 É a minha vez!
+6D:58ED Batalhe lembrando o que a mana Ami falou!
+6D:58F2 Batalhe lembrando o que a mana Ami falou!
+6D:591A ...é o que o Sr. Kurama tá falando.
+6D:5932 Mano {P}, usa sem medo as cartas que você nunca usou, tá?
+6D:595C No começo eu também tinha medo e não usava. Aí quase não ganhava...
+6D:5989 Mas criei coragem pra usar, e fui ganhando cada vez mais!
+6D:59B5 A mana Ami falou que você tem um ótimo faro pra batalha!
+6D:59E0 Hmm, tenho que pensar direitinho.
+6D:59F3 Eu tô na frente!
+6D:59F6 Eu tô na frente!
+6D:5A00 Você tá na frente, mano!
+6D:5A12 Será que eu vou ganhar...
+6D:5A1E Será que eu vou perder...
+6D:5A30 Mano {P}, você juntou um monte de Pedras. É a chance de testar uma Carta de Magia!
+6D:5A6B O monte acabou. Quem tem mais HP vence, então é melhor parar, né.
+6D:5AA3 Ei, mano, tudo bem assim, né?//     Sim          Não
+6D:5AC4 Ó, mano, vamos parar.//     Sim          Não
+6D:5AE6 Eu acho que era melhor parar...
+6D:5B17 Eu ganhei!
+6D:5B23 Ganhei de novo!
+6D:5B3A Uá, perdi!
+6D:5B44 Eu tava quase perdendo, mas consegui ganhar!
+6D:5B60 Eu tava quase perdendo, mas ganhei de novo!
+6D:5B7A Eu tava quase ganhando, mas perdi.
+6D:5B9F Ah, empatou...
+6D:5BC7 Eu sou melhor quando começo primeiro!
+6D:5BE8 É a minha vez!
+6D:5BF7 Hmm, que dúvida.
+6D:5C4F Ééé, o que será que eu faço?
+6D:5C80 É a batalha final!
+6D:5CA0 Hã, hã, hmm...
+6D:5CAD Por enquanto tá indo bem, né?
+6D:5CC2 Mano {P}, parece que você tá indo bem.
+6D:5CE0 A luta ficou difícil pra mim.
+6D:5CF9 Falta pouco, tenho que caprichar!!
+6D:5CFC Falta pouco, tenho que caprichar!!
+6D:5DC1 Oba! Ganhei!
+6D:5DCF Ganhei duas!
+6D:5DDF Uáá, perdi!
+6D:5DEE É a sua segunda vitória, mano!
+6D:5DF1 É a sua segunda vitória, mano!
+6D:5E01 Me salvei por um triz!
+6D:5E11 Por um triz, é a minha segunda vitória!
+6D:5E29 Achei que ia ganhar... Que pena!
+6D:5E44 Por um triz, é a sua segunda vitória, mano!
+6D:5E60 Eba, lucrei 1 medalha!
+6D:5E78 Empate... Que coisa rara...
+6D:5EAA Eu começo, legal!
+6D:5EB5 É a minha vez, e não vou perder!
+6D:5EC9 Tem um combo que eu quero testar! Será que consigo...?
+6D:5F06 É a segunda largada. Vou caprichar!
+6D:5F3C Se aquela carta vier, vou testar aquele combo!
+6D:5F74 É a batalha final, não vou perder!
+6D:5F9F É pra valer, hein, mano {P}!
+6D:5FBD Eu tô na frente! Mas pode ser um plano seu, mano {P}.
+6D:5FE7 Tô atrás, mas não posso me afobar. Né, mano!
+6D:600E Sobrou pouquinho HP, que dureza...
+6D:6023 Falta pouquinho! Mas o rival é o mano {P}, então não sei, não...
+6D:6051 É uma Super Carta?! Tenho que me acalmar e pensar bem...
+6D:60EF Eu acho que era melhor parar...
+6D:611D Oba! Ganhei uma!
+6D:6130 Consegui! Ganhei duas vezes do mano {P}!!
+6D:6153 Perdi... Que pena... Mas foi só a primeira. Na próxima eu capricho!
+6D:6180 Ahh, perdi duas vezes... Que raiva...
+6D:619C Foi arriscado, mas ganhei uma! Oba!!
+6D:61BA Eba, ganhei!! Vou contar vantagem pra mana Ami!
+6D:61DE Foi por pouco... Mas na próxima batalha eu não perco!
+6D:61FD Hmm, perdi... Será que ainda não dou conta de você, mano...?
+6D:6224 Com isso vou comprar pacote de reforço! Se vierem 2 cartas boas, te dou uma!
+6D:6255 Empate? Que raro, né.
+6D:6273 Mano {P}, se você desistir, tem que me dar 1 medalha.
+6D:62A5 Mesmo assim vai desistir?//     Sim          Não
+6D:62C7 Mano {P}, você tá com 0 medalha, então não dá pra desistir.
+6D:62EE Ganhar porque o outro desistiu não tem graça pra mim.
+6D:62F1 Ganhar porque o outro desistiu não tem graça pra mim.
+6D:630A Na verdade, é só me pagar 1 medalha que dá pra desistir, mas...
+6D:630F Na verdade, é só me pagar 1 medalha que dá pra desistir, mas...
+6D:6335 O Sr. Kurama falou que agora não pode, então tem que ir até o fim, mano {P}!
+6D:6390 Eu começarei...
+6D:639D É a minha vez...
+6D:63AA Entenda que vencer a mim é o mesmo que vencer a si mesmo...
+6D:63D3 Creio que já começa a enxergar o esplendor do Mestre Maravilha, não...?
+6D:6443 Vou lhe dar uma dica... Nunca descuide de um dos meus golpes, a "Rotação"...
+6D:647B Bem, esta batalha também chega à reta final... O que vem agora é crucial...
+6D:64A5 Eu estou na frente...
+6D:64B0 Você está na frente...
+6D:64C0 Vamos, falta pouco. Mas não cairei tão facilmente... Mostre-me a sua força!
+6D:64FE O que houve? Está bastante encurralado... Reflita sobre o que o levou a isso...
+6D:652E Uma Super Carta... Você a criou muito bem. Mas não permitirei que pare aí...
+6D:6568 O monte acabou... Quem tiver mais HP vence, portanto, encerremos a batalha...
+6D:659C Está de acordo, {P}?//     Sim          Não
+6D:65B9 Vamos parar por aqui...//     Sim          Não
+6D:65D8 Saber a hora de se retirar também é importante...
+6D:65F6 Perdi muito HP, mas o Mestre Maravilha ainda tem folga de sobra...
+6D:65F9 Perdi muito HP, mas o Mestre Maravilha ainda tem folga de sobra...
+6D:662B E então? O terror do Mestre Maravilha já deve estar penetrando em você...
+6D:6658 Deixar-me abrir tamanha vantagem foi um erro gravíssimo... E agora, o que fará?
+6D:668A Confia que saberá aproveitar toda essa vantagem? É uma bela chance, sem dúvida...
+6D:66D3 Uma pena... A vitória é minha...
+6D:66EA A vitória é minha outra vez, que pena...
