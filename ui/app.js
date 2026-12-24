@@ -372,7 +372,7 @@ class App {
     else if (name === 'renderer') this.emu?.createRenderer();
     else if (name === 'icons') this.emu?.applyArt();
     else if (name === 'translation' || name === 'ambient') this.emu?.render();
-    else if (['touch', 'padScale', 'padOpacity', 'integerScale'].includes(name)) {
+    else if (['touch', 'padScale', 'padOpacity', 'integerScale', 'fill'].includes(name)) {
       this.touch.reset();
       this.layout.apply();
     }
