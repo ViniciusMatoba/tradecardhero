@@ -6,7 +6,7 @@
   <title>Card Hero</title>
   <meta name="description" content="Port para navegador de Trade &amp; Battle Card Hero. Use a ROM do seu próprio aparelho.">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#14122b">
+  <meta name="theme-color" content="#0b0b52">
   <meta name="color-scheme" content="dark">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,9 +24,10 @@
   <!-- Tela inicial -->
   <main id="home">
     <div class="home-card">
-      <img class="logo" src="ui/icons/icon.svg" alt="" width="84" height="84">
-      <h1>Card Hero</h1>
-      <p class="subtitle">Trade &amp; Battle Card Hero no navegador, em português</p>
+      <h1><img class="logo" src="ui/icons/logo.svg" alt="Card Hero" width="344" height="208"></h1>
+      <p class="subtitle">Trade &amp; Battle Card Hero em português</p>
+
+      <div class="box">
 
       <section id="home-norom" hidden>
         <label class="drop" id="drop" for="rom-input">
@@ -59,6 +60,7 @@
         <button type="button" class="btn ghost" id="btn-dev-rom" hidden>Usar ROM de desenvolvimento</button>
         <button type="button" class="btn" id="btn-install" hidden>Baixar o app no celular</button>
         <p class="hint" id="ios-hint" hidden>No iPhone/iPad: toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>. O app instalado tem armazenamento próprio: escolha a ROM nele (e importe o save, se quiser).</p>
+      </div>
       </div>
     </div>
     <p class="footnote">Projeto de fã, sem relação com os detentores dos direitos do jogo. Nenhum arquivo do jogo é distribuído.</p>

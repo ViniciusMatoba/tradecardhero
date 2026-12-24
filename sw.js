@@ -5,8 +5,8 @@
  */
 // tools/publicar.py troca estas duas linhas; como o arquivo muda a cada publicação, o navegador
 // instala o worker novo e a página se atualiza sozinha
-const VERSION = '7a7061d0a7';
-const ARQUIVOS = ["./cloud-config.js", "./core/apu.js", "./core/bus.js", "./core/cart.js", "./core/cpu.js", "./core/gbc.js", "./core/ppu.js", "./index.html", "./manifest.webmanifest", "./pack/icones.json", "./pack/icones.png", "./package.json", "./render/canvas2d.js", "./render/compose.js", "./render/dialog.js", "./render/gl.js", "./render/pack.js", "./render/renderer.js", "./text/pt.json", "./text/translator.js", "./ui/app.js", "./ui/audio-worklet.js", "./ui/audio.js", "./ui/cloud.js", "./ui/emulator.js", "./ui/icons/apple-touch-icon.png", "./ui/icons/icon-192.png", "./ui/icons/icon-512.png", "./ui/icons/icon.svg", "./ui/icons/maskable-512.png", "./ui/input.js", "./ui/layout.js", "./ui/make-icons.mjs", "./ui/menu.js", "./ui/mockcore.js", "./ui/modules.js", "./ui/pwa.js", "./ui/render-classic.js", "./ui/rom.js", "./ui/settings.js", "./ui/sidebar.js", "./ui/storage.js", "./ui/style.css", "./ui/touch-math.js", "./ui/touch.js"];
+const VERSION = 'd5b6ab21f3';
+const ARQUIVOS = ["./cloud-config.js", "./core/apu.js", "./core/bus.js", "./core/cart.js", "./core/cpu.js", "./core/gbc.js", "./core/ppu.js", "./index.html", "./manifest.webmanifest", "./pack/icones.json", "./pack/icones.png", "./package.json", "./render/canvas2d.js", "./render/compose.js", "./render/dialog.js", "./render/gl.js", "./render/pack.js", "./render/renderer.js", "./text/pt.json", "./text/translator.js", "./ui/app.js", "./ui/audio-worklet.js", "./ui/audio.js", "./ui/cloud.js", "./ui/emulator.js", "./ui/icons/apple-touch-icon.png", "./ui/icons/icon-192.png", "./ui/icons/icon-512.png", "./ui/icons/icon.svg", "./ui/icons/logo.svg", "./ui/icons/maskable-512.png", "./ui/input.js", "./ui/layout.js", "./ui/make-icons.mjs", "./ui/menu.js", "./ui/mockcore.js", "./ui/modules.js", "./ui/pwa.js", "./ui/render-classic.js", "./ui/rom.js", "./ui/settings.js", "./ui/sidebar.js", "./ui/storage.js", "./ui/style.css", "./ui/touch-math.js", "./ui/touch.js"];
 const CACHE = `cardhero-${VERSION}`;
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
@@ -14,7 +14,7 @@ const SHELL = [
   './ui/input.js', './ui/layout.js', './ui/menu.js', './ui/mockcore.js', './ui/modules.js', './ui/pwa.js',
   './ui/render-classic.js', './ui/rom.js', './ui/settings.js', './ui/storage.js', './ui/touch.js',
   './ui/touch-math.js', './ui/sidebar.js', './ui/cloud.js',
-  './ui/icons/icon.svg', './ui/icons/icon-192.png', './ui/icons/icon-512.png',
+  './ui/icons/icon.svg', './ui/icons/logo.svg', './ui/icons/icon-192.png', './ui/icons/icon-512.png',
   './ui/icons/maskable-512.png', './ui/icons/apple-touch-icon.png',
 ];
 // podem não existir ainda
