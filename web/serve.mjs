@@ -1,10 +1,12 @@
 /**
- * Servidor estático de desenvolvimento: `node web/serve.mjs [porta] [--dev-rom]`.
- * Escuta SÓ em 127.0.0.1. Com --dev-rom expõe, para testes locais:
+ * Servidor estático de desenvolvimento: `node web/serve.mjs [porta] [--dev-rom | --lan]`.
+ * Escuta SÓ em 127.0.0.1. Com --lan escuta também na rede local (abrir no celular por Wi-Fi);
+ * não combina com --dev-rom. Com --dev-rom expõe, para testes locais:
  *   /dev-rom              -> rom/cardhero.gbc
  *   /dev-scenes/...       -> dumps de out/scenes (.npz e .png) usados pelo núcleo de teste
  */
 import http from 'node:http';
+import { networkInterfaces } from 'node:os';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -110,8 +112,18 @@ export function createServer({
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = process.argv.slice(2);
   const devRom = args.includes('--dev-rom');
+  const lan = args.includes('--lan');
+  if (lan && devRom) {
+    console.error('--lan não combina com --dev-rom: a ROM não é servida para a rede.');
+    process.exit(1);
+  }
   const port = Number(args.find((a) => /^\d+$/.test(a)) ?? 8080);
-  createServer({ devRom }).listen(port, '127.0.0.1', () => {
+  createServer({ devRom }).listen(port, lan ? '0.0.0.0' : '127.0.0.1', () => {
     console.log(`Card Hero em http://127.0.0.1:${port}/${devRom ? '?dev=1  (rota /dev-rom ativa)' : ''}`);
+    if (!lan) return;
+    console.log('No celular (mesma rede Wi-Fi), abra um destes endereços:');
+    for (const net of Object.values(networkInterfaces()).flat()) {
+      if (net.family === 'IPv4' && !net.internal) console.log(`  http://${net.address}:${port}/`);
+    }
   });
 }

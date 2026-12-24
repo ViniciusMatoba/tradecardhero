@@ -11,7 +11,7 @@ O servidor escuta só em 127.0.0.1. Parâmetros da página: `?dev=1` (carrega a 
 `window.cardhero`, só em localhost), `?core=mock` (núcleo falso), `?render=classic`.
 
 ## Abrir no celular ou tablet
-O servidor não é exposto na rede. Há três caminhos:
+Por padrão o servidor não é exposto na rede. Há três caminhos:
 
 1. **Android por cabo (recomendado para testar).** Com a depuração USB ligada e o `adb` (platform-tools do
    Android) no PC: rode `node web/serve.mjs 8080` e depois `adb reverse tcp:8080 tcp:8080`. No Chrome do
@@ -21,8 +21,8 @@ O servidor não é exposto na rede. Há três caminhos:
    `web/` (motor e tradução) em qualquer hospedagem estática, por exemplo GitHub Pages. Os caminhos são
    relativos, então funciona em subpasta. A ROM é escolhida no aparelho e nunca sai dele. Antes de publicar,
    confira que `web/` não ganhou ROM, save nem gráficos extraídos do jogo. Publicar é uma decisão sua.
-3. **Mesma rede Wi‑Fi, por http.** Exige encaminhar uma porta do PC para 127.0.0.1 (`netsh interface
-   portproxy`, como administrador, mais uma regra de firewall). Não use `--dev-rom` nesse caso. Sem HTTPS
+3. **Mesma rede Wi‑Fi, por http.** `node web/serve.mjs 8080 --lan` mostra o endereço para abrir no
+   celular (o firewall do Windows pode pedir permissão; libere só em redes privadas). Sem HTTPS
    não há service worker, instalação, uso offline nem "manter a tela ligada"; o som usa o modo de reserva.
    O jogo, o toque e o save funcionam.
 
@@ -111,3 +111,7 @@ contexto seguro e as duas saídas de áudio.
 ## Laterais (telas largas)
 `web/ui/sidebar.js`: painel esquerdo com o historico das falas traduzidas (ate 80, so nesta sessao) e fundo ambiente
 (tela reduzida a 20x18, esticada e desfocada; ajuste `ambient`). No celular em retrato nao ha painel.
+
+### Publicação
+`python tools/publicar.py` envia o conteúdo de `web/` (sem testes e sem o servidor) do último commit
+para a branch `gh-pages`. O site pede para não ser indexado, mas qualquer pessoa com o endereço abre.
