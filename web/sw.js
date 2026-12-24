@@ -13,13 +13,13 @@ const SHELL = [
   './ui/style.css', './ui/app.js', './ui/audio.js', './ui/audio-worklet.js', './ui/emulator.js',
   './ui/input.js', './ui/layout.js', './ui/menu.js', './ui/mockcore.js', './ui/modules.js', './ui/pwa.js',
   './ui/render-classic.js', './ui/rom.js', './ui/settings.js', './ui/storage.js', './ui/touch.js',
-  './ui/touch-math.js', './ui/sidebar.js',
+  './ui/touch-math.js', './ui/sidebar.js', './ui/cloud.js',
   './ui/icons/icon.svg', './ui/icons/icon-192.png', './ui/icons/icon-512.png',
   './ui/icons/maskable-512.png', './ui/icons/apple-touch-icon.png',
 ];
 // podem não existir ainda
 const OPTIONAL = ['./core/gbc.js', './render/renderer.js', './text/translator.js', './text/pt.json',
-  './pack/icones.json', './pack/icones.png'];
+  './pack/icones.json', './pack/icones.png', './cloud-config.js'];
 const TIMEOUT_MS = 4000;
 
 function cacheable(url) {

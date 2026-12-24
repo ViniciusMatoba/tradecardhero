@@ -119,3 +119,23 @@ para a branch `gh-pages`. O site pede para não ser indexado, mas qualquer pesso
 Atualização: `publicar.py` grava a versão dentro de `sw.js`; o app procura versão nova ao abrir, ao voltar
 para a tela e a cada 5 minutos. Na tela inicial recarrega na hora; durante a partida, espera o jogador
 sair do app, salva tudo e retoma de onde parou.
+
+## Save na nuvem (conta Google)
+`ui/cloud.js` guarda o save do cartucho em `saves/{uid}` no Firestore. Para ligar: criar um projeto no
+Firebase, ativar o login com Google, autorizar o domínio do site, criar o Firestore com as regras
+abaixo e colar a configuração Web em `web/cloud-config.js` (`export default { apiKey: ..., }`).
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /saves/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if request.auth != null && request.auth.uid == uid
+                   && request.resource.data.sram.size() < 60000;
+    }
+  }
+}
+```
+Sincroniza ao entrar, na tela inicial, ao sair do app e a cada minuto de jogo. Se o aparelho e a nuvem
+mudaram desde a última vez, nada é sobrescrito: a pessoa escolhe no menu.
